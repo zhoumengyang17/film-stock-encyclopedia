@@ -25,11 +25,11 @@ A curated, offline-first reference for **135, 120 and large-format photographic 
 
 ### Real packaging, not placeholder renders
 
-[<img src="docs/assets/135-detail-packaging.png" alt="Fujicolor Industrial 100 entry with a real box and canister photograph and a cited 17-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html)
+[<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 entry with a real box photograph and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html)
 
 | 120 medium format | Large-format sheet film |
 | --- | --- |
-| [<img src="docs/assets/120-detail.png" alt="CatLABS X FILM 320 Pro 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) | [<img src="docs/assets/large-format-detail.png" alt="ADOX CMS 20 II PRO large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) |
+| [<img src="docs/assets/120-detail.png" alt="Fujifilm Velvia 50 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) | [<img src="docs/assets/large-format-detail.png" alt="Kodak Ektar 100 large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) |
 
 <details>
 <summary>Dark mode preview</summary>

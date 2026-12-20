@@ -25,11 +25,11 @@
 
 ### 真实外包装，而不是占位渲染
 
-[<img src="docs/assets/135-detail-packaging.png" alt="富士 Fujicolor 100 业务卷详情页：真实外包装与暗盒照片，以及带引用的 17 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html)
+[<img src="docs/assets/135-detail-packaging.png" alt="柯达 Portra 400 详情页：真实外包装照片，以及带引用的 18 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html)
 
 | 120 中画幅 | 大画幅页片 |
 | --- | --- |
-| [<img src="docs/assets/120-detail.png" alt="CatLABS X FILM 320 Pro 120 词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) | [<img src="docs/assets/large-format-detail.png" alt="ADOX CMS 20 II PRO 大画幅词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) |
+| [<img src="docs/assets/120-detail.png" alt="富士 Velvia 50 120 词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) | [<img src="docs/assets/large-format-detail.png" alt="柯达 Ektar 100 大画幅词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) |
 
 <details>
 <summary>深色模式预览</summary>
