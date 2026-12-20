@@ -34,9 +34,9 @@
 | [<img src="docs/assets/120-detail.png" alt="富士 Velvia 50 120 词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) | [<img src="docs/assets/large-format-detail.png" alt="柯达 Ektar 100 大画幅词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) |
 
 <details>
-<summary>深色模式预览</summary>
+<summary>深色模式预览（含主题切换）</summary>
 <br>
-<img src="docs/assets/135-dark.png" alt="135 胶卷库深色模式界面" width="100%">
+<img src="docs/assets/135-dark-mode.png" alt="135 胶卷百科深色模式：顶部浅色 / 深色 / 自适应主题切换与大标题" width="100%">
 </details>
 
 ## 三册内容

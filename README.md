@@ -34,9 +34,9 @@ A curated, offline-first reference for **135, 120 and large-format photographic 
 | [<img src="docs/assets/120-detail.png" alt="Fujifilm Velvia 50 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) | [<img src="docs/assets/large-format-detail.png" alt="Kodak Ektar 100 large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) |
 
 <details>
-<summary>Dark mode preview</summary>
+<summary>Dark mode preview with theme switch</summary>
 <br>
-<img src="docs/assets/135-dark.png" alt="135 film library in dark mode" width="100%">
+<img src="docs/assets/135-dark-mode.png" alt="135 Film Encyclopedia in dark mode showing the light / dark / auto theme switch and the main title" width="100%">
 </details>
 
 ## The three volumes
