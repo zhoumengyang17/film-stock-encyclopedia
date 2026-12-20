@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>胶卷百科 · 135 / 120 / 大画幅</title>
+<meta name="description" content="三册离线胶卷百科：135、120 与大画幅共 410 款词条，含真实外包装、参数、官方定位、专业分析与出片指南。">
+<meta name="theme-color" content="#f3eee4">
+<style>
+  :root{
+    --paper:#f3eee4;
+    --paper-deep:#e9e1d2;
+    --card:#fffdf8;
+    --ink:#201c17;
+    --ink-soft:#4d463d;
+    --muted:#766c60;
+    --line:#d6ccbb;
+    --line-strong:#b8ab97;
+    --accent:#b23a1c;
+    --accent-ink:#fff8f1;
+    --green:#2f5d50;
+    --amber:#87621f;
+    --shadow:0 1px 0 rgba(32,28,23,.04), 0 18px 50px -28px rgba(32,28,23,.28);
+    --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",Georgia,serif;
+    --sans:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",system-ui,sans-serif;
+    --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#181512;
+      --paper-deep:#211d18;
+      --card:#221e19;
+      --ink:#f2eadc;
+      --ink-soft:#cfc4b3;
+      --muted:#9d9283;
+      --line:#3a332a;
+      --line-strong:#54493b;
+      --accent:#e06a43;
+      --accent-ink:#1a120e;
+      --green:#78b8a3;
+      --amber:#d3a34a;
+      --shadow:0 1px 0 rgba(255,255,255,.03), 0 22px 60px -30px rgba(0,0,0,.8);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    color:var(--ink);
+    background:
+      radial-gradient(1100px 500px at 8% -8%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 60%),
+      radial-gradient(900px 480px at 96% 4%, color-mix(in srgb, var(--green) 8%, transparent), transparent 58%),
+      var(--paper);
+    font-family:var(--sans);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1180px, calc(100% - 48px)); margin-inline:auto}
+  .film-perf{
+    height:12px;
+    background:
+      linear-gradient(90deg, transparent 0 6px, var(--paper) 6px 10px, transparent 10px 18px) 0 50%/18px 6px repeat-x,
+      var(--ink);
+    opacity:.9;
+  }
+  header.site{border-bottom:1px solid var(--line); background:color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter:blur(10px); position:sticky; top:0; z-index:10}
+  .nav{display:flex; align-items:center; justify-content:space-between; gap:18px; min-height:66px}
+  .brand{display:flex; align-items:center; gap:12px; font-family:var(--serif); font-weight:700; letter-spacing:.04em}
+  .brand-mark{width:28px; height:28px; border-radius:50%; background:var(--accent); color:var(--accent-ink); display:grid; place-items:center; font-family:var(--mono); font-size:11px; letter-spacing:0}
+  .brand small{display:block; font-family:var(--mono); font-size:9px; letter-spacing:.18em; color:var(--muted); font-weight:400; line-height:1.2}
+  nav.links{display:flex; align-items:center; gap:22px; font-size:13px; color:var(--ink-soft)}
+  nav.links a{position:relative; padding:6px 0}
+  nav.links a::after{content:""; position:absolute; left:0; right:100%; bottom:0; height:1px; background:var(--accent); transition:right .2s ease}
+  nav.links a:hover::after{right:0}
+  .ver-pill{font-family:var(--mono); font-size:11px; border:1px solid var(--line-strong); padding:5px 10px; border-radius:999px; color:var(--muted); white-space:nowrap}
+
+  .hero{padding:74px 0 58px; display:grid; grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr); gap:54px; align-items:end}
+  .kicker{display:flex; align-items:center; gap:10px; font-family:var(--mono); font-size:11px; letter-spacing:.16em; color:var(--accent); text-transform:uppercase; margin:0 0 20px}
+  .kicker::before{content:""; width:34px; height:1px; background:var(--accent)}
+  h1{font-family:var(--serif); font-weight:700; font-size:clamp(42px, 6vw, 78px); line-height:1.12; letter-spacing:-.03em; margin:0 0 24px; text-wrap:balance}
+  h1 em{font-style:normal; color:var(--accent)}
+  .lead{font-size:clamp(15px, 1.7vw, 18px); color:var(--ink-soft); max-width:40em; margin:0 0 32px}
+  .hero-actions{display:flex; flex-wrap:wrap; gap:12px}
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:10px 18px; border:1px solid var(--line-strong); border-radius:2px; font-size:13px; font-weight:600; letter-spacing:.02em; transition:transform .18s ease, background .18s ease, border-color .18s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.primary{background:var(--ink); color:var(--paper); border-color:var(--ink)}
+  .btn.primary:hover{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
+  .btn.ghost:hover{border-color:var(--ink); background:var(--card)}
+
+  .hero-card{position:relative; background:var(--card); border:1px solid var(--line); box-shadow:var(--shadow); padding:26px 26px 22px; overflow:hidden}
+  .hero-card::before{content:""; position:absolute; inset:0 0 auto; height:6px; background:linear-gradient(90deg,var(--accent) 0 33.33%,var(--green) 33.33% 66.66%,var(--amber) 66.66%)}
+  .hero-card h2{font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--muted); font-weight:500; margin:4px 0 18px; text-transform:uppercase}
+  .stat-row{display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding:13px 0; border-bottom:1px solid var(--line)}
+  .stat-row:last-of-type{border-bottom:0}
+  .stat-row .num{font-family:var(--serif); font-size:34px; line-height:1; font-weight:700; letter-spacing:-.02em}
+  .stat-row .lab{font-size:12px; color:var(--muted); text-align:right}
+  .mini-note{margin:14px 0 0; padding-top:14px; border-top:1px dashed var(--line-strong); font-size:12px; color:var(--muted)}
+
+  .section-head{display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin:22px 0 26px}
+  .section-head h2{font-family:var(--serif); font-size:clamp(28px,3.5vw,42px); line-height:1.2; margin:0; letter-spacing:-.02em}
+  .section-head p{margin:0; max-width:28em; color:var(--muted); font-size:13px; text-align:right}
+
+  .volumes{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; padding-bottom:62px}
+  .volume{--vol:var(--accent); position:relative; display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); box-shadow:var(--shadow); padding:24px 22px 20px; min-height:100%; transition:transform .2s ease, border-color .2s ease}
+  .volume::before{content:""; position:absolute; inset:0 auto 0 0; width:5px; background:var(--vol)}
+  .volume:hover{transform:translateY(-4px); border-color:var(--line-strong)}
+  .vol-top{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px}
+  .vol-no{font-family:var(--mono); font-size:11px; color:var(--vol); letter-spacing:.12em}
+  .format{font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px}
+  .volume h3{font-family:var(--serif); font-size:27px; line-height:1.25; margin:0 0 10px; letter-spacing:-.02em}
+  .vol-desc{font-size:13px; color:var(--ink-soft); margin:0 0 20px; flex:1}
+  .vol-stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); margin-bottom:18px}
+  .vol-stats div{background:var(--card); padding:10px 11px}
+  .vol-stats b{display:block; font-family:var(--serif); font-size:20px; line-height:1.2}
+  .vol-stats span{display:block; font-size:10px; color:var(--muted); letter-spacing:.04em; margin-top:2px}
+  .vol-links{display:flex; flex-wrap:wrap; gap:8px}
+  .vol-links .btn{min-height:38px; padding:8px 12px; font-size:12px; flex:1 1 auto}
+  .vol-links .btn.primary{background:var(--vol); border-color:var(--vol); color:var(--accent-ink)}
+  .vol-links .btn.primary:hover{filter:brightness(1.08)}
+
+  .band{border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--paper-deep); padding:52px 0}
+  .feature-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; margin-top:26px}
+  .feature{border-top:2px solid var(--ink); padding-top:16px}
+  .feature .fno{font-family:var(--mono); font-size:11px; color:var(--accent); letter-spacing:.1em}
+  .feature h3{font-family:var(--serif); font-size:20px; margin:8px 0 8px}
+  .feature p{font-size:13px; color:var(--ink-soft); margin:0}
+
+  .notes{padding:58px 0 66px; display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:46px}
+  .notes h2{font-family:var(--serif); font-size:clamp(26px,3vw,36px); margin:0 0 16px; line-height:1.25}
+  .notes p{font-size:14px; color:var(--ink-soft); margin:0 0 13px}
+  .changelog{border-left:1px solid var(--line); padding-left:28px}
+  .changelog h3{font-family:var(--mono); font-size:11px; letter-spacing:.12em; color:var(--muted); font-weight:500; margin:0 0 16px; text-transform:uppercase}
+  .changelog ul{margin:0; padding:0; list-style:none; display:grid; gap:12px}
+  .changelog li{position:relative; padding-left:18px; font-size:13px; color:var(--ink-soft)}
+  .changelog li::before{content:"↳"; position:absolute; left:0; top:0; color:var(--accent); font-family:var(--mono); font-size:11px}
+  .changelog b{color:var(--ink); font-weight:600}
+
+  footer.site{border-top:1px solid var(--line); padding:26px 0 34px; font-size:12px; color:var(--muted)}
+  .foot{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px}
+  .foot a{text-decoration:underline; text-underline-offset:3px; text-decoration-color:var(--line-strong)}
+  .foot a:hover{color:var(--accent)}
+  .disclaimer{max-width:66em; margin:12px 0 0; font-size:11px; line-height:1.7; color:var(--muted)}
+
+  @media (max-width: 920px){
+    .hero{grid-template-columns:1fr; gap:34px; padding-top:54px}
+    .volumes{grid-template-columns:1fr}
+    .feature-grid{grid-template-columns:1fr; gap:20px}
+    .notes{grid-template-columns:1fr; gap:30px}
+    .changelog{border-left:0; border-top:1px solid var(--line); padding:26px 0 0}
+    .section-head{align-items:flex-start; flex-direction:column}
+    .section-head p{text-align:left}
+    nav.links{display:none}
+  }
+  @media (max-width: 520px){
+    .wrap{width:min(100% - 30px, 1180px)}
+    .hero{padding:42px 0 40px}
+    .hero-card{padding:22px 18px 18px}
+    .volume{padding:22px 18px 18px}
+    .vol-links .btn{flex:1 1 100%}
+    .stat-row .num{font-size:30px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important}
+  }
+</style>
+</head>
+<body>
+<div class="film-perf" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="胶卷百科首页">
+      <span class="brand-mark">FS</span>
+      <span>胶卷百科<small>FILM STOCK ENCYCLOPEDIA</small></span>
+    </a>
+    <nav class="links" aria-label="页面导航">
+      <a href="#volumes">三册百科</a>
+      <a href="#features">内容特点</a>
+      <a href="#about">版本说明</a>
+      <a href="https://github.com/zhoumengyang17/film-stock-encyclopedia" rel="noopener">GitHub ↗</a>
+    </nav>
+    <span class="ver-pill">v0.0.0.17 · 2026.12.20</span>
+  </div>
+</header>
+
+<main id="top">
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div>
+      <p class="kicker">Offline Film Reference · 三册合辑</p>
+      <h1 id="hero-title">把每一卷胶片，<br><em>整理成档案。</em></h1>
+      <p class="lead">135、120 与大画幅三册胶卷百科：410 款词条的参数、真实外包装、官方定位、专业分析与出片指南，全部收进可离线打开的单文件 HTML。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#volumes">浏览三册百科 <span aria-hidden="true">↓</span></a>
+        <a class="btn ghost" href="https://github.com/zhoumengyang17/film-stock-encyclopedia" rel="noopener">查看 GitHub 仓库 ↗</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="全站统计">
+      <h2>Collection at a glance</h2>
+      <div class="stat-row"><span class="num">410</span><span class="lab">款胶卷与页片词条</span></div>
+      <div class="stat-row"><span class="num">3</span><span class="lab">册：135 / 120 / 大画幅</span></div>
+      <div class="stat-row"><span class="num">319</span><span class="lab">款附真实外包装实拍</span></div>
+      <div class="stat-row"><span class="num">35 MB</span><span class="lab">HTML · Markdown · TSV</span></div>
+      <p class="mini-note">无需联网或安装依赖，下载后用浏览器打开即可检索、筛选与对比。</p>
+    </aside>
+  </section>
+
+  <section id="volumes" class="wrap" aria-labelledby="volumes-title">
+    <div class="section-head">
+      <h2 id="volumes-title">三册百科</h2>
+      <p>按画幅独立成册，每册都提供网页版、Markdown 文本版与 TSV 数据表。</p>
+    </div>
+    <div class="volumes">
+
+      <article class="volume" style="--vol:#b23a1c">
+        <div class="vol-top"><span class="vol-no">VOL. 01</span><span class="format">135 / 35mm</span></div>
+        <h3>135 胶卷百科</h3>
+        <p class="vol-desc">从日常彩色负片、黑白负片到反转片与电影卷，收录 269 款 135 胶卷，其中 199 款附真实外包装实拍。</p>
+        <div class="vol-stats">
+          <div><b>269</b><span>款词条</span></div>
+          <div><b>38</b><span>个品牌</span></div>
+          <div><b>325</b><span>篇参考文献</span></div>
+          <div><b>199 / 269</b><span>实拍包装</span></div>
+        </div>
+        <div class="vol-links">
+          <a class="btn primary" href="135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html">打开百科 →</a>
+          <a class="btn ghost" href="135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.md">Markdown</a>
+          <a class="btn ghost" href="135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.tsv">TSV</a>
+        </div>
+      </article>
+
+      <article class="volume" style="--vol:#2f5d50">
+        <div class="vol-top"><span class="vol-no">VOL. 02</span><span class="format">120 / Medium Format</span></div>
+        <h3>120 胶卷百科</h3>
+        <p class="vol-desc">覆盖 120 中画幅彩色负片、黑白片与反转片，105 款词条按画幅补充规格、实操与长曝光建议。</p>
+        <div class="vol-stats">
+          <div><b>105</b><span>款词条</span></div>
+          <div><b>30</b><span>个品牌</span></div>
+          <div><b>341</b><span>篇参考文献</span></div>
+          <div><b>91 / 105</b><span>实拍包装</span></div>
+        </div>
+        <div class="vol-links">
+          <a class="btn primary" href="120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html">打开百科 →</a>
+          <a class="btn ghost" href="120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.md">Markdown</a>
+          <a class="btn ghost" href="120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.tsv">TSV</a>
+        </div>
+      </article>
+
+      <article class="volume" style="--vol:#87621f">
+        <div class="vol-top"><span class="vol-no">VOL. 03</span><span class="format">Sheet Film / 4×5–8×10</span></div>
+        <h3>大画幅胶卷百科</h3>
+        <p class="vol-desc">面向 4×5、5×7、8×10 等页片规格，收录 36 款大画幅胶片，附页片实操、倒易律与冲洗建议。</p>
+        <div class="vol-stats">
+          <div><b>36</b><span>款词条</span></div>
+          <div><b>14</b><span>个品牌</span></div>
+          <div><b>341</b><span>篇参考文献</span></div>
+          <div><b>29 / 36</b><span>实拍包装</span></div>
+        </div>
+        <div class="vol-links">
+          <a class="btn primary" href="%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html">打开百科 →</a>
+          <a class="btn ghost" href="%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.md">Markdown</a>
+          <a class="btn ghost" href="%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.tsv">TSV</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="features" class="band" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:0">
+        <h2 id="features-title">案头工具，而不是参数清单</h2>
+        <p>从“这支卷是什么”到“这卷怎么拍、怎么冲”，把散落的信息整理成可查、可比、可离线保存的参考资料。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="fno">01 / LOOK</span>
+          <h3>真实外包装实拍</h3>
+          <p>详情页优先使用真实胶卷盒与暗盒照片，而不是用通用图标或渲染图代替；找不到可靠照片的词条保持留空。</p>
+        </div>
+        <div class="feature">
+          <span class="fno">02 / COMPARE</span>
+          <h3>可检索 · 可筛选 · 可对比</h3>
+          <p>按品牌、工艺、ISO、彩色/黑白、在产状态筛选，支持全文搜索、专业分析六维评分与参数横向对比。</p>
+        </div>
+        <div class="feature">
+          <span class="fno">03 / OFFLINE</span>
+          <h3>单文件离线百科</h3>
+          <p>每册 HTML 的样式、脚本与实拍图都封装在同一个文件中；同时提供 Markdown 与 TSV，便于二次整理和引用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap notes" aria-labelledby="about-title">
+    <div>
+      <h2 id="about-title">关于 0.0.0.17</h2>
+      <p>本版把三册词条统一到同一版本号，并完成逐项复核：135 册 269 款、120 册 105 款、大画幅册 36 款，编号、品牌分组、统计概览与 Markdown / TSV 导出顺序保持一致。</p>
+      <p>收录范围以各册词条表为准。胶卷的在产状态、区域版本与包装会随时间变化，购买前请以厂商与经销商最新信息为准。</p>
+      <p>词条中的引用文献、官方原文与第三方图片版权归原权利人所有，本仓库仅作学习、检索与摄影参考。</p>
+    </div>
+    <div class="changelog">
+      <h3>Changelog · v0.0.0.17</h3>
+      <ul>
+        <li><b>真实包装：</b>135 册详情页改用真实外包装照片，替换此前的 CSS 渲染盒。</li>
+        <li><b>业务卷补录：</b>135 册新增日本国内业务卷 Fujicolor Industrial 100 / 400，并归入 Fujifilm 品牌顺序。</li>
+        <li><b>三册复核：</b>重排编号与品牌索引，修复统计概览、参考文献与导出文件的旧数据。</li>
+        <li><b>数据自检：</b>HTML / Markdown / TSV 顺序、编号、引用与字段完整性全量校验通过。</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <span>胶卷百科 · Film Stock Encyclopedia · v0.0.0.17</span>
+      <span><a href="https://github.com/zhoumengyang17/film-stock-encyclopedia" rel="noopener">GitHub 仓库</a> · 更新于 2026-12-20</span>
+    </div>
+    <p class="disclaimer">免责声明：本页为个人整理的摄影参考资料，不保证所有参数、价格、在产状态与版本信息始终准确；第三方图片来源与文字引用归原作者所有，如有错误或版权问题请通过 GitHub 仓库反馈。</p>
+  </div>
+</footer>
+
+</body>
+</html>
