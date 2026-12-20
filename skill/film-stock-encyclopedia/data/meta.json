@@ -1,0 +1,27 @@
+{
+  "name": "film-stock-encyclopedia",
+  "version": "0.0.0.18",
+  "updated": "2026-12-20",
+  "site": "https://zhoumengyang17.github.io/film-stock-encyclopedia/",
+  "volumes": {
+    "135": {
+      "count": 269,
+      "brands": 38,
+      "in_production": 261
+    },
+    "120": {
+      "count": 105,
+      "brands": 30,
+      "in_production": 101
+    },
+    "LF": {
+      "count": 36,
+      "brands": 14,
+      "in_production": 33
+    }
+  },
+  "total": 410,
+  "guide_chunks": 141,
+  "reference_count": 341,
+  "notes": "结构化数据来自三册百科 v0.0.0.18 的 TSV；引用编号对应 references/guides/09-sources.md。"
+}

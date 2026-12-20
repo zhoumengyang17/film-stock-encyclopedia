@@ -1,0 +1,120 @@
+# 安装与语音使用说明
+
+`film-stock-encyclopedia` 是一个通用 **Agent Skill**：根目录有 `SKILL.md`，自带 410 款胶卷数据、检索脚本（纯 Python 3 标准库）与离线参考文档。任何支持 Agent Skills（`SKILL.md`）的助手都能直接导入；不支持执行脚本的平台可以退化为“知识库 + 指令”模式。
+
+> 压缩包解压后应保留顶层文件夹 `film-stock-encyclopedia/`，其中直接包含 `SKILL.md`、`scripts/`、`data/`、`references/`、`adapters/`。
+
+## 0. 30 秒自检（任何平台通用）
+
+```bash
+cd film-stock-encyclopedia
+python3 scripts/filmstock.py stats
+python3 scripts/filmstock.py show "Portra 400" --format 135
+```
+
+Windows 把 `python3` 换成 `python`。看到 410 款统计和 Portra 400 详情即说明数据与脚本正常。脚本不需要联网，不需要 `pip install`。
+
+## 1. 豆包（豆包桌面版 / 办公模式 / 支持本地 Skills 的客户端）
+
+**方式 A：本地技能目录（推荐，脚本完整可用）**
+
+把整个 `film-stock-encyclopedia` 文件夹放进本机用户技能目录之一（不同版本读取顺序可能不同）：
+
+- `C:\Users\<用户名>\.agents\skills\film-stock-encyclopedia\`
+- 或 `C:\Users\<用户名>\Doubao\skills\film-stock-encyclopedia\`
+
+然后**新开一个对话**，用文字或语音问：“富士100彩色负片怎么样？”、“用胶卷百科对比一下 Portra 400 和 Ultramax 400”。助手会根据 `SKILL.md` 的触发描述自动加载技能并运行脚本。
+
+**方式 B：客户端有“导入技能/插件”入口**
+
+直接上传 `film-stock-encyclopedia-skill.zip`（保持 zip 内顶层文件夹），按界面提示启用。
+
+**方式 C：只支持知识/文件的语音对话**
+
+将 `references/` 下的 16 个 Markdown 文件加入知识库或对话附件，并把 `adapters/generic-knowledge-prompt.md` 粘贴到系统提示/智能体指令里（无脚本模式，见第 5 节）。
+
+> 手机端语音通话能否直接调用本地技能，取决于当前豆包 App 版本是否开放本地 Skills；桌面版/办公模式验证通过后，同一账号支持的客户端会同步可用（以平台实际版本为准）。
+
+## 2. Claude（Claude Code / Claude 桌面版 / Claude.ai）
+
+**Claude Code（终端）**
+
+```bash
+mkdir -p ~/.claude/skills
+unzip film-stock-encyclopedia-skill.zip -d ~/.claude/skills/
+# 或只给当前项目使用：解压到 <项目>/.claude/skills/
+```
+
+重启或新开会话，问“HP5 推两档怎么冲？”即可触发。技能带脚本时 Claude Code 会直接运行 `scripts/filmstock.py`。
+
+**Claude.ai / Claude 桌面 App**
+
+1. 打开 Settings → Capabilities（或 Skills）→ Upload skill，选择 `film-stock-encyclopedia-skill.zip`。
+2. 确认技能开关为开启，并在支持的客户端启用代码执行（Code execution / Analysis），这样 Claude 才能运行 `scripts/filmstock.py`。
+3. 在手机上打开同一账号的 Claude 语音对话，直接问：“阴天拍人像推荐哪款在产彩负？”或“Velvia 50 和 Provia 100F 怎么选？”。
+
+如果关闭代码执行，Claude 仍可读取 `references/` 中的人读文件（知识降级模式），但完整字段查询不如脚本精确。
+
+## 3. ChatGPT / GPT
+
+**A. 支持 Agent Skills 的 ChatGPT / Codex 客户端**
+
+在客户端的 Skills / Plugins 入口上传 `film-stock-encyclopedia-skill.zip`；若使用的是 Codex CLI，可解压到 `~/.codex/skills/film-stock-encyclopedia/`（以你本机版本显示的 skills 目录为准）。
+
+**B. ChatGPT Custom GPT（所有网页/移动端账号都可用，含语音）**
+
+1. 在 ChatGPT 中创建或编辑一个 Custom GPT。
+2. 打开 `adapters/chatgpt-custom-gpt-instructions.md`，全文粘贴到 **Instructions**。
+3. 在 **Knowledge** 上传 `references/` 里的 16 个 Markdown 文件（3 个 `catalog-*.md`、3 个 `films-*.md`、`guides/` 下 10 个 `.md`；Custom GPT 上限 20 个文件，正好够用）。
+4. 保存后，在手机 ChatGPT App 里选择这个 GPT，开启语音模式即可口述提问：“富士 100 彩色负片和业务卷有什么区别？”。
+5. 知识库模式下 GPT 不运行 Python，靠 `catalog-*.md` 定位 + `films-*.md` / `guides/` 作答；精确全文查询建议使用方式 A 或 Claude/Qwen 等可执行脚本的客户端。
+
+## 4. 通义千问 / Qwen
+
+**Qwen Code 等支持 Agent Skills 的客户端**
+
+把 `film-stock-encyclopedia` 文件夹解压到用户技能目录（常见为 `~/.qwen/skills/film-stock-encyclopedia/`，以你的版本显示为准），新会话即可自动触发并运行 Python 脚本。
+
+**通义千问 App / Web 智能体**
+
+1. 新建智能体（或知识库问答），把 `adapters/generic-knowledge-prompt.md` 粘贴到角色/指令。
+2. 在知识/资料中上传 `references/` 下 16 个 Markdown 文件（至少上传 3 个 `catalog-*.md` + 3 个 `films-*.md` + `guides/`）。
+3. 发布后，在通义千问语音对话中选择该智能体，直接语音提问：“120 中画幅有哪些在产反转片？”、“推荐一个便宜的黑白扫街卷”。
+
+若千问客户端版本支持导入技能 zip，则直接导入 `film-stock-encyclopedia-skill.zip` 即可获得脚本能力。
+
+## 5. WorkBuddy 及其他支持 Skills 的桌面助手
+
+- 在 WorkBuddy 的 Skills / 技能管理界面导入 `film-stock-encyclopedia-skill.zip`，或把 `film-stock-encyclopedia/` 解压到它的用户技能目录（以当前版本设置页显示的路径为准）。
+- WorkBuddy 本地执行 Python 时，`scripts/filmstock.py` 可直接调用，得到完整字段与精确筛选结果。
+- 如果当前版本只有“资料库/附件”而不能运行脚本：上传 `references/` 下 16 个 Markdown 文件，粘贴 `adapters/generic-knowledge-prompt.md` 作为指令，按知识降级模式使用。
+
+## 6. 知识降级模式（无脚本平台通用）
+
+适配文件：`adapters/generic-knowledge-prompt.md`；知识文件（共 16 个）：
+
+- `references/catalog-135.md`、`catalog-120.md`、`catalog-large-format.md`
+- `references/films-135.md`、`films-120.md`、`films-large-format.md`
+- `references/guides/00-reading-guide.md` ～ `09-sources.md`
+
+工作流程：先在 `catalog-*.md` 查 ID 与名称 → 在对应 `films-*.md` 按 `**ID:**` 或标题读详情 → 概念题查 `guides/` → 克制作答，未收录就说明未收录。
+
+## 7. 语音使用示例
+
+直接照着说，助手会自动选择 `show / compare / recommend / search / guide`：
+
+- “富士 100 的彩色负片怎么样？普通版和业务卷有什么区别？”
+- “Portra 400 和 Ultramax 400 阴天人像怎么选？”
+- “推荐几款在产的 120 反转片。”
+- “HP5 怎么测光、怎么冲？能推几档？”
+- “黑白 400 度，想要颗粒粗一点、便宜一点的，有什么？”
+- “倒易律失效是什么？夜景长曝光怎么补偿？”
+- “C-41 可以自己冲吗？”
+- “大画幅 4×5 皮腔延长怎么算曝光补偿？”
+
+## 8. 常见问题
+
+- **提示找不到命令 / Python**：确认已解压整个文件夹，使用 `python`（Windows）或 `python3`（macOS/Linux），并 `cd` 到包含 `SKILL.md` 的目录。
+- **搜索“富士100”出来好几款**：这是正常的歧义提示；说“普通版 Fujicolor 100”或“业务卷 Industrial 100”即可锁定。
+- **数据是实时的吗**：不是。数据核对到 2026-12-20，价格/库存需以经销商为准。
+- **能离线用吗**：能。脚本与数据都在本地，不联网即可查询全部 410 款和三册通用指南。

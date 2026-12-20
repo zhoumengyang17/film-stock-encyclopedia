@@ -73,6 +73,16 @@ python -m http.server 8000
 
 Start at [`index.html`](index.html) for the volume portal, or open a volume directly.
 
+## Use as an AI Skill
+
+The same 410-entry encyclopedia is also packaged as a portable **Agent Skill** for Doubao, Claude, ChatGPT / Custom GPT, Qwen, WorkBuddy and other AI assistants — so you can simply ask by text or voice.
+
+- **Download:** [`skill/film-stock-encyclopedia-skill.zip`](skill/film-stock-encyclopedia-skill.zip)
+- **Skill folder:** [`skill/film-stock-encyclopedia/`](skill/film-stock-encyclopedia/) — `SKILL.md`, offline Python query CLI (`scripts/filmstock.py`, standard library only), `data/`, `references/`, platform adapters and install guide
+- **Installation & voice examples:** [`skill/film-stock-encyclopedia/INSTALL.md`](skill/film-stock-encyclopedia/INSTALL.md)
+
+Try saying: “富士100彩色负片怎么样？” / “Portra 400 和 Ultramax 400 怎么选？” / “推荐几款在产的 120 反转片” / “HP5 怎么冲？”. The skill answers with a short spoken conclusion first, then detailed parameters and practical notes, and clearly says when an entry is not in the dataset instead of guessing.
+
 ## Repository layout
 
 ```text
@@ -88,6 +98,9 @@ film-stock-encyclopedia/
 ├── 大画幅胶卷百科_0.0.0.18.md           # Large-format volume — Markdown
 ├── 大画幅胶卷百科_0.0.0.18.tsv          # Large-format volume — TSV
 ├── docs/assets/                       # Real UI screenshots used in the READMEs
+├── skill/
+│   ├── film-stock-encyclopedia/       # Agent Skill: SKILL.md + scripts + data + references + adapters + INSTALL.md
+│   └── film-stock-encyclopedia-skill.zip  # Ready-to-import skill package
 ├── README.md                          # English README (this file)
 ├── README.zh-CN.md                    # 简体中文 README
 └── .nojekyll                          # Serve files on GitHub Pages without Jekyll

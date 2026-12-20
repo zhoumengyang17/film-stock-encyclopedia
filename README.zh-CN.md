@@ -73,6 +73,16 @@ python -m http.server 8000
 
 入口页为 [`index.html`](index.html)，也可以直接打开任意一册。
 
+## 作为 AI Skill 使用
+
+同一套 410 款胶卷资料现已封装为可移植的 **Agent Skill**，支持豆包、Claude、ChatGPT / Custom GPT、通义千问、WorkBuddy 等 AI 助手——可以直接用文字或语音提问调用。
+
+- **下载：** [`skill/film-stock-encyclopedia-skill.zip`](skill/film-stock-encyclopedia-skill.zip)
+- **技能文件夹：** [`skill/film-stock-encyclopedia/`](skill/film-stock-encyclopedia/) — 含 `SKILL.md`、离线 Python 查询脚本（`scripts/filmstock.py`，仅用标准库）、`data/`、`references/`、各平台适配提示词与安装说明
+- **安装步骤与语音示例：** [`skill/film-stock-encyclopedia/INSTALL.md`](skill/film-stock-encyclopedia/INSTALL.md)
+
+可以直接问：①「富士100彩色负片怎么样？」②「Portra 400 和 Ultramax 400 怎么选？」③「推荐几款在产的 120 反转片」④「HP5 怎么冲？」。技能会先用一两句口语给结论，再给详细参数与实拍建议；资料未收录的型号会明确说明，不会编造。
+
 ## 仓库结构
 
 ```text
@@ -88,6 +98,9 @@ film-stock-encyclopedia/
 ├── 大画幅胶卷百科_0.0.0.18.md           # 大画幅册 — Markdown
 ├── 大画幅胶卷百科_0.0.0.18.tsv          # 大画幅册 — TSV
 ├── docs/assets/                       # README 使用的真实界面截图
+├── skill/
+│   ├── film-stock-encyclopedia/       # Agent Skill：SKILL.md + 脚本 + 数据 + 参考文档 + 平台适配 + 安装说明
+│   └── film-stock-encyclopedia-skill.zip  # 可直接导入的技能压缩包
 ├── README.md                          # English README
 ├── README.zh-CN.md                    # 简体中文 README（本文件）
 └── .nojekyll                          # GitHub Pages 原样发布文件

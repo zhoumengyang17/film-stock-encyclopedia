@@ -1,0 +1,344 @@
+# 参考文献总表（References）
+
+Citation IDs used by the encyclopedia entries.
+- [R01] Wikipedia. List of photographic films[百科条目]. 2026. https://en.wikipedia.org/wiki/List_of_photographic_films（访问日期 2026-12-20）
+- [R02] 藤野不是藤原. 【🎞️炮塔400】出片操作全指南[小红书社区笔记（作者原文＋评论区）]. 2026-01-23. https://www.xiaohongshu.com/explore/69731fd5000000001a024ac5?xsec_token=AB-antq0YgzbTBnLFM6_wVkFwr8i4DNYpoU_GotZ6qqcE=&xsec_source=pc_user（访问日期 2026-12-20）
+- [R03] Eastman Kodak Company. KODAK PORTRA 400 Film Technical Data Sheet (E-4050)[官方数据表]. 2025. https://kodakprofessional.com/sites/default/files/2025-07/e4050.pdf（访问日期 2026-12-20）
+- [R04] Eastman Kodak Company. KODAK EKTAR 100 Film Technical Data Sheet (E-4046)[官方数据表]. 2025. https://www.kodakprofessional.com/sites/default/files/2025-07/e4046.pdf（访问日期 2026-12-20）
+- [R05] Eastman Kodak Company. KODAK TRI-X 400 Film Technical Data Sheet (F-4017)[官方数据表]. 2024. https://business.kodakmoments.com/sites/default/files/files/resources/f4017_TriX.pdf（访问日期 2026-12-20）
+- [R06] Eastman Kodak Company. EKTACHROME E100 Film FAQs (2024)[官方 FAQ]. 2024. https://kodakprofessional.com/sites/default/files/wysiwyg/E100%20FAQs%20PDF%202024.pdf（访问日期 2026-12-20）
+- [R07] Eastman Kodak Company. Ektachrome E100 35mm Technical Data Sheet[官方数据表]. 2024. https://cdn.shopify.com/s/files/1/0848/9923/4109/files/Ektachrome_E100_35mm_Technical_Data_Sheet.pdf（访问日期 2026-12-20）
+- [R08] FUJIFILM Corporation. FUJICHROME Velvia 100 Professional Datasheet[官方数据表]. 2020. https://asset.fujifilm.com/www/in/files/2020-07/053a4dd52b58d6f75cd3ad35dd03998c/films_velvia-100_datasheet_01.pdf（访问日期 2026-12-20）
+- [R09] FUJIFILM Corporation. FUJIFILM Professional Film Data Guide[官方数据指南]. 2020. https://asset.fujifilm.com/www/us/files/2020-04/9cdee030ab7fc76bbcfddbcd38650038/ProfessionalFilmDataGuide.pdf（访问日期 2026-12-20）
+- [R10] CineStill Film. How do I rate CineStill 800Tungsten?[官方帮助文档]. 2024. https://help.cinestillfilm.com/hc/en-us/articles/360028874632-How-do-I-rate-CineStill-800Tungsten（访问日期 2026-12-20）
+- [R11] CineStill Film. Frequently Asked Questions[官方 FAQ]. 2024. https://cinestill.myshopify.com/pages/frequently-asked-questions（访问日期 2026-12-20）
+- [R12] CineStill Film. When should I push CineStill 800Tungsten?[官方帮助文档]. 2024. https://help.cinestillfilm.com/hc/en-us/articles/360028874892-When-should-I-push-CineStill-800Tungsten-（访问日期 2026-12-20）
+- [R13] Brooklyn Film Camera. CineStill 800T Review: The Night Photography Film[专业店铺评测]. 2023. https://brooklynfilmcamera.com/blogs/guides/cinestill-800t-review-the-night-photography-film（访问日期 2026-12-20）
+- [R14] Camera Dojo. Sunny 16 Rule[摄影教学]. 2023. https://cameradojo.com/techniques/sunny-16-rule/（访问日期 2026-12-20）
+- [R15] 苏州大学. 摄影曝光与测光（教学资料）[高校教学资料 PDF]. 2024. https://mec.suda.edu.cn/_upload/article/files/97/a8/e3b3cd754c00908d7fb0bc999676/1e2fd0df-180e-44de-ab93-65362e772cc0.pdf（访问日期 2026-12-20）
+- [R16] 蜂鸟网. 阳光十六法则[摄影媒体]. 2016. https://qicai.fengniao.com/526/5266356.html（访问日期 2026-12-20）
+- [R17] The Darkroom. Light Meter Photography: A Beginner's Guide[专业冲扫实验室指南]. 2023. https://thedarkroom.com/light-meter-photography/（访问日期 2026-12-20）
+- [R18] Lomography. Everything You Need to Know About Metering in Film Photography[胶片媒体教程]. 2023. https://lomography.com.sg/magazine/349899-everything-you-need-to-know-about-metering-in-film-photography（访问日期 2026-12-20）
+- [R19] Johnny Patience. Metering for Film[摄影师博客]. 2022. https://www.johnnypatience.com/blog/metering-for-film（访问日期 2026-12-20）
+- [R20] Kubus Photo. Ilford HP5 vs Tri-X[冲扫店对比评测]. 2023. https://www.kubusphoto.com/blog/ilford-hp5-vs-tri-x（访问日期 2026-12-20）
+- [R21] Daydream Film. Kodak Ektar 100 Review[胶片评测]. 2024. https://daydreamfilm.app/blog/film-reviews/kodak-ektar-100-review（访问日期 2026-12-20）
+- [R22] 新华网. 乐凯 C200 彩色胶卷复产报道[通讯社新闻]. 2025-07-17. http://www.news.cn/20250717/83f3398277994796a375c96ff54bf8a5/c.html（访问日期 2026-12-20）
+- [R23] The Societies. Kodak Revives Kodacolor Line with Two New Color Negative Films: Kodacolor 100 and 200[行业新闻]. 2025-10-03. https://thesocieties.net/blog/2025/10/03/kodak-revives-kodacolor-line-with-two-new-color-negative-films-kodacolor-100-and-200/（访问日期 2026-12-20）
+- [R24] 腾讯新闻. 柯达 Kodacolor 彩色负片报道[新闻门户]. 2025-10-04. https://view.inews.qq.com/k/20251004A05ZGW00?no-redirect=1（访问日期 2026-12-20）
+- [R25] Analog Photo Today. Harman / Ilford 2026 News[行业新闻]. 2026. https://analogphotoday.com/photography-news/harman-ilford-2026-news/（访问日期 2026-12-20）
+- [R26] B&H Explora. Harman Color Journey Continues with New Phoenix II 200 Film[行业新闻]. 2025. https://www.bhphotovideo.com/explora/photography/news/harman-color-journey-continues-with-new-phoenix-ii-200-film/BI/23422（访问日期 2026-12-20）
+- [R27] Phototrend. Harman Phoenix 125[行业新闻]. 2026-08. https://phototrend.fr/2026/08/harman-phoenix-125/（访问日期 2026-12-20）
+- [R28] Film Photo. Harman Phoenix Update[行业新闻]. 2026. https://www.film-photo.net/articles/harman-phoenix-update（访问日期 2026-12-20）
+- [R29] Ilfocolor. Ilfochrome Color Reversal Film 24 exp[官方产品页]. 2026. https://ilfocolor.com/products/ilfochrome-color-reversal-film-24-exp/（访问日期 2026-12-20）
+- [R30] Ikigai Film Lab. Lucky Color C400 120 Film[冲扫店产品页]. 2026. https://ikigaifilmlab.com.au/store/lucky-color-c400-120-film（访问日期 2026-12-20）
+- [R31] 云暗房FM_CloudarkRoom. 胶片新手Q＆A：测光到底该测哪里？[小红书社区笔记（正文＋21 条评论）]. 2026. https://www.xiaohongshu.com/explore/6a11dcf90000000008003dec?xsec_token=ABVC3KevSOfruqbHd1aLsbbyEOfL2b15PRaE4bu07bsBQ=&xsec_source=pc_user（访问日期 2026-12-20）
+- [R32] Wikipedia. Sunny 16 rule[百科条目]. 2026. https://en.wikipedia.org/wiki/Sunny_16_rule（访问日期 2026-12-20）
+- [R33] Wikipedia. Zone System[百科条目]. 2026. https://en.wikipedia.org/wiki/Zone_System（访问日期 2026-12-20）
+- [R34] Wikipedia. Reciprocity (photography)[百科条目]. 2026. https://en.wikipedia.org/wiki/Reciprocity_(photography)（访问日期 2026-12-20）
+- [R35] Wikipedia. Push processing[百科条目]. 2026. https://en.wikipedia.org/wiki/Push_processing（访问日期 2026-12-20）
+- [R36] Wikipedia. C-41 process[百科条目]. 2026. https://en.wikipedia.org/wiki/C-41_process（访问日期 2026-12-20）
+- [R37] Wikipedia. E-6 process[百科条目]. 2026. https://en.wikipedia.org/wiki/E-6_process（访问日期 2026-12-20）
+- [R38] Wikipedia. Photographic film[百科条目]. 2026. https://en.wikipedia.org/wiki/Photographic_film（访问日期 2026-12-20）
+- [R39] Wikipedia. Film speed[百科条目]. 2026. https://en.wikipedia.org/wiki/Film_speed（访问日期 2026-12-20）
+- [R40] Eastman Kodak Company. Form 10-K Annual Report for Fiscal Year 2024[官方年报（SEC 10-K）]. 2025. https://investor.kodak.com/static-files/c0a99669-c362-40b7-9bf1-456945a67d89（访问日期 2026-12-20）
+- [R41] FilmProcessing.co.uk. The Best 35mm Films: According To You In 2025[年度读者评选（2025）]. 2026-01. https://www.filmprocessing.co.uk/post/best-35mm-films-according-to-you-in-2025/（访问日期 2026-12-20）
+- [R42] Film Photo (FilmFocus). Kodak Overtakes Fujifilm as the Most-Used Brand: Results of the 2025 Film Photography Survey[行业调查（2025 年度）]. 2026-08. https://www.film-photo.net/en/articles/film-survey-2025-result（访问日期 2026-12-20）
+- [R43] Kodak Alaris. Black & White | Kodak Professional[官方产品页]. 2026. https://kodakprofessional.com/pt-br/photographers/film/black-white（访问日期 2026-12-20）
+- [R44] The Darkroom. Portra 400 Film Reviews & Photos[冲扫店评测]. 2024. https://thedarkroom.com/film/portra-400/（访问日期 2026-12-20）
+- [R45] Long Weekend. Kodak Portra 400 Review | The Film Stock Everyone Loves[独立评测]. 2025-10-13. https://longweekendgear.com/blogs/zine/kodak-portra-400-review-the-film-stock-everyone-loves（访问日期 2026-12-20）
+- [R46] Kubus Photo. Best Film for Portraits[冲扫店对比评测]. 2026. https://www.kubusphoto.com/blog/best-film-for-portraits（访问日期 2026-12-20）
+- [R47] Digital Camera World. The best film for 35mm cameras, roll film, and sheet film in 2026[媒体评测]. 2026-10-09. https://www.digitalcameraworld.com/buying-guides/best-film（访问日期 2026-12-20）
+- [R48] Camera Dojo. Kodak Ektar 100: Reviews, Price and How to Shoot It[评测汇总]. 2026-10-28. https://cameradojo.com/film/kodak-ektar-100/（访问日期 2026-12-20）
+- [R49] EMULSIVE. Packing light for the Congo: Two countries, one river, eight film stocks[摄影师评测]. 2019-10-29. https://emulsive.org/articles/packing-light-for-the-congo-two-countries-one-river-eight-film-stocks（访问日期 2026-12-20）
+- [R50] Jake Horn Photography. Kodak Gold 200 Review[摄影师评测]. 2022-11-13. https://jakehornphotography.com/blog/kodakgold200（访问日期 2026-12-20）
+- [R51] Parallax Photographic Coop. Kodak Gold 200 120 Film Review[店铺评测]. 2022-04-11. https://parallaxphotographic.coop/kodak-gold-200-120-film-review/（访问日期 2026-12-20）
+- [R52] Kodak Moments. Kodak Moments Announces New 120 Format Gold 200 Film (Press Release)[官方新闻稿]. 2022-03-16. https://www.kodakprofessional.com/sites/default/files/wysiwyg/pro/resources/Gold%20120%20Press%20Release.pdf（访问日期 2026-12-20）
+- [R53] The Darkroom. TRI-X 400 Film Reviews & Photos[冲扫店评测]. 2024. https://thedarkroom.com/film/tri-x-400/（访问日期 2026-12-20）
+- [R54] Analogue Wonderland. Best Black and White 35mm Film: Top Picks for Every Use[社区评分与选购指南]. 2026-11-19. https://analoguewonderland.co.uk/blogs/film-photography-blog/best-black-and-white-35mm-films（访问日期 2026-12-20）
+- [R55] Digital Camera World. Ilford HP5 Plus 35mm film review: monochrome magnificence[媒体评测]. 2024-01-16. https://www.digitalcameraworld.com/reviews/ilford-hp5-plus-review（访问日期 2026-12-20）
+- [R56] EMULSIVE. Film review: ILFORD HP5 PLUS in 35mm, 120 and sheet formats[评测]. 2017-11-23. https://emulsive.org/reviews/film-reviews/ilford-film-reviews/ilford-hp5-plus-in-35mm-120-and-sheet-formats（访问日期 2026-12-20）
+- [R57] Ilford Photo. HP5 PLUS, 35mm, 24 EXP 产品页[官方产品页]. 2026. https://www.ilfordphoto.ca/product/hp5-plus-35mm-24-exp/（访问日期 2026-12-20）
+- [R58] Digital Camera World. Fujifilm Superia X-TRA 400 35mm film review[媒体评测]. 2023-02-15. https://www.digitalcameraworld.com/reviews/fujifilm-superior-x-tra-400-35mm-film-review（访问日期 2026-12-20）
+- [R59] The Darkroom. FUJIFILM Superia X-TRA 400 - Film Review[冲扫店评测]. 2024. https://thedarkroom.com/film/superia-x-tra-400/（访问日期 2026-12-20）
+- [R60] The Darkroom. FujiColor 200 Film Reviews & Photos[用户评论]. 2022. https://thedarkroom.com/film/fujicolor-200/reviews/（访问日期 2026-12-20）
+- [R61] 50mmF2. Fujifilm Fujicolor C200 Film Review[评测]. 2021-06-04. https://50mmf2.com/writings/fujifilm-fujicolor-c200-film-review（访问日期 2026-12-20）
+- [R62] AnalogJan. Love It or Hate It? Fujicolor c200 Review[评测]. 2024-09-20. https://analogjan.com/2021/08/13/love-it-or-hate-it-fujicolor-c200-review/（访问日期 2026-12-20）
+- [R63] Ken Rockwell. Fuji Velvia 50 Review & Sample Images[器材评测]. 2024-04-23. https://www.kenrockwell.com/fuji/velvia-50.htm（访问日期 2026-12-20）
+- [R64] Alex Burke Photography. Color Film Choices for Landscapes[摄影师评测]. 2023-04-20. https://www.alexburkephoto.com/blog/2013/02/25/color-film-choices-for-landscapes（访问日期 2026-12-20）
+- [R65] PhotographyReview. Fujifilm Fujichrome Velvia 50 Slide Film user reviews[用户评分]. 2021-03-25. http://www.photographyreview.com/product/film/slide-film/fujifilm/fujichrome-velvia-50.html（访问日期 2026-12-20）
+- [R66] FUJIFILM. Product Information Bulletin NEOPAN 100 ACROS II (135)[官方数据表]. 2021-11. https://asset.fujifilm.com/master/emea/files/2021-11/1948347ece68885a07d688d9e21a217f/films_neopan100acros2_135_01_0.pdf（访问日期 2026-12-20）
+- [R67] The Darkroom. Acros II Film Reviews & Photos[用户评论]. 2024. https://thedarkroom.com/film/acros-ii/（访问日期 2026-12-20）
+- [R68] CineStill Film. The CineStill Film Family: A Photographer's Guide to Our 4 Film Emulsions[官方指南]. 2025-02-14. https://cinestillfilm.com/blogs/news/cinestill-film-stock-primer（访问日期 2026-12-20）
+- [R69] Kubus Photo. CineStill 800T: How to Shoot It Day, Night and at ISO 500[冲扫店指南]. 2026. https://www.kubusphoto.com/blog/cinestill-800t-guide（访问日期 2026-12-20）
+- [R70] Kodak Alaris. KODAK PROFESSIONAL T-MAX 400 Film (F-4043)[官方数据表]. 2024. https://business.kodakmoments.com/sites/default/files/files/resources/tmax400f4043.pdf（访问日期 2026-12-20）
+- [R71] Kodak Alaris. Black & White | Kodak Professional（T-MAX 100/400）[官方产品页]. 2026. https://www.kodakprofessional.com/photographers/film/black-white（访问日期 2026-12-20）
+- [R72] The Darkroom. Portra 800 Film Reviews & Photos[冲扫店评测]. 2024. https://thedarkroom.com/film/portra-800/（访问日期 2026-12-20）
+- [R73] Analogue Wonderland. Best Film for Night Photography: 5 Low-Light Picks[社区统计]. 2026-12-07. https://analoguewonderland.co.uk/blogs/film-photography-blog/5-best-films-for-night-low-light-photography-handpicked-by-the-analogue-community（访问日期 2026-12-20）
+- [R74] Eastman Kodak Company. New EKTACHROME Films to Begin Shipping (Press Release)[官方新闻稿]. 2018-09-18. https://www.kodak.com/en/company/press-release/ektachrome-film-begins-shipping（访问日期 2026-12-20）
+- [R75] Ikigai Film Lab. One Roll - New Kodak Ektachrome E100 Review[评测]. 2018-10-20. https://ikigaifilmlab.com.au/bloghome/2018/10/13/new-kodak-ektachrome-e100-one-roll-review-coming-soon（访问日期 2026-12-20）
+- [R76] EMULSIVE. My first time with slide film: new Kodak EKTACHROME E100[评测]. 2018-11-28. https://emulsive.org/reviews/my-first-time-with-slide-film-new-kodak-ektachrome-e100（访问日期 2026-12-20）
+- [R77] FUJIFILM. FUJICHROME PROVIA 100F Professional [RDPIII] Data Sheet[官方数据表]. 2021. https://www.fujifilm.com.hk/products/professional_films/pdf/provia_100f_datasheet.pdf（访问日期 2026-12-20）
+- [R78] The Boston Film. Fujifilm Provia 100F Review: The Natural Slide Film[评测]. 2026-08-14. https://thebostonfilm.com/blog/fujifilm-provia-100f-review/（访问日期 2026-12-20）
+- [R79] The Darkroom. FUJIFILM Provia 100f - Film Review[冲扫店评测]. 2024. https://thedarkroom.com/film/provia-100f/（访问日期 2026-12-20）
+- [R80] Ilford Photo. DELTA 3200 PROFESSIONAL 产品页[官方产品页]. 2026. https://www.ilfordphoto.ca/product/delta-3200-professional-bulk-length-film/（访问日期 2026-12-20）
+- [R81] Analogue Wonderland. Film Review Ilford Delta 3200[评测]. 2022-09-21. https://analoguewonderland.co.uk/blogs/film-review/film-review-ilford-delta-3200（访问日期 2026-12-20）
+- [R82] Ilford Photo. XP2 SUPER 35mm Film, 24 EXP 产品页[官方产品页]. 2026. https://www.ilfordphoto.ca/product/xp2-super-35mm-film-24-exp/（访问日期 2026-12-20）
+- [R83] Digital Camera World. Ilford XP2 Super 35mm film review: where black and white meets color[媒体评测]. 2024-01-29. https://www.digitalcameraworld.com/reviews/ilford-xp2-super-35mm-film-review-where-black-and-white-meets-color（访问日期 2026-12-20）
+- [R84] Digital Camera World. Kentmere Pan 400 review: affordable black and white film photography[媒体评测]. 2023-06-01. https://www.digitalcameraworld.com/reviews/kentmere-pan-400-review-affordable-black-and-white-film-photography（访问日期 2026-12-20）
+- [R85] Ilford Photo. Kentmere 400 135-24 B/W Film 产品页[官方产品页]. 2026. https://www.ilfordphoto.ca/product/kentmere-400-135-24-b-w-film/（访问日期 2026-12-20）
+- [R86] FOMA BOHEMIA. FOMAPAN 400 Action 产品目录[官方技术资料]. 2026. https://files.ecommercedns.uk/254681/6e196f024c13feead1825eeb55be0854.pdf（访问日期 2026-12-20）
+- [R87] FilmProcessing.co.uk. Fomapan 400 Vs Kentmere 400 In Review[评测]. 2025. https://www.filmprocessing.co.uk/post/fomapan-400-vs-kentmere-400/（访问日期 2026-12-20）
+- [R88] Digital Camera World. Harman Phoenix 200 35mm film review[媒体评测]. 2024-01-27. https://www.digitalcameraworld.com/reviews/harman-phoenix-200-35mm-film-review（访问日期 2026-12-20）
+- [R89] Parallax Photographic Coop. Harman Phoenix 200 Film Review[店铺评测]. 2023-12-08. https://parallaxphotographic.coop/harman-phoenix-200-film-review/（访问日期 2026-12-20）
+- [R90] FOMEI. Colour film HARMAN Phoenix II: Journey continues![行业新闻]. 2025-07-16. https://www.fomei.com/en/blog/colour-film-harman-phoenix-ii-journey-continues（访问日期 2026-12-20）
+- [R91] Filmphotography.eu. Harman Red 125 - Guide for the redscale film[胶片数据库]. 2025-03-26. https://filmphotography.eu/en/film/harman-red-125/（访问日期 2026-12-20）
+- [R92] The Darkroom. Ultramax 400 Film Reviews & Photos[冲扫店评测]. 2024. https://thedarkroom.com/film/ultramax-400/（访问日期 2026-12-20）
+- [R93] Analogue Wonderland. Kodak UltraMax 400 Review: Sample Photos, Specs & Verdict[社区评测]. 2026-11-19. https://analoguewonderland.co.uk/blogs/film-review/kodak-ultramax-400-review（访问日期 2026-12-20）
+- [R94] Dodo Film Lab. Kodak ProImage 100 Film Review with Sample Photos[评测]. 2026-07-17. https://dodofilmlab.co.uk/articles/kodak-proimage-100-film-review-with-sample-photos（访问日期 2026-12-20）
+- [R95] The Darkroom. Proimage 100 Film Reviews & Photos[用户评论]. 2026-02-26. https://thedarkroom.com/film/proimage-100/reviews/（访问日期 2026-12-20）
+- [R96] Expert Reviews. Best camera film 2024[媒体评测]. 2024-01-17. https://www.expertreviews.co.uk/technology/printing-cameras/best-camera-film（访问日期 2026-12-20）
+- [R97] Eastman Kodak Company (PR Newswire). Kodak Continues to Enhance Award-Winning Professional Film Portfolio (Press Release)[官方新闻稿]. 2010-09-14. https://www.prnewswire.com/news-releases/kodak-continues-to-enhance-award-winning-professional-film-portfolio-102848974.html（访问日期 2026-12-20）
+- [R98] Photoxels. Kodak EKTAR 100 in 120 Format[行业新闻]. 2009-02-17. https://www.photoxels.com/kodak-ektar-100-in-120-format/（访问日期 2026-12-20）
+- [R99] Photon Detector. Kodak press release: New KODAK PROFESSIONAL EKTAR 100 Film[行业新闻（转载官方稿）]. 2008-09-15. https://photondetector.com/blog/tag/negative/（访问日期 2026-12-20）
+- [R100] Eastman Kodak Company. KODAK GOLD 200 Film Technical Data (E7022)[官方数据表]. 2020. https://business.kodakmoments.com/sites/default/files/files/products/E7022.pdf（访问日期 2026-12-20）
+- [R101] Eastman Kodak Company. KODAK ULTRA MAX 400 Film Technical Data (E7023)[官方数据表]. 2017. https://apps.kodakmoments.com/wp-content/uploads/2017/07/E7023_max_400.pdf（访问日期 2026-12-20）
+- [R102] ILFORD. TECHNICAL INFORMATION FP4 PLUS[官方数据表]. 2023-02. https://ilford.co.jp/photo/wp-content/uploads/2023/02/TDS_FP4PLUS.pdf（访问日期 2026-12-20）
+- [R103] 富士胶片（中国）. 胶卷（负片与反转片产品页）[官方产品页]. 2026. https://www.fujifilm.com.cn/cn/zh-hans/consumer/films/negative-and-reversal（访问日期 2026-12-20）
+- [R104] Camera Dojo. Kodak Tri-X 400: Reviews, Price and How to Shoot It[评测汇总]. 2026-10-28. https://cameradojo.com/film/kodak-tri-x-400/（访问日期 2026-12-20）
+- [R105] Camera Dojo. Portra 400 vs 800: Grain, Speed, Price and Which to Buy[评测汇总]. 2026-10-28. https://cameradojo.com/film/portra-400-vs-800/（访问日期 2026-12-20）
+- [R106] SPUR. TO PUSH, OR NOT TO PUSH? Kodak T-Max 100 und T-Max 400[技术评测]. 2020. https://spur-photo.com/wp-content/uploads/Photoklassik-Artikel-SHADOWmax.pdf（访问日期 2026-12-20）
+- [R107] Eastman Kodak Company. KODAK PROFESSIONAL PORTRA 160NC/160VC/400NC/400VC/800 Films Technical Data[官方数据表]. 2010. https://business.kodakmoments.com/sites/default/files/files/resources/KODAK-PROFESSIONAL-PORTRA160nc160vc400nv400vc800.pdf（访问日期 2026-12-20）
+- [R108] Eastman Kodak Company. KODAK PROFESSIONAL PORTRA 800 Film (E-4040) Technical Data[官方数据表]. 2020. https://cdn.shopify.com/s/files/1/0660/2299/8229/files/kodak_portra_800_tech_data.pdf（访问日期 2026-12-20）
+- [R109] C&EN (American Chemical Society). Film photography is coming back. Can manufacturers keep up?[行业媒体]. 2026-04-06. https://cen.acs.org/business/specialty-chemicals/Film-photography-coming-back-manufacturers/104/web/2026/04（访问日期 2026-12-20）
+- [R110] DPReview. Harman's new Phoenix 200 II film promises improvements across the board[行业新闻]. 2025-07-18. https://www.dpreview.com/articles/3922736268/harman-s-new-phoenix-200-ii-film-promises-improvements-across-the-board（访问日期 2026-12-20）
+- [R111] Kodak Alaris. 柯达专业版 PORTRA 400 胶片（官方产品页）[官方产品页]. 2026. https://www.kodakprofessional.com/zh-hans/photographers/film/color/kedazhuanyebanportra-400jiaopian/516（访问日期 2026-12-20）
+- [R112] Kodak Alaris. 柯达专业 EKTAR 100 胶片（官方产品页）[官方产品页]. 2026. https://www.kodakprofessional.com/zh-hans/photographers/film/color/kedazhuanyeektar-100jiaopian/530（访问日期 2026-12-20）
+- [R113] Kodak Alaris. KODAK PROFESSIONAL EKTACHROME Film E100（官方产品页）[官方产品页]. 2026. https://www.kodakprofessional.com/photographers/film/color/kodak-professional-ektar-100-film/531（访问日期 2026-12-20）
+- [R114] Kodak Alaris. 专业彩色电影（柯达专业彩色负片聚合页）[官方产品页]. 2026. https://www.kodakprofessional.com/zh-hans/photographers/film/zhuanyecaisedianying（访问日期 2026-12-20）
+- [R115] Kodak Alaris. 柯达专业版 PORTRA 160 胶片（官方产品页）[官方产品页]. 2026. https://www.kodakprofessional.com/zh-hans/photographers/film/color/kedazhuanyebanportra-160jiaopian/529（访问日期 2026-12-20）
+- [R116] Eastman Kodak Company. KODAK GOLD 200 Film（官方产品页）[官方产品页]. 2026. https://www.kodak.com/en/still-film/product/consumer/gold-200-film/（访问日期 2026-12-20）
+- [R117] Kodak Alaris. 日常电影（UltraMax 400 / 金 200 聚合页）[官方产品页]. 2026. https://kodakprofessional.com/zh-hans/photographers/film/richangdianying（访问日期 2026-12-20）
+- [R118] Eastman Kodak Company. KODAK ULTRAMAX 400 Film（官方产品页）[官方产品页]. 2026. https://www.kodak.com/en/still-film/product/consumer/ultramax-400-film/（访问日期 2026-12-20）
+- [R119] Kodak Alaris. 柯达专业 T-MAX 400 胶片（官方产品页）[官方产品页]. 2026. https://www.kodakprofessional.com/zh-hans/photographers/film/black-white/kodak-professional-t-max-400-film/526（访问日期 2026-12-20）
+- [R120] Kodak Alaris. 柯达专业 TRI-X 胶片（官方产品页）[官方产品页]. 2026. https://kodakprofessional.com/zh-hans/photographers/film/black-white/kodak-professional-tri-x-films/515（访问日期 2026-12-20）
+- [R121] Eastman Kodak Company. KODAK TRI-X 400 Black & White Negative Film（官方产品页）[官方产品页]. 2026. https://www.kodak.com/en/still-film/product/professional/tri-x-400-film/（访问日期 2026-12-20）
+- [R122] Kodak Alaris. Film noir et blanc professionnel（T-MAX 100/400/P3200 官方聚合页）[官方产品页]. 2026. https://www.kodakprofessional.com/fr/photographers/film/film-noir-et-blanc-professionnel（访问日期 2026-12-20）
+- [R123] Kodak Alaris. Kodak Professional 产品册（Catalogue）[官方目录]. 2026. https://kodakprofessional.com/sites/default/files/files/resources/Kodak%20Catalogue%20-%20Final%20-%20High%20Res%20%28Print%29.pdf（访问日期 2026-12-20）
+- [R124] FUJIFILM Corporation. 底片（负片与反转片）（富士软片台湾官方产品页）[官方产品页]. 2026. https://www.fujifilm.com/tw/zh-tw/consumer/films/negative-and-reversal（访问日期 2026-12-20）
+- [R125] ILFORD Photo. 胶片系列（ILFORD 中国官方产品页）[官方产品页]. 2026. https://ilfordphoto.com.cn/film-range/（访问日期 2026-12-20）
+- [R126] CineStill Film. CineStill 全系列产品页[官方产品页]. 2026. https://cinestillfilm.com/collections/cinestill（访问日期 2026-12-20）
+- [R127] CineStill Film. CineStill BwXX Black and White Negative Film（官方产品页）[官方产品页]. 2026. https://cinestillfilm.com/products/bwxx-double-x-36exp-135-black-and-white-motion-picture-negative-film（访问日期 2026-12-20）
+- [R128] Lomography. LomoChrome Films 官方系列页[官方产品页]. 2026. https://shop.lomography.com/uk/film/lomochrome-film（访问日期 2026-12-20）
+- [R129] Lomography. All Film 全系列官方页[官方产品页]. 2026. https://shop.lomography.com/us/film/all（访问日期 2026-12-20）
+- [R130] ADOX. ADOX CHS 100 II（官方产品页）[官方产品页]. 2026. https://www.adox.de/adox-pellicole/adox-chs-100-ii/（访问日期 2026-12-20）
+- [R131] ADOX. ADOX SCALA 50（官方产品页）[官方产品页]. 2026. https://www.adox.de/Photo/scala-50/（访问日期 2026-12-20）
+- [R132] ADOX. ADOX HR-50 with Speed boost（官方产品页）[官方产品页]. 2026. https://www.adox.de/hr50-en/（访问日期 2026-12-20）
+- [R133] FOMA BOHEMIA spol. s r.o.. Black & White film（官方产品目录）[官方目录]. 2026. https://www.foma.cz/en/catalogue-bw-film-324（访问日期 2026-12-20）
+- [R134] FOMA BOHEMIA spol. s r.o.. FOMA 产品目录（FOMAPAN / RETROPAN / FOMA ORTHO / FOMAPAN R）[官方目录]. 2026. https://files.ecommercedns.uk/254681/6e196f024c13feead1825eeb55be0854.pdf（访问日期 2026-12-20）
+- [R135] CineStill Film. FILM Ferrania 系列页（P30 / Orto / P33 官方文案）[官方产品页]. 2026. https://cinestillfilm.com/collections/film-ferrania（访问日期 2026-12-20）
+- [R136] CineStill Film. HARMAN Switch Azure Color Negative Film（官方产品页）[官方产品页]. 2026. https://cinestillfilm.com/products/switch-azure-color-negative-film-120（访问日期 2026-12-20）
+- [R137] Film Photography Project Store. Harman Color Film Collection（官方商店页）[官方产品页]. 2026. https://filmphotographystore.com/collections/harman-color-film/35mm-camera（访问日期 2026-12-20）
+- [R138] AgfaPhoto. AgfaPhoto Film APX100（官方产品页）[官方产品页]. 2026. https://www.agfaphoto-gtc.com/de/fotofilme/67-agfaphoto-film-apx100-4250255100499.html（访问日期 2026-12-20）
+- [R139] AgfaPhoto. AgfaPhoto Film APX400（官方产品页）[官方产品页]. 2026. https://www.agfaphoto-gtc.com/en/photo-film/68-agfaphoto-film-apx400-4250255100505.html（访问日期 2026-12-20）
+- [R140] Rollei. Rollei SUPERPAN 200 数据表[官方数据表]. 2026. https://www.rolleianalog.com/wp-content/uploads/2021/07/SUPERPAN200_Data-Sheet_EN_R210701.pdf（访问日期 2026-12-20）
+- [R141] Rollei. Rollei INFRARED 数据表[官方数据表]. 2026. https://www.rolleianalog.com/wp-content/uploads/2021/07/INFRARED_Data-Sheet_EN_R210701.pdf（访问日期 2026-12-20）
+- [R142] Rollei Schweiz. RPX Schwarzweiß-Negativfilm（官方产品页）[官方产品页]. 2026. https://www.rollei.ch/products/rpx-schwarzweiss-negativfilm（访问日期 2026-12-20）
+- [R143] Film Washi. Specialty films（官方产品页）[官方产品页]. 2026. https://filmwashi.com/en/products/specialty_films/（访问日期 2026-12-20）
+- [R144] Film Washi. 135 films（官方产品页）[官方产品页]. 2026. https://filmwashi.com/en/products/135_films/（访问日期 2026-12-20）
+- [R145] Flic Film. Flic Film 官方网站[官方站点]. 2026. https://flicfilm.ca/（访问日期 2026-12-20）
+- [R146] KONO Manufaktur. KONO! LUFT (air) 35mm color negative photo film（官方产品页）[官方产品页]. 2026. https://konomanufaktur.com/shopnow/kono-luft-air-35mm-film（访问日期 2026-12-20）
+- [R147] KONO Manufaktur. KONO Original Moonstruck 35mm film（官方产品页）[官方产品页]. 2026. https://konomanufaktur.com/shopnow/kono-original-moonstruck-35mm-film（访问日期 2026-12-20）
+- [R148] Revolog. Revolog 产品目录[官方产品页]. 2026. https://revolog.bigcartel.com/products（访问日期 2026-12-20）
+- [R149] Revolog. revolog TESLA II（官方产品页）[官方产品页]. 2026. https://www.revolog.net/products/tesla-ii（访问日期 2026-12-20）
+- [R150] dubblefilm. JELLY 200 35mm film（官方产品页）[官方产品页]. 2026. https://dubblefilm.com/en/products/jelly-film-full-frame-tint-35mm-speciality-film（访问日期 2026-12-20）
+- [R151] Film Photography Project Store. 35mm Color - FPP SUN Color (ISO 1)（官方商店页）[官方产品页]. 2026. https://filmphotographystore.com/products/35mm-color-fpp-sun-color-iso-1（访问日期 2026-12-20）
+- [R152] Optik Oldschool. OptiColour 200 (120)（官方产品页）[官方产品页]. 2026. https://www.optik-oldschool.com/products/opticolour-200-120（访问日期 2026-12-20）
+- [R153] Optik Oldschool. Optik Oldschool 官网（Opti / Santa 产品线说明）[官方站点]. 2026. https://www.optik-oldschool.com/（访问日期 2026-12-20）
+- [R154] CatLABS. CatLABS X FILM 80 MKII BW Negative Film（官方产品页）[官方产品页]. 2026. https://www.catlabs.info/product/clxf80ii（访问日期 2026-12-20）
+- [R155] B&H Photo Video. CatLABS X FILM 320 Black and White Negative Film（转录 CatLABS 官方描述）[经销商官方描述]. 2026. https://www.bhphotovideo.com/c/product/1477686-REG/catlabs_catlabs_x_film_320_35mm_x_film_iso.html（访问日期 2026-12-20）
+- [R156] Analogue Wonderland. CatLABS X FILM 320 Pro - 35mm Film（引用 CatLABS 官方描述）[经销商官方描述]. 2026. https://analoguewonderland.co.uk/collections/buy-35mm-film/products/catlabs-x-film-320-pro-35mm-film（访问日期 2026-12-20）
+- [R157] Tuttle Cameras. Flic Film Elektra 100 35mm Roll Film（转录 Flic Film 说明）[经销商官方描述]. 2026. https://www.tuttlecameras.com/flic-film-elektra-100-35mm-roll-film-36-exposures.html（访问日期 2026-12-20）
+- [R158] Legacy Photo Lab. Astrum Foto 100 35mm（转录 Astrum 官方说明）[经销商官方描述]. 2026. https://legacy-photolab.com/products/astrum-foto-100-35mm-36-export-bw-negative（访问日期 2026-12-20）
+- [R159] Shanghai Jiancheng Film. Shanghai GP3 100 Black and White Sheet Film（官方产品页）[官方产品页]. 2026. https://shop.shjcfilm.com/products/shanghai-gp3-100-black-and-white-negative-film-3-25x4-25-sheet-film-100-sheets（访问日期 2026-12-20）
+- [R160] Lucky Film. Lucky Film 官方网站（Lucky C200 发布）[官方站点]. 2026. https://luckyfilm.net/（访问日期 2026-12-20）
+- [R161] ORWO Film. ORWO Film 官方在线商店（Original Wolfen）[官方站点]. 2026. https://orwo.shop（访问日期 2026-12-20）
+- [R162] ORWO North America. ORWO UN54 100ASA Black and White Film（官方产品页）[官方产品页]. 2026. https://orwonorthamerica.com/shop-orwo-na/r6b9oubl3zm0oyad0hh9nj2nuuhbxp（访问日期 2026-12-20）
+- [R163] ORWO Film Community. ORWO Film Community 官网[官方站点]. 2026. https://orwo.co/（访问日期 2026-12-20）
+- [R164] BERGGER. BERGGER PANCRO 400 - 35 mm（官方产品页）[官方产品页]. 2026. https://bergger.com/en/accueil/52-bergger-pancro-400-35-mm.html（访问日期 2026-12-20）
+- [R165] The Film Photography Project. Film Photography Project Introduces Yodica Films to U.S. Film Shooters（官方新闻稿）[官方新闻稿]. 2026. https://filmphotographyproject.com/film-photography-project-introduces-yodica-films-u-s-film-shooters/（访问日期 2026-12-20）
+- [R166] ADOX. ADOX HR-50 / SCALA 50 in the reversal process（官方测试说明）[官方说明]. 2026. https://www.adox.de/Photo/adox-hr-50-scala-50-in-the-reversal-development-studio13-stuttgart/（访问日期 2026-12-20）
+- [R167] Lomography. 35 mm Film 官方产品列表页[官方产品页]. 2026. https://shop.lomography.com/us/film/35-mm-film（访问日期 2026-12-20）
+- [R168] Flic Film. Film & Paper 官方产品页（XX 250 / Wolfen 100 / UltraPan 100·200·400）[官方产品页]. 2026. https://flicfilm.ca/film-paper/（访问日期 2026-12-20）
+- [R169] Rollei / Maco Photo Products. ROLLEI RETRO 80S 官方技术数据表（Data-Sheet EN）[官方数据表]. 2026. https://www.rolleianalog.com/wp-content/uploads/2021/07/Retro80S_Data-Sheet_EN_R210701.pdf（访问日期 2026-12-20）
+- [R170] Rollei Schweiz. RETRO Schwarzweiß-Negativfilm（RETRO 400S 官方产品页）[官方产品页]. 2026. https://www.rollei.ch/products/retro-schwarzweiss-negativfilm（访问日期 2026-12-20）
+- [R171] Rollei / Maco Photo Products. ROLLEI ORTHO 25 plus 官方技术数据表（Datenblatt EN）[官方数据表]. 2026. https://www.rolleianalog.com/wp-content/uploads/2021/02/ORTHO25PLUS_Datenblatt_EN_R012101.pdf（访问日期 2026-12-20）
+- [R172] Rollei / Maco Photo Products. ROLLEI RPX 400 官方技术数据表（Data-Sheet EN）[官方数据表]. 2026. https://www.rolleianalog.com/wp-content/uploads/2021/07/RPX400_Data-Sheet_EN_R210701.pdf（访问日期 2026-12-20）
+- [R173] ORWO Film. WOLFEN NC500 官方产品页[官方产品页]. 2026. https://orwo.shop/products/wolfen-nc500（访问日期 2026-12-20）
+- [R174] Optik Oldschool. SantaColor 100 官方产品页[官方产品页]. 2026. https://www.optik-oldschool.com/products/santacolor-100（访问日期 2026-12-20）
+- [R175] Optik Oldschool. SantaColor 800 官方产品页[官方产品页]. 2026. https://www.optik-oldschool.com/products/santacolor-800（访问日期 2026-12-20）
+- [R176] Optik Oldschool. About Optik Oldschool（官方关于页）[官方站点]. 2026. https://www.optik-oldschool.com/pages/about（访问日期 2026-12-20）
+- [R177] FUJIFILM Corporation. フィルム（カラーネガフィルム）（富士官方产品页·日本）[官方产品页]. 2026. https://www.fujifilm.com/jp/ja/consumer/films/negative-and-reversal（访问日期 2026-12-20）
+- [R178] AgfaPhoto. AgfaPhoto 官方首页（摄影胶片产品总览）[官方产品页]. 2026. https://www.agfaphoto-gtc.com/en/2-accueil（访问日期 2026-12-20）
+- [R179] Film Photography Project Store. FPP Exclusive Film Stocks（官方商店·35mm 系列）[官方产品页]. 2026. https://filmphotographystore.com/collections/fpp-exclusive-film-stocks/35mm-film（访问日期 2026-12-20）
+- [R180] Film Photography Project Store. 35mm Film 官方商品列表[官方产品页]. 2026. https://filmphotographystore.com/collections/all/35mm-film?page=2&view=list（访问日期 2026-12-20）
+- [R181] CatLABS. CatLABS X FILM 100 Color Negative film（官方产品页）[官方产品页]. 2026. https://www.catlabs.info/product/xfilm100color（访问日期 2026-12-20）
+- [R182] Kosmo Foto. Shop 官方商店（Mono / Agent Shadow 产品页）[官方产品页]. 2026. https://kosmofoto.com/shop/（访问日期 2026-12-20）
+- [R183] Kosmo Foto. Single Frame: Mr X（Mono / Agent Shadow 官方创作背景）[官方博客]. 2026. https://kosmofoto.com/2024/04/single-frame-mr-x/（访问日期 2026-12-20）
+- [R184] Japan Camera Hunter. Film 官方商品分类页[官方产品页]. 2026. https://www.japancamerahunter.com/product-category/shop/film/（访问日期 2026-12-20）
+- [R185] Japan Camera Hunter. BBUC For Japan Camera Hunter（Streetpan 400 官方描述）[官方博客]. 2026. https://www.japancamerahunter.com/2022/12/bbuc-for-japan-camera-hunter/（访问日期 2026-12-20）
+- [R186] KONO! Manufaktur. Shop Now 官方产品列表[官方产品页]. 2026. https://konomanufaktur.com/shopnow（访问日期 2026-12-20）
+- [R187] Lomography. Babylon Kino B&W 35 mm ISO 13（官方产品页）[官方产品页]. 2026. https://shop.lomography.com/sg/babylon-kino-b-w-35-mm-iso-13（访问日期 2026-12-20）
+- [R188] Eastman Kodak Company. KODAK PROFESSIONAL T-MAX 400 Film（F-4043 技术数据表·储存与操作）[官方数据表]. 2026. https://business.kodakmoments.com/sites/default/files/files/resources/tmax400f4043.pdf（访问日期 2026-12-20）
+- [R189] Eastman Kodak Company. KODAK PROFESSIONAL TRI-X 320 and 400 Films（F-4017 技术数据表·储存与操作）[官方数据表]. 2026. https://business.kodakmoments.com/sites/default/files/files/products/triXf4017.pdf（访问日期 2026-12-20）
+- [R190] Global Cold Chain Alliance. Commodity Storage Manual 2018 – Photographic Film（胶片储存条件）[行业标准手册]. 2026. https://www.gcca.org/legacy-system/WFLO-Commodity-Storage-Manual-2018-Photographic%20Film.pdf（访问日期 2026-12-20）
+- [R191] IFLA (International Federation of Library Associations). Care, Handling, and Storage of Photographs（IPI 保护指南）[档案保护指南]. 2026. https://www.ifla.org/files/assets/pac/ipi/ipi5.pdf（访问日期 2026-12-20）
+- [R192] Canadian Conservation Institute. Caring for photographic materials（预防性保护指南）[档案保护指南]. 2026. https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/photographic-materials.html（访问日期 2026-12-20）
+- [R193] ILFORD Photo. Processing your first black & white film（小罐冲洗入门指南）[官方教程]. 2026. https://assets.website-files.com/5ba2689b2e7121210bfa9af3/5c0ecb121744311c69bfe5d5_ilford%20processing%20your%20first%20black%20%26%20white%20film.pdf（访问日期 2026-12-20）
+- [R194] ILFORD (Japan). フィルム現像チャート（Film Processing Chart，20°C）[官方数据表]. 2026. https://ilford.co.jp/photo/wp-content/uploads/2023/02/Film_processing_chart.pdf（访问日期 2026-12-20）
+- [R195] Eastman Kodak Company. KODAK Publication Z-131：Process C-41（Sink-Line, Batch, and Rotary-Tube Processors）[官方工艺规范]. 2026. https://125px.com/docs/techpubs/kodak/z131_03.pdf（访问日期 2026-12-20）
+- [R196] Eastman Kodak Company. KODAK Publication Z-100：Using KODAK Chemicals in Minilabs（C-41 / C-41B / C-41RA）[官方工艺规范]. 2026. https://business.kodakmoments.com/sites/default/files/wysiwyg/pro/chemistry/z100.pdf（访问日期 2026-12-20）
+- [R197] Eastman Kodak Company. KODAK Publication J-83：KODAK PROFESSIONAL Chemicals, Process E-6[官方工艺规范]. 2026. https://business.kodakmoments.com/sites/default/files/files/resources/j83.pdf（访问日期 2026-12-20）
+- [R198] Eastman Kodak Company. KODAK Publication Z-119：Using KODAK Chemicals, Process E-6（Sixth Edition）[官方工艺规范]. 2026. https://chookindustries.com/docs/techpubs/kodak/z119-9.pdf（访问日期 2026-12-20）
+- [R199] Eastman Kodak Company. Processing KODAK Motion Picture Films – Module 8（ECN-2 工艺与 Rem-jet 问题）[官方工艺规范]. 2026. https://www.kodak.com/content/products-brochures/Film/Processing-KODAK-Motion-Picture-Films-Module-8.pdf（访问日期 2026-12-20）
+- [R200] ILFORD ILFOCOLOR. ILFOCOLOR ECN-2 Developing Kit – Technical Data Sheet[官方数据表]. 2026. https://ilfocolor.com/wp-content/uploads/2024/05/ILFORD-ILFOCOLOR_TDS_ECN2_english_11_23_v2.pdf（访问日期 2026-12-20）
+- [R201] CineStill Film. Frequently Asked Questions（Rem-jet、C-41 兼容性说明）[官方 FAQ]. 2026. https://cinestillfilm.com/pages/frequently-asked-questions（访问日期 2026-12-20）
+- [R202] Studio C-41. Cinestill Cs2 – ECN-2 Processing, Simplified[冲扫店教程]. 2026. https://studioc41.net/2021/04/08/cinestill-cs2-ecn-2-processing-simplified/amp/（访问日期 2026-12-20）
+- [R203] Digitaltruth Photo. The Massive Dev Chart（黑白胶片显影时间数据库）[专业数据库]. 2026. http://www.digitaltruth.com/devchart.php（访问日期 2026-12-20）
+- [R204] Analogue Wonderland. The Massive Dev Chart: the Interview[社区博客]. 2026. https://analoguewonderland.co.uk/blogs/film-photography-blog/the-massive-dev-chart-the-interview（访问日期 2026-12-20）
+- [R205] Analogue Wonderland. The Top Secret Site Visit: When Paul Met Phoenix II（彩色胶片制造流程探访）[社区博客]. 2026. https://analogwonderland.co.uk/blogs/film-photography-blog/the-top-secret-site-visit-when-paul-met-phoenix-ii（访问日期 2026-12-20）
+- [R206] EMULSIVE. Curated film photography resources（社区精选与 5 Frames 系列说明）[社区媒体]. 2026. https://emulsive.org/curated-collections（访问日期 2026-12-20）
+- [R207] EMULSIVE. Sitemap – All Reviews（按品牌归档的胶片测评目录）[社区媒体]. 2026. https://emulsive.org/sitemap（访问日期 2026-12-20）
+- [R208] 35mmc. Fujifilm film Archives（“5 Frames with…” 系列）[社区博客]. 2026. https://www.35mmc.com/tag/fujifilm-film/（访问日期 2026-12-20）
+- [R209] Casual Photophile. Film Profiles（胶片档案与测评栏目）[独立媒体]. 2026. https://casualphotophile.com/category/film-profiles/（访问日期 2026-12-20）
+- [R210] The Film Photography Project. The Film Photography Project 官方网站（资源 / 播客 / 商店）[社区站点]. 2026. https://filmphotographyproject.com/（访问日期 2026-12-20）
+- [R211] Film Photography Podcast. Episode 188（Kosmo Mono 100 等胶片点评）[播客文字稿]. 2026. https://filmphotographyproject.com/film-photography-podcast-188/（访问日期 2026-12-20）
+- [R212] Film Photography Podcast. Episode 175：FPP’s TOP 5 Ultra Cool & Different 35mm Films[播客文字稿]. 2026. https://filmphotographyproject.com/film-photography-podcast-175/（访问日期 2026-12-20）
+- [R213] Lomography. LOMO 学院（中文胶片摄影教程与 FAQ）[官方社区教程]. 2026. https://www.lomography.cn/school/（访问日期 2026-12-20）
+- [R214] Lomography Magazine. Storing Expired Film（过期胶片的保存）[社区教程]. 2026. https://lomokino.com/magazine/164045-storing-expired-film（访问日期 2026-12-20）
+- [R215] Brooklyn Film Camera. How to Shoot Expired Film: Tips From Our Brooklyn Lab[冲扫店指南]. 2026. https://brooklynfilmcamera.com/blogs/guides/welcome-to-the-expired-film-club（访问日期 2026-12-20）
+- [R216] Popular Photography. The complete guide to shooting expired film[媒体指南]. 2026. https://www.popphoto.com/guide-to-shooting-expired-film/（访问日期 2026-12-20）
+- [R217] Negative Lab Pro. Scanning Guide（相机翻拍设置）[工具官方指南]. 2026. https://www.negativelabpro.com/guide/scanning/（访问日期 2026-12-20）
+- [R218] Negative Lab Pro. Getting Started（反转转换与白平衡）[工具官方指南]. 2026. https://www.negativelabpro.com/guide/basics/（访问日期 2026-12-20）
+- [R219] Kubus Photo Service. Complete Film Photography Workflow: Purchase to Print Guide[冲扫店指南]. 2026. https://www.kubusphoto.com/blog/film-photography-workflow-complete（访问日期 2026-12-20）
+- [R220] 清华大学出版社. 《胶片与数码》教材节选（拍摄 / 胶卷冲洗 / 照片制作三阶段）[中文教材]. 2026. http://www.tup.tsinghua.edu.cn/upload/books/yz/069905-01.pdf（访问日期 2026-12-20）
+- [R221] ISO (International Organization for Standardization). ISO 1007:2000 Photography — 135-size film and magazine — Specifications[国际标准]. 2026. https://www.iso.org/obp/ui/ru/#!iso:std:28855:en（访问日期 2026-12-20）
+- [R222] Expired Film Club. How to shoot expired film[社区指南]. 2026. https://expiredfilmclub.com/blogs/how-tos/how-to-shoot-expired-film（访问日期 2026-12-20）
+- [R223] Cameradojo. Expired Film: How Much to Overexpose and How to Develop[社区指南]. 2026. https://cameradojo.com/film/expired-film/（访问日期 2026-12-20）
+- [R224] Casual Photophile. Black and White Archives（黑白胶片测评与 The Expired Film Chronicles）[独立媒体]. 2026. https://casualphotophile.com/category/black-and-white/（访问日期 2026-12-20）
+- [R225] Kodak Alaris. CT 扫描 X 射线技术和胶片（中文技术通告）[官方技术通告]. 2023. https://www.kodakprofessional.com/zh-hans/photographers/ziyuan/ctsaomiaoxshexianjishuhejiaopian（访问日期 2026-12-20）
+- [R226] Eastman Kodak Company. Transporting & Storing Film[官方指南]. 2023. https://www.kodak.com/en/motion/page/transporting-storing-film/（访问日期 2026-12-20）
+- [R227] Kodak Alaris (Kodak Shop). How does Baggage X-Ray Scanning Effect my Film?[官方客服知识库]. 2022. https://kodakassist.freshdesk.com/support/solutions/articles/48001070088-how-does-baggage-x-ray-scanning-effect-my-film-（访问日期 2026-12-20）
+- [R228] The Royal Photographic Society. Kodak and Fujifilm Issue Warnings About Airport Scanners[行业组织新闻]. 2020-09. https://rps.org/news/groups/analogue/2020/september/kodak-and-fujifilm-issue-warnings-about-airport-scanners（访问日期 2026-12-20）
+- [R229] DIYPhotography. Kodak posts advisory on how to travel with film through new airport CT scanners[摄影媒体]. 2020-01. https://www.diyphotography.net/kodak-posts-advisory-on-how-to-travel-with-film-through-new-airport-ct-scanners/（访问日期 2026-12-20）
+- [R230] Popular Photography. How to fly with film[摄影媒体指南]. 2022. https://www.popphoto.com/how-to/fly-with-film/（访问日期 2026-12-20）
+- [R231] Richard Photo Lab. How to Travel with Film (and Avoid X-ray Damage)[专业冲扫实验室]. 2023. https://richardphotolab.com/blogs/post/film-that-travels-the-effects-of-x-rays（访问日期 2026-12-20）
+- [R232] Kubus Photo Service. Do TSA CT Scanners Damage Film?[冲扫店博客]. 2023. https://www.kubusphoto.com/blog/tsa-xray-traveling-with-film（访问日期 2026-12-20）
+- [R233] Cameradojo. Can Polaroid Film Go Through TSA? Instax and Airport X-Ray[社区指南]. 2024. https://cameradojo.com/instant/instant-film-airport-x-ray/（访问日期 2026-12-20）
+- [R234] FUJIFILM Corporation. FUJICHROME Velvia 50 Professional [RVP50] Data Sheet[官方数据表]. 2019. https://asset.fujifilm.com/www/jp/files/2019-12/82152bd3870bca206e07fdba5fca351a/datasheet_velvia50_01.pdf（访问日期 2026-12-20）
+- [R235] ILFORD Photo（中国官网）. 互易律失效补偿（Reciprocity Failure Compensation）[官方技术资料]. 2022. https://ilfordphoto.com.cn/wp-content/uploads/2022/01/Reciprocity-Failure-Compensation.pdf（访问日期 2026-12-20）
+- [R236] ILFORD Photo. TECHNICAL INFORMATION HP5 PLUS[官方数据表]. 2018. https://cdn.shopify.com/s/files/1/0440/8983/5680/files/HP5_technical_data_sheet_Nov._18.pdf（访问日期 2026-12-20）
+- [R237] ILFORD Photo. TECHNICAL INFORMATION DELTA 100 PROFESSIONAL[官方数据表]. 2018. https://www.bhphotovideo.com/lit_files/575178.pdf（访问日期 2026-12-20）
+- [R238] ILFORD Photo. DELTA 400 PROFESSIONAL Fact Sheet[官方数据表]. 2019. https://www.fotoimpex.com/shop/images/products/media/28795_1_Delta%20400%20Factsheet%20(Englisch).pdf（访问日期 2026-12-20）
+- [R239] ILFORD Photo. TECHNICAL INFORMATION DELTA 3200 PROFESSIONAL[官方数据表]. 2020. https://ilford.co.jp/photo/wp-content/uploads/2023/02/TDS_DELTA3200.pdf（访问日期 2026-12-20）
+- [R240] ILFORD Photo. TECHNICAL INFORMATION PAN F PLUS[官方数据表]. 2018. https://static.bhphotovideo.com/lit_files/575165.pdf（访问日期 2026-12-20）
+- [R241] ILFORD Photo. TECHNICAL INFORMATION ORTHO PLUS[官方数据表]. 2020. https://cdn.shopify.com/s/files/1/0339/5113/files/ORTHO_PLUS_technical_data_sheet.pdf（访问日期 2026-12-20）
+- [R242] ILFORD Photo. TECHNICAL INFORMATION KENTMERE PAN 400[官方数据表]. 2020. https://ilford.co.jp/photo/wp-content/uploads/2023/02/TDS_KENTMERE_PAN400.pdf（访问日期 2026-12-20）
+- [R243] FOMA BOHEMIA. FOMAPAN 100 Classic 技术数据表[官方数据表]. 2020. https://www.fomafoto.no/div/teknisk/film/F_pan_100_en.pdf（访问日期 2026-12-20）
+- [R244] Eastman Kodak Company. Reciprocity and Special Filter Data for KODAK Films (E-31)[官方技术手册（存档）]. 2002-07. https://device.report/m/6ba64c4f270c9198c16ad13aff94fea52e783b2f6e8d8123f6a059e4840aac6c.pdf（访问日期 2026-12-20）
+- [R245] Eastman Kodak Company. KODAK PROFESSIONAL T-MAX 100 Film (F-4016) Technical Data Sheet[官方数据表]. 2016. https://business.kodakmoments.com/sites/default/files/files/products/f4016_tmax_100.pdf（访问日期 2026-12-20）
+- [R246] Eastman Kodak Company. KODAK VISION3 500T Color Negative Film 5219/7219 Technical Information[官方数据表]. 2023. https://www.kodak.com/content/products-brochures/motion-picture/KODAK-VISION3-5219-7219-technical-information.pdf（访问日期 2026-12-20）
+- [R247] Eastman Kodak Company. EASTMAN DOUBLE-X Negative Film 5222/7222 技术手册[官方数据表]. 2023. https://www.kodak.com/content/products-brochures/motion-picture/EASTMAN-DOUBLE-X-brochure.pdf（访问日期 2026-12-20）
+- [R248] Kubus Photo Service. Long Exposure Film Photography: Reciprocity Failure & Night Techniques[冲扫店实测]. 2026-12. https://www.kubusphoto.com/blog/long-exposure-film-photography（访问日期 2026-12-20）
+- [R249] Filmbodies. Reciprocity effects in film（附 Nikon Field Guide 补偿表）[摄影教学]. 2023. https://www.filmbodies.com/learn/reciprocity-effects/（访问日期 2026-12-20）
+- [R250] Debbie Photos. What Is Reciprocity Failure in Film Photography[摄影师博客]. 2026-09. https://www.debbiephotos.com/what-is-reciprocity-failure-in-film-photography/（访问日期 2026-12-20）
+- [R251] Wikipedia. Light meter[百科条目]. 2026. https://en.wikipedia.org/wiki/Light_meter（访问日期 2026-12-20）
+- [R252] Wikipedia. Metering mode[百科条目]. 2026. https://en.wikipedia.org/wiki/Metering_mode（访问日期 2026-12-20）
+- [R253] Wikipedia. Gray card[百科条目]. 2026. https://en.wikipedia.org/wiki/Gray_card（访问日期 2026-12-20）
+- [R254] Wikipedia. Exposure value[百科条目]. 2026. https://en.wikipedia.org/wiki/Exposure_value（访问日期 2026-12-20）
+- [R255] Wikipedia. Exposure (photography)[百科条目]. 2026. https://en.wikipedia.org/wiki/Exposure_(photography)（访问日期 2026-12-20）
+- [R256] Eastman Kodak Company (Museums Victoria 馆藏). Kodak Exposure Guide for Black-and-White and Colour Films[官方曝光指南（馆藏）]. 出版年未注. https://collections.museumsvictoria.com.au/content/media/13/1105963.pdf（访问日期 2026-12-20）
+- [R257] Eastman Kodak Company. For the Film Timer — KODAK Gray Card / R27[官方技术说明]. 2024. https://www.kodak.com/en/motion/page/for-the-film-timer/（访问日期 2026-12-20）
+- [R258] Molecular Expressions (Florida State University). Fundamentals of Film Exposure[高校教学]. 2023. https://micro.magnet.fsu.edu/primer/photomicrography/filmexposure.html（访问日期 2026-12-20）
+- [R259] Nick Carver Photography. Nick Carver Photography — Master Manual Metering for Film Photography[摄影师官网 / 课程]. 2026. https://www.nickcarverphotography.com/（访问日期 2026-12-20）
+- [R260] Eastman Kodak Company. KODAK Developer D-76 (J-78)[官方数据表]. 2020. https://business.kodakmoments.com/sites/default/files/wysiwyg/pro/chemistry/j78.pdf（访问日期 2026-12-20）
+- [R261] Eastman Kodak Company. KODAK PROFESSIONAL XTOL Developer (J-109)[官方数据表]. 2019. https://business.kodakmoments.com/sites/default/files/files/resources/j109.pdf（访问日期 2026-12-20）
+- [R262] Eastman Kodak Company. KODAK PROFESSIONAL HC-110 Developer (J-24)[官方数据表]. 2002. https://www.upisindi.cat/documents/HC110_KODAK.pdf（访问日期 2026-12-20）
+- [R263] Kodak Alaris. Chemicals for KODAK PROFESSIONAL Black-and-White Films (E103CF)[官方产品册]. 2020. https://kodakprofessional.com/sites/default/files/wysiwyg/pro/chemistry/E103CF_0.pdf（访问日期 2026-12-20）
+- [R264] ILFORD Photo. TECHNICAL INFORMATION PERCEPTOL, ID-11 AND MICROPHEN Film Developers[官方数据表]. 2019. https://ilford.co.jp/photo/wp-content/uploads/2023/02/TDS_Powder_film_developers.pdf（访问日期 2026-12-20）
+- [R265] ILFORD Photo. 下载中心 — 产品数据表与温度调整图表[官方下载页]. 2026. https://ilfordphoto.com.cn/downloads/（访问日期 2026-12-20）
+- [R266] ILFORD Photo. FP4 PLUS（9×12cm 页片）产品页 — 显影时间表（ID-11 / DD-X / Perceptol / Ilfotec 等）[官方产品页]. 2026. https://www.ilfordphoto.ca/product/fp4-plus-9x12cm-25-sheets-special-order/（访问日期 2026-12-20）
+- [R267] Wikipedia. Photographic developer[百科条目]. 2026. https://en.wikipedia.org/wiki/Photographic_developer（访问日期 2026-12-20）
+- [R268] Wikipedia. Photographic fixer[百科条目]. 2026. https://en.wikipedia.org/wiki/Photographic_fixer（访问日期 2026-12-20）
+- [R269] Wikipedia. Stop bath[百科条目]. 2026. https://en.wikipedia.org/wiki/Stop_bath（访问日期 2026-12-20）
+- [R270] Wikipedia. Darkroom[百科条目]. 2026. https://en.wikipedia.org/wiki/Darkroom（访问日期 2026-12-20）
+- [R271] Film Photography Lust. Film Manufactures — Repackaged / Rebranded Film List[社区整理]. 2022-12. http://www.filmphotographylust.com/2022/12/?m=1（访问日期 2026-12-20）
+- [R272] Filmphotography.eu. Kodak Aerocolor IV — Availability, formats and information[胶片数据库]. 2024. https://filmphotography.eu/en/kodak-aerocolor-iv/（访问日期 2026-12-20）
+- [R273] SantaFilm. SantaColor 100 — Technical Details[官方产品页]. 2023. https://santa1000.com/santacolor-100（访问日期 2026-12-20）
+- [R274] Flic Film. Film & Paper — Explore Film & Paper[官方产品页]. 2026. https://flicfilm.ca/film-paper/（访问日期 2026-12-20）
+- [R275] Filmphotography.eu. Flic Film XX – 250[胶片数据库]. 2024. https://filmphotography.eu/en/flic-film-xx-250/（访问日期 2026-12-20）
+- [R276] PhotographyTalk. CineStill 800T Explained: Kodak Vision3 for Photographers[摄影媒体]. 2026-07. https://www.photographytalk.com/cinestill-800t-kodak-vision3-explained/（访问日期 2026-12-20）
+- [R277] Wikipedia. List of discontinued photographic films[百科条目]. 2026. https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films（访问日期 2026-12-20）
+- [R278] Photrio. Photrio Forum（原 APUG，2002 年成立的胶片与暗房社区）[国际论坛]. 2026. https://www.photrio.com/forum/home/（访问日期 2026-12-20）
+- [R279] Reddit. r/AnalogCommunity[社区论坛]. 2026. https://www.reddit.com/r/AnalogCommunity/（访问日期 2026-12-20）
+- [R280] Reddit. r/analog — Analog Photography[社区论坛]. 2026. https://www.reddit.com/r/analog/（访问日期 2026-12-20）
+- [R281] Pulling Film. Your Holiday Binge Guide — The best film YouTube channels to binge[社区通讯]. 2024-12. https://www.pullingfilm.com/p/your-holiday-binge-guide（访问日期 2026-12-20）
+- [R282] With Frames. Best Film Photography YouTube Channels 2026[社区博客]. 2026-04. https://withframes.com/ro/blog/best-film-photography-youtube-channels-2026/（访问日期 2026-12-20）
+- [R283] 36 Exposures. 6 YouTube Film Photography Channels You Should Follow[社区博客]. 2025-02. https://36exposures.com/6-youtube-film-photography-channels-you-should-follow/（访问日期 2026-12-20）
+- [R284] FeedSpot. 60 Film Photography YouTube Channels You Must Follow in 2026[目录站]. 2026-12. https://videos.feedspot.com/film_photography_youtube_channels/（访问日期 2026-12-20）
+- [R285] 色影无忌. 色影无忌官网介绍（创立于 2000 年）[中文社区]. 2018. https://ww.xitek.com/link/201806/15-264785.html（访问日期 2026-12-20）
+- [R286] 蜂鸟网. 蜂鸟网（中文摄影门户与论坛）[中文社区]. 2026. http://www.fengniao.com/（访问日期 2026-12-20）
+- [R287] DPReview. DPReview Forums — Film Photography[国际论坛]. 2026. https://www.dpreview.com/forums/（访问日期 2026-12-20）
+- [R288] Large Format Photography Forum. Large Format Photography Forum[国际论坛]. 2026. https://www.largeformatphotography.info/forum/（访问日期 2026-12-20）
+- [R289] Film and Darkroom User. Film and Darkroom User Forum[国际论坛]. 2026. http://www.film-and-darkroom-user.org.uk（访问日期 2026-12-20）
+- [R290] Nice Film Club. Online Resources for Film Photographers[社区博客]. 2023-04. https://www.notes.nicefilmclub.com/posts/online-resources-for-film-photographers（访问日期 2026-12-20）
+- [R291] Yateley Darkroom. Black and White Film Processing — An Introduction[暗房教学 PDF]. 2022. https://static1.squarespace.com/static/61c4a4a10d6c0f69e3e5c3ee/t/62d181c4abe68d49649f98ff/1657897412673/B%26W+film+processing+rev+2.pdf（访问日期 2026-12-20）
+- [R292] TechRadar. Best film cameras: top classic and analog cameras[媒体评测]. 2026-12. https://www.techradar.com/best/best-film-cameras（访问日期 2026-12-20）
+- [R293] Wikipedia. 135 film[百科条目]. 2026. https://en.wikipedia.org/wiki/135_film（访问日期 2026-12-20）
+- [R294] Wikipedia. Film base[百科条目]. 2026. https://en.wikipedia.org/wiki/Film_base（访问日期 2026-12-20）
+- [R295] Wikipedia. Photographic emulsion[百科条目]. 2026. https://en.wikipedia.org/wiki/Photographic_emulsion（访问日期 2026-12-20）
+- [R296] Wikipedia. Silver halide[百科条目]. 2026. https://en.wikipedia.org/wiki/Silver_halide（访问日期 2026-12-20）
+- [R297] Wikipedia. Film grain[百科条目]. 2026. https://en.wikipedia.org/wiki/Film_grain（访问日期 2026-12-20）
+- [R298] Wikipedia. Exposure latitude[百科条目]. 2026. https://en.wikipedia.org/wiki/Exposure_latitude（访问日期 2026-12-20）
+- [R299] Wikipedia. Acutance[百科条目]. 2026. https://en.wikipedia.org/wiki/Acutance（访问日期 2026-12-20）
+- [R300] Wikipedia. Latent image[百科条目]. 2026. https://en.wikipedia.org/wiki/Latent_image（访问日期 2026-12-20）
+- [R301] Wikipedia. ECN-2 process[百科条目]. 2026. https://en.wikipedia.org/wiki/ECN-2_process（访问日期 2026-12-20）
+- [R302] Wikipedia. Cross processing[百科条目]. 2026. https://en.wikipedia.org/wiki/Cross_processing（访问日期 2026-12-20）
+- [R303] Wikipedia. Redscale[百科条目]. 2026. https://en.wikipedia.org/wiki/Redscale（访问日期 2026-12-20）
+- [R304] Wikipedia. Infrared photography[百科条目]. 2026. https://en.wikipedia.org/wiki/Infrared_photography（访问日期 2026-12-20）
+- [R305] Wikipedia. Anti-halation backing[百科条目]. 2026. https://en.wikipedia.org/wiki/Anti-halation_backing（访问日期 2026-12-20）
+- [R306] Wikipedia. Halation[百科条目]. 2026. https://en.wikipedia.org/wiki/Halation（访问日期 2026-12-20）
+- [R307] Wikipedia. DX encoding[百科条目]. 2026. https://en.wikipedia.org/wiki/DX_encoding（访问日期 2026-12-20）
+- [R308] Wikipedia. Film perforations[百科条目]. 2026. https://en.wikipedia.org/wiki/Film_perforations（访问日期 2026-12-20）
+- [R309] Wikipedia. Shutter speed[百科条目]. 2026. https://en.wikipedia.org/wiki/Shutter_speed（访问日期 2026-12-20）
+- [R310] Wikipedia. Aperture[百科条目]. 2026. https://en.wikipedia.org/wiki/Aperture（访问日期 2026-12-20）
+- [R311] Wikipedia. F-number[百科条目]. 2026. https://en.wikipedia.org/wiki/F-number（访问日期 2026-12-20）
+- [R312] Wikipedia. Exposure compensation[百科条目]. 2026. https://en.wikipedia.org/wiki/Exposure_compensation（访问日期 2026-12-20）
+- [R313] Wikipedia. Flash synchronization[百科条目]. 2026. https://en.wikipedia.org/wiki/Flash_synchronization（访问日期 2026-12-20）
+- [R314] Wikipedia. Guide number[百科条目]. 2026. https://en.wikipedia.org/wiki/Guide_number（访问日期 2026-12-20）
+- [R315] Wikipedia. Depth of field[百科条目]. 2026. https://en.wikipedia.org/wiki/Depth_of_field（访问日期 2026-12-20）
+- [R316] Wikipedia. Hyperfocal distance[百科条目]. 2026. https://en.wikipedia.org/wiki/Hyperfocal_distance（访问日期 2026-12-20）
+- [R317] Wikipedia. Enlarger[百科条目]. 2026. https://en.wikipedia.org/wiki/Enlarger（访问日期 2026-12-20）
+- [R318] Wikipedia. Contact print[百科条目]. 2026. https://en.wikipedia.org/wiki/Contact_print（访问日期 2026-12-20）
+- [R319] Wikipedia. Photographic paper[百科条目]. 2026. https://en.wikipedia.org/wiki/Photographic_paper（访问日期 2026-12-20）
+- [R320] Wikipedia. Bleach bypass[百科条目]. 2026. https://en.wikipedia.org/wiki/Bleach_bypass（访问日期 2026-12-20）
+- [R321] Wikipedia contributors. 120 film[EB/OL]. 2026. https://en.wikipedia.org/wiki/120_film（访问日期 2026-12-20）
+- [R322] International Organization for Standardization. Photography — Film dimensions — 120 and 220 sizes: ISO 732:1991[S/OL]. 1991. https://cdn.standards.iteh.ai/samples/4980/3872311b772d4336a80de0ec18b072f4/ISO-732-1991.pdf（访问日期 2026-12-20）
+- [R323] I Shoot Fujifilm. Film 101: How to Load 120 Film[EB/OL]. n.d.. https://www.ishootfujifilm.com/film-101/articles（访问日期 2026-12-20）
+- [R324] Ken Rockwell. How to Load 120 Film[EB/OL]. 2005. https://www.kenrockwell.com/tech/how2load120.htm（访问日期 2026-12-20）
+- [R325] Pradip Malde. Holga Camera: Film Loading & Unloading[EB/OL]. 2012. https://classes.sewanee.edu/malde/holga-camera/（访问日期 2026-12-20）
+- [R326] ILFORD. FAQ：黒白フィルム及びレンズ付きフィルム（120 フィルムの裏紙フレーム番号）[EB/OL]. n.d.. https://ilford.co.jp/photo/faq_category/bw-film/（访问日期 2026-12-20）
+- [R327] ILFORD. Processing Film – Tips for Loading Film into a Developing Spiral[EB/OL]. 2017. https://www.ilfordphoto.ca/processing-film-tips-for-loading-film-into-a-developing-spiral/（访问日期 2026-12-20）
+- [R328] Wikipedia contributors. Sheet film[EB/OL]. 2026. https://en.wikipedia.org/wiki/Sheet_film（访问日期 2026-12-20）
+- [R329] Eastman Kodak Company. Code Notches for KODAK Sheet Films[EB/OL]. n.d.. https://www.physics.wisc.edu/instructional/phys109/yoshi/Photography_Lab/KODAK_Info/KODAK_Film_Notches.pdf（访问日期 2026-12-20）
+- [R330] B&H Photo Video. Large Format Photography（SourceBook ProPhoto, Section 3a）[EB/OL]. n.d.. https://www.bhphotovideo.com/FrameWork/Product_Resources/SourceBookProPhoto/Section03aLgFormatField.pdf（访问日期 2026-12-20）
+- [R331] Pradip Malde. Large Format – Bellows Extension[EB/OL]. 2026. https://classes.sewanee.edu/malde/large-format-bellows-extension/（访问日期 2026-12-20）
+- [R332] Wikipedia contributors. Large format (photography)[EB/OL]. 2026. https://en.wikipedia.org/wiki/Large_format（访问日期 2026-12-20）
+- [R333] Zebra Dry Plates. Zebra Daylight Processing Tank User Manual[EB/OL]. n.d.. https://zebradryplates.com/zebra-daylight-processing-tank-user-manual/（访问日期 2026-12-20）
+- [R334] Rollei GmbH & Co. KG. ROLLEI ORTHO 25 PLUS Sheet Film datasheet[EB/OL]. 2021. https://www.rolleianalog.com/wp-content/uploads/2021/04/ORTHO25PLUS_Datenblatt_EN_R210401.pdf（访问日期 2026-12-20）
+- [R335] Valoi. VALOI easy120 Instruction Manual[EB/OL]. n.d.. https://www.bhphotovideo.com/lit_files/1260419.pdf（访问日期 2026-12-20）
+- [R336] Denis Olivier. Scanning Films with a Digital Camera — Very High Resolution Scan[EB/OL]. 2020. https://www.denisolivier.com/scanning/films-with-digital-camera/en/（访问日期 2026-12-20）
+- [R337] Lomography. Developing Negatives for Beginners[EB/OL]. 2011. https://lomokino.com/magazine/107199-developing-negatives-for-beginners（访问日期 2026-12-20）
+- [R338] Ausgeknipst. Developing 4x5 Sheet Film Yourself: An Overview of All Methods[EB/OL]. 2026. https://ausgeknipst.co.uk/blogs/questions-and-answers/develop-4x5-sheet-film-yourself-an-overview-of-all-methods（访问日期 2026-12-20）
+- [R339] FUJIFILM. Important Information Regarding Discontinuation of PRO 400H Film[EB/OL]. 2021. https://asset.fujifilm.com/master/americas/files/2021-01/4ec4fab236259fdc37bb1203fe95c455/400h_Web_Discontinue_Notice.pdf（访问日期 2026-12-20）
+- [R340] FUJIFILM. FUJICOLOR PRO 400H: Specifications[EB/OL]. n.d.. https://www.fujifilm.com/ca/en/business/professional-photography/film/pro-400h/specifications（访问日期 2026-12-20）
+- [R341] Wikipedia contributors. Fujicolor Pro[EB/OL]. 2023. https://en.wikipedia.org/wiki/Fujicolor_Pro（访问日期 2026-12-20）
