@@ -17,28 +17,6 @@
 
 > 词条正文与界面为简体中文；仓库说明提供中文与 [English](README.md) 两个版本。
 
-## 截图
-
-### 检索、筛选与对比
-
-[<img src="docs/assets/135-library.png" alt="135 胶卷库：搜索框、品牌筛选、工艺筛选与胶卷卡片" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
-
-### 真实外包装，而不是占位渲染
-
-| 135 全画幅 |
-| --- |
-| [<img src="docs/assets/135-detail-packaging.png" alt="柯达 Portra 400 135 详情页：真实外包装照片、「135 卷片」画幅徽章，以及带引用的 18 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) |
-
-| 120 中画幅 | 大画幅页片 |
-| --- | --- |
-| [<img src="docs/assets/120-detail.png" alt="富士 Velvia 50 120 词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) | [<img src="docs/assets/large-format-detail.png" alt="柯达 Ektar 100 大画幅词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) |
-
-<details>
-<summary>深色模式预览（含主题切换）</summary>
-<br>
-<img src="docs/assets/135-dark-mode.png" alt="135 胶卷百科深色模式：顶部浅色 / 深色 / 自适应主题切换与大标题" width="100%">
-</details>
-
 ## 三册内容
 
 每一册都是独立完整的百科，提供单文件离线 HTML、Markdown 文本版与 TSV 数据表。
@@ -60,6 +38,24 @@
 - **三种输出格式** — 支持检索、筛选、浅色/深色主题与窄屏自适应的单文件离线 HTML；适合阅读的 Markdown；适合表格与数据分析的 TSV（135 册 66 列，120 / 大画幅册 68 列）。
 - **零依赖** — 纯原生 HTML、CSS 与 JavaScript，无需构建、服务器或联网即可阅读。
 - **首页全库搜索** — Chrome / Material 风格首页支持按品牌、中文名、英文名、类型或 ISO 搜索全部 410 款胶卷，并直达对应分册词条。
+
+## 截图
+
+以下截图均为 0.0.0.18 页面的真实截屏，没有使用样机图或生成式占位图。
+
+### 检索、筛选与浏览
+
+[<img src="docs/assets/135-library.png" alt="135 胶卷库浅色界面：搜索框、品牌筛选、工艺筛选与胶卷卡片" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
+
+### 深色模式与主题切换
+
+[<img src="docs/assets/135-dark-mode.png" alt="135 胶卷百科深色模式：顶部浅色 / 深色 / 自适应主题切换与大标题" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
+
+### 详情页的真实外包装实拍
+
+| 135 全画幅<br>柯达 Portra 400 | 120 中画幅<br>富士 Velvia 50 | 大画幅页片<br>柯达 Ektar 100 |
+| --- | --- | --- |
+| [<img src="docs/assets/135-detail-packaging.png" alt="柯达 Portra 400 135 详情页：真实外包装照片、「135 卷片」画幅徽章，以及带引用的 18 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="富士 Velvia 50 120 详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="柯达 Ektar 100 大画幅详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html#film=26) |
 
 ## 快速开始
 

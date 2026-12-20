@@ -17,28 +17,6 @@ A curated, offline-first reference for **135, 120 and large-format photographic 
 
 > The encyclopedia entries and interface are written in Simplified Chinese. This README is available in English and [简体中文](README.zh-CN.md).
 
-## Screenshots
-
-### Search, filter and compare
-
-[<img src="docs/assets/135-library.png" alt="135 film library with search bar, brand filter, process filters and film stock cards" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
-
-### Real packaging, not placeholder renders
-
-| 135 / 35 mm |
-| --- |
-| [<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 135 entry with a real box photograph, a 135 卷片 badge and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) |
-
-| 120 medium format | Large-format sheet film |
-| --- | --- |
-| [<img src="docs/assets/120-detail.png" alt="Fujifilm Velvia 50 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) | [<img src="docs/assets/large-format-detail.png" alt="Kodak Ektar 100 large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) |
-
-<details>
-<summary>Dark mode preview with theme switch</summary>
-<br>
-<img src="docs/assets/135-dark-mode.png" alt="135 Film Encyclopedia in dark mode showing the light / dark / auto theme switch and the main title" width="100%">
-</details>
-
 ## The three volumes
 
 Each volume is a self-contained encyclopedia with its own offline HTML file, Markdown text edition and TSV data table.
@@ -60,6 +38,24 @@ Each volume is a self-contained encyclopedia with its own offline HTML file, Mar
 - **Three output formats** — offline single-file HTML with search, filters and light/dark responsive UI; Markdown for reading; TSV for spreadsheet and data work (66 columns for 135, 68 for 120 and large format).
 - **Zero dependencies** — vanilla HTML, CSS and JavaScript. No build step, server or network connection is required to read the encyclopedia.
 - **Cross-volume search on the landing page** — the Chrome / Material-style homepage searches all 410 entries by brand, Chinese or English name, category or ISO, then jumps straight to the matching entry.
+
+## Screenshots
+
+All screenshots below are real captures of the 0.0.0.18 pages — no mockups or generated placeholder images.
+
+### Search, filter and browse
+
+[<img src="docs/assets/135-library.png" alt="135 film library in light mode with search bar, brand filter, process filters and film stock cards" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
+
+### Dark mode with theme switch
+
+[<img src="docs/assets/135-dark-mode.png" alt="135 Film Encyclopedia in dark mode showing the light / dark / auto theme switch and the main title" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
+
+### Real packaging photographs on detail pages
+
+| 135 / 35 mm<br>Kodak Portra 400 | 120 / medium format<br>Fujifilm Velvia 50 | Large-format sheet film<br>Kodak Ektar 100 |
+| --- | --- | --- |
+| [<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 135 entry with a real box photograph, a 135 卷片 badge and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="Fujifilm Velvia 50 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="Kodak Ektar 100 large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html#film=26) |
 
 ## Quick start
 
