@@ -1,5 +1,5 @@
 <a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/">
-  <img src="docs/assets/homepage-full.png" alt="胶卷百科首页整页截图：Chrome 风格首屏、三册百科、功能特点、关于与更新记录" width="100%">
+  <img src="docs/assets/homepage-preview.png" alt="胶卷百科首页预览：Chrome 风格首屏、三册百科卡片与功能特点" width="100%">
 </a>
 
 # 胶卷百科 · Film Stock Encyclopedia

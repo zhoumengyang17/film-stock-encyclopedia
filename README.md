@@ -1,5 +1,5 @@
 <a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/">
-  <img src="docs/assets/homepage-full.png" alt="Film Stock Encyclopedia — full-page landing page with 410 entries across 135, 120 and large format" width="100%">
+  <img src="docs/assets/homepage-preview.png" alt="Film Stock Encyclopedia — Chrome-style landing page with hero, three volume cards and feature overview" width="100%">
 </a>
 
 # Film Stock Encyclopedia
