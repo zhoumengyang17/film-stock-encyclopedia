@@ -25,7 +25,9 @@ A curated, offline-first reference for **135, 120 and large-format photographic 
 
 ### Real packaging, not placeholder renders
 
-[<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 entry with a real box photograph and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
+#### 135 / 35 mm
+
+[<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 135 entry with a real box photograph, a 135 卷片 badge and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
 
 | 120 medium format | Large-format sheet film |
 | --- | --- |
