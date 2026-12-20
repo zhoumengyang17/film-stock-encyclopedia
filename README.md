@@ -75,7 +75,7 @@ Start at [`index.html`](index.html) for the volume portal, or open a volume dire
 
 ## Use as an AI Skill
 
-The same 410-entry encyclopedia is also packaged as a portable **Agent Skill** for Doubao, Claude, ChatGPT / Custom GPT, Qwen, WorkBuddy and other AI assistants — so you can simply ask by text or voice.
+The same 410-entry encyclopedia is also packaged as a portable **Agent Skill** for **ChatGPT / Custom GPT, Claude, Copilot, Cursor, DeepSeek, Doubao, ERNIE Bot, Gemini, Grok, iFlytek Spark, Kimi, Perplexity, Qwen, Tencent Yuanbao, WorkBuddy, Zhipu Qingyan** and other AI assistants — any platform that supports Agent Skills or custom knowledge/instructions works, so you can simply ask by text or voice.
 
 - **Download:** [`skill/film-stock-encyclopedia-skill.zip`](skill/film-stock-encyclopedia-skill.zip)
 - **Skill folder:** [`skill/film-stock-encyclopedia/`](skill/film-stock-encyclopedia/) — `SKILL.md`, offline Python query CLI (`scripts/filmstock.py`, standard library only), `data/`, `references/`, platform adapters and install guide
