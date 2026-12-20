@@ -157,7 +157,7 @@ def query_constraints(query):
         fmt = "120"
     elif re.search(r"(?<![0-9])135(?![0-9])", raw) or "35mm" in raw or "全画幅" in raw:
         fmt = "135"
-    elif "大画幅" in raw or "页片" in raw or re.search(r"(?<![0-9a-z])(4x5|5x7|8x10)(?![0-9a-z])", raw) or "large format" in raw or "sheet film" in raw:
+    elif "大画幅" in raw or "页片" in raw or re.search(r"(?<![0-9a-z])(4x5|4×5|5x7|5×7|8x10|8×10)(?![0-9a-z])", raw) or "large format" in raw or "sheet film" in raw:
         fmt = "LF"
     typ = None
     if "黑白" in raw or "black and white" in raw or re.search(r"\bb\s*&\s*w\b", raw):
@@ -250,7 +250,8 @@ def parse_format(fmt):
         return "135"
     if x in ("120", "中画幅", "120中画幅", "medium format", "medium"):
         return "120"
-    if x in ("lf", "large", "large format", "large-format", "大画幅", "大画幅页片", "页片", "sheet", "sheet film"):
+    if x in ("lf", "large", "large format", "large-format", "大画幅", "大画幅页片", "页片", "sheet", "sheet film",
+             "4x5", "4×5", "5x7", "5×7", "8x10", "8×10"):
         return "LF"
     return "TOKEN:" + x
 
@@ -413,14 +414,18 @@ def resolve_film(query=None, fmt=None, uid=None):
 
 def cmd_search(a):
     q = " ".join(a.query or "").strip()
-    res = search_films(q, a, limit=a.limit or 8)
+    capped = a.limit or 8
+    all_res = search_films(q, a, limit=None)
+    total = len(all_res)
+    res = all_res[:capped]
     if a.json:
         print(json.dumps([{"score": round(sc, 2), "film": strip_private(f)} for sc, f in res], ensure_ascii=False, indent=2))
         return
     if not res:
         print("没有找到匹配的胶卷。可以放宽品牌/ISO/类型筛选，或先运行 `stats` 查看收录规模。")
         return
-    print(f"共 {len(res)} 个候选" + (f"（查询：{q}）" if q else "") + "：\n")
+    shown = f"，显示前 {len(res)} 款" if total > len(res) else ""
+    print(f"共 {total} 个匹配" + shown + (f"（查询：{q}）" if q else "") + "：\n")
     for i, (sc, f) in enumerate(res, 1):
         print(f"{i}. **{f.get('name_zh')}**（{f.get('name_en')}） · `{f['uid']}`")
         print(f"   {f.get('brand')}｜{f.get('type')}｜{f.get('process')}｜ISO {f.get('iso')}｜{f.get('status')}｜综合分 {fmt_score(f)}/5")
