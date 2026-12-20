@@ -1,15 +1,15 @@
 <h1 align="center">Film Stock Encyclopedia</h1>
 
 <p align="center">
-  <strong>410 film stocks. Three formats. Six UN languages. One offline reference.</strong><br>
-  A curated, offline-first guide to <strong>135, 120 and large-format photographic film</strong> — structured specs, real packaging photos, manufacturer positioning, six-axis analysis, shooting &amp; processing guides, cited references, and a six-language interface.
+  <strong>410 film stocks. Three formats. Nine languages. One offline reference.</strong><br>
+  A curated, offline-first guide to <strong>135, 120 and large-format photographic film</strong> — structured specs, real packaging photos, manufacturer positioning, six-axis analysis, shooting &amp; processing guides, cited references, and a nine-language interface.
 </p>
 
 <p align="center">
   <a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/"><img src="https://img.shields.io/badge/GitHub%20Pages-open%20live-b23a1c?style=flat-square" alt="Open the live encyclopedia"></a>
   <a href="#whats-new-in-00118"><img src="https://img.shields.io/badge/version-0.0.1.18-2f5d50?style=flat-square" alt="Version 0.0.1.18"></a>
   <a href="#the-three-volumes"><img src="https://img.shields.io/badge/entries-410-87621f?style=flat-square" alt="410 entries"></a>
-  <a href="#six-un-working-languages"><img src="https://img.shields.io/badge/languages-6%20UN-5b4b8a?style=flat-square" alt="Six UN working languages"></a>
+  <a href="#nine-languages"><img src="https://img.shields.io/badge/languages-9-5b4b8a?style=flat-square" alt="Nine languages"></a>
   <a href="#quick-start"><img src="https://img.shields.io/badge/offline-single--file%20HTML-201c17?style=flat-square" alt="Offline single-file HTML"></a>
   <a href="#use-as-an-ai-skill"><img src="https://img.shields.io/badge/AI%20Skill-included-1f6feb?style=flat-square" alt="AI Skill included"></a>
 </p>
@@ -24,15 +24,15 @@
   <img src="docs/assets/homepage-preview-en.png" alt="Film Stock Encyclopedia landing page in English with the Chrome-style toolbar, language selector, three volume cards and feature overview" width="100%">
 </a>
 
-> The landing page and all three volumes are available in the six working languages of the United Nations: **简体中文 · English · Français · Español · Русский · العربية**. Markdown and TSV exports remain in Simplified Chinese. This README is available in English and [简体中文](README.zh-CN.md).
+> The landing page and all three volumes are available in **nine languages**: the six working languages of the United Nations (**简体中文 · English · Français · Español · Русский · العربية**), plus **日本語**, **繁體中文（香港）** and **繁體中文（台灣）**. Markdown and TSV exports remain in Simplified Chinese. This README is available in English and [简体中文](README.zh-CN.md).
 
 ## Contents
 
-[The three volumes](#the-three-volumes) · [What's inside](#whats-inside) · [Screenshots](#screenshots) · [Six UN working languages](#six-un-working-languages) · [Quick start](#quick-start) · [Use as an AI Skill](#use-as-an-ai-skill) · [Repository layout](#repository-layout) · [What's new in 0.0.1.18](#whats-new-in-00118) · [Coverage and data notes](#coverage-and-data-notes) · [License and disclaimer](#license-and-disclaimer)
+[The three volumes](#the-three-volumes) · [What's inside](#whats-inside) · [Screenshots](#screenshots) · [Nine languages](#nine-languages) · [Quick start](#quick-start) · [Use as an AI Skill](#use-as-an-ai-skill) · [Repository layout](#repository-layout) · [What's new in 0.0.1.18](#whats-new-in-00118) · [Coverage and data notes](#coverage-and-data-notes) · [License and disclaimer](#license-and-disclaimer)
 
 ## The three volumes
 
-Each volume is a self-contained encyclopedia with its own offline HTML file, Markdown text edition and TSV data table. The HTML editions support six languages; the Markdown and TSV editions are Simplified Chinese.
+Each volume is a self-contained encyclopedia with its own offline HTML file, Markdown text edition and TSV data table. The HTML editions support nine languages; the Markdown and TSV editions are Simplified Chinese.
 
 | Volume | Entries | Brands | References | Real packaging | Open |
 | --- | ---: | ---: | ---: | ---: | --- |
@@ -43,28 +43,28 @@ Each volume is a self-contained encyclopedia with its own offline HTML file, Mar
 
 ## What's inside
 
-- **Six UN working languages** — every page (the portal and all three volumes) switches instantly between **简体中文, English, Français, Español, Русский and العربية**. The choice follows you through internal links via `?lang=`, is remembered in `localStorage`, and Arabic switches the layout to right-to-left.
+- **Nine languages** — every page (the portal and all three volumes) switches instantly between **简体中文, 繁體中文（香港）, 繁體中文（台灣）, 日本語, English, Français, Español, Русский and العربية**. The choice follows you through internal links via `?lang=`, is remembered in `localStorage`, and Arabic switches the layout to right-to-left.
 - **Real packaging photographs** — 319 entries include a verified box, canister or sheet-film package photo. Entries without a reliable photo are left intentionally empty rather than filled with rendered boxes or placeholders.
 - **Structured, sourced archive** — 16–18 cited fields per entry: type, nominal ISO, process, recommended EI, grain, contrast, latitude, tone, status, origin, formats, confidence, and more.
 - **Official positioning** — manufacturer product pages and datasheet excerpts with translated summaries; brand-level fallback is marked explicitly when no standalone product page exists.
 - **Analysis and field guide** — six-axis scoring, exposure latitude, push/pull range, long-exposure reciprocity, a 20-section shooting and processing guide, and format-specific notes for 120 and sheet film.
 - **Reference apparatus** — five general chapters, 46 glossary terms, a 12-stage film life-cycle overview, a long-exposure calculator, a brand wiki and a full bibliography.
-- **Three output formats, zero dependencies** — single-file offline HTML with search, filters, six-language switching and a light/dark responsive UI; Markdown for reading; TSV for spreadsheet and data work (66 columns for 135, 68 for 120 and large format). Vanilla HTML, CSS and JavaScript — no build step, server or network connection is required to read the encyclopedia.
+- **Three output formats, zero dependencies** — single-file offline HTML with search, filters, nine-language switching and a light/dark responsive UI; Markdown for reading; TSV for spreadsheet and data work (66 columns for 135, 68 for 120 and large format). Vanilla HTML, CSS and JavaScript — no build step, server or network connection is required to read the encyclopedia.
 - **Cross-volume search on the landing page** — the Chrome / Material-style homepage searches all 410 entries by brand, localized name, category or ISO, then jumps straight to the matching entry in the current language.
 
 ## Screenshots
 
 All screenshots below are real captures of the **0.0.1.18** pages — no mockups or generated placeholder images.
 
-### Six UN working languages
+### Nine languages
 
-The same portal switches across 简体中文, English, Français, Español, Русский and العربية (right-to-left):
+The same portal switches across 简体中文, 繁體中文（香港）, 繁體中文（台灣）, 日本語, English, Français, Español, Русский and العربية (right-to-left):
 
-[<img src="docs/assets/homepage-six-languages.png" alt="Film Stock Encyclopedia portal captured in six UN working languages: Simplified Chinese, English, French, Spanish, Russian and Arabic" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/)
+[<img src="docs/assets/homepage-nine-languages.png" alt="Film Stock Encyclopedia portal captured in nine languages: Simplified Chinese, Traditional Chinese (Hong Kong and Taiwan), Japanese, English, French, Spanish, Russian and Arabic" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/)
 
 Each volume translates its hero, stats, filters, entries and detail dialogs. Left column: English; right column: Arabic (RTL):
 
-[<img src="docs/assets/volumes-six-languages.png" alt="135, 120 and large-format volumes shown in English and Arabic side by side" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/)
+[<img src="docs/assets/volumes-multilingual.png" alt="135, 120 and large-format volumes shown in English and Arabic side by side" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/)
 
 ### Search, filter and browse
 
@@ -80,11 +80,16 @@ Each volume translates its hero, stats, filters, entries and detail dialogs. Lef
 | --- | --- | --- |
 | [<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 135 entry with a real box photograph, a 135 卷片 badge and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.18.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="Fujifilm Velvia 50 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.18.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="Kodak Ektar 100 large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.18.html#film=26) |
 
-## Six UN working languages
+<a id="nine-languages"></a>
+
+## Nine languages
 
 | Language | Code | Selector label | Layout |
 | --- | --- | --- | --- |
 | 简体中文 | `zh-CN` | 简体中文 | LTR |
+| 繁體中文（香港） | `zh-HK` | 繁體中文（香港） | LTR |
+| 繁體中文（台灣） | `zh-TW` | 繁體中文（台灣） | LTR |
+| 日本語 | `ja` | 日本語 | LTR |
 | English | `en` | English | LTR |
 | Français | `fr` | Français | LTR |
 | Español | `es` | Español | LTR |
@@ -92,9 +97,9 @@ Each volume translates its hero, stats, filters, entries and detail dialogs. Lef
 | العربية | `ar` | العربية | RTL |
 
 - Switch from the language selector in the portal toolbar or the volume hero; the page updates in place without reloading.
-- Deep-link any language with `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=ru` or `?lang=ar` (for example [`index.html?lang=ar`](https://zhoumengyang17.github.io/film-stock-encyclopedia/?lang=ar)).
+- Deep-link any language with `?lang=zh-HK`, `?lang=zh-TW`, `?lang=ja`, `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=ru` or `?lang=ar` (for example [`index.html?lang=ar`](https://zhoumengyang17.github.io/film-stock-encyclopedia/?lang=ar) or [`index.html?lang=ja`](https://zhoumengyang17.github.io/film-stock-encyclopedia/?lang=ja)).
 - The choice is persisted under `localStorage["filmEncyLang"]`; internal links, search, filters, film cards, detail dialogs, citations, statistics, long-exposure calculator and 120 format helper all follow the selected language.
-- Each non-Chinese dictionary contains roughly 9,062 strings for 135, 5,818 for 120, 3,775 for large format and 284 for the portal, with hand-curated UI terminology and canonical Latin film names. Dictionaries and runtime are embedded in the single HTML file, so switching languages works fully offline.
+- Each non-Simplified-Chinese dictionary contains up to about 9,064 strings for 135, 5,820 for 120, 3,777 for large format and 286 for the portal, with hand-curated UI terminology, Japanese field-label overrides and Hong Kong / Taiwan wording. Film titles use canonical Latin names in non-CJK locales and Traditional Chinese titles in Hong Kong and Taiwan. Dictionaries and runtime are embedded in the single HTML file, so switching languages works fully offline.
 
 ## Quick start
 
@@ -131,14 +136,14 @@ The skill answers with a short spoken conclusion first, then detailed parameters
 
 ```text
 film-stock-encyclopedia/
-├── index.html                         # Volume portal / GitHub Pages landing page (six languages)
-├── 135胶卷百科_0.0.1.18.html           # 135 volume — offline HTML (six languages)
+├── index.html                         # Volume portal / GitHub Pages landing page (nine languages)
+├── 135胶卷百科_0.0.1.18.html           # 135 volume — offline HTML (nine languages)
 ├── 135胶卷百科_0.0.1.18.md             # 135 volume — Markdown (Simplified Chinese)
 ├── 135胶卷百科_0.0.1.18.tsv            # 135 volume — TSV (Simplified Chinese)
-├── 120胶卷百科_0.0.1.18.html           # 120 volume — offline HTML (six languages)
+├── 120胶卷百科_0.0.1.18.html           # 120 volume — offline HTML (nine languages)
 ├── 120胶卷百科_0.0.1.18.md             # 120 volume — Markdown (Simplified Chinese)
 ├── 120胶卷百科_0.0.1.18.tsv            # 120 volume — TSV (Simplified Chinese)
-├── 大画幅胶卷百科_0.0.1.18.html         # Large-format volume — offline HTML (six languages)
+├── 大画幅胶卷百科_0.0.1.18.html         # Large-format volume — offline HTML (nine languages)
 ├── 大画幅胶卷百科_0.0.1.18.md           # Large-format volume — Markdown (Simplified Chinese)
 ├── 大画幅胶卷百科_0.0.1.18.tsv          # Large-format volume — TSV (Simplified Chinese)
 ├── docs/assets/                       # Real UI screenshots used in the READMEs
@@ -150,13 +155,14 @@ film-stock-encyclopedia/
 └── .nojekyll                          # Serve files on GitHub Pages without Jekyll
 ```
 
-Earlier 0.0.0.17 and 0.0.0.18 editions remain in the repository as versioned archives; the `0.0.1.18` files are the current six-language release.
+Earlier 0.0.0.17 and 0.0.0.18 editions remain in the repository as versioned archives; the `0.0.1.18` files are the current nine-language release.
 
 ## What's new in 0.0.1.18
 
-- **Major milestone: six UN working languages** — the landing page and all three volumes now support 简体中文, English, Français, Español, Русский and العربية.
-- **In-page instant switching** — a language selector on the portal toolbar and every volume hero; `?lang=` deep links, `localStorage` persistence, translated internal links and automatic right-to-left layout for Arabic.
-- **Full dynamic UI coverage** — search, filters, film cards, detail dialogs, citations and access dates, statistics, empty states, the long-exposure calculator and the 120 format helper all translate with the page. Film titles use canonical Latin names in non-Chinese locales.
+- **Major milestone: nine languages** — the landing page and all three volumes now support the six UN working languages (简体中文, English, Français, Español, Русский, العربية), plus 日本語, 繁體中文（香港） and 繁體中文（台灣）.
+- **Japanese and Traditional Chinese editions** — complete Japanese dictionaries with curated field-label and UI overrides, plus Hong Kong and Taiwan Traditional Chinese dictionaries using region-appropriate wording (for example 菲林 in Hong Kong and 膠捲 in Taiwan).
+- **In-page instant switching** — a nine-option language selector on the portal toolbar and every volume hero; `?lang=` deep links, `localStorage` persistence, translated internal links and automatic right-to-left layout for Arabic.
+- **Full dynamic UI coverage** — search, filters, film cards, detail dialogs, citations and access dates, statistics, empty states, the long-exposure calculator, the 120 format helper and the large-format bellows helper all translate with the page. Film titles use canonical Latin names in non-CJK locales and Traditional Chinese titles in Hong Kong and Taiwan.
 - **Still fully offline** — all dictionaries and the runtime are embedded in the single HTML files; no network request is made when switching languages.
 - **Version 0.0.1.18** — the multilingual update is treated as a major release. It includes the 0.0.0.18 Chrome / Material-style homepage and 135 format-badge fixes, plus the 0.0.0.17 real packaging photographs and business-film additions.
 - **Data editions aligned** — the 0.0.1.18 Markdown and TSV files mirror the 0.0.0.18 data in Simplified Chinese, so all links on the portal resolve to the current version.
