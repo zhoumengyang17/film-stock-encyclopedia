@@ -1,54 +1,124 @@
-# 胶卷百科 · Film Stock Encyclopedia
+<a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/">
+  <img src="docs/assets/home.png" alt="Film Stock Encyclopedia — landing page with 410 entries across 135, 120 and large format" width="100%">
+</a>
 
-135、120 与大画幅三册胶卷百科：**410 款词条**、**3 种画幅**，含真实外包装实拍、厂商参数、官方定位、六维专业分析、出片指南与参考文献。
+# Film Stock Encyclopedia
 
-**在线浏览：** <https://zhoumengyang17.github.io/film-stock-encyclopedia/>
+**English** | [简体中文](README.zh-CN.md)
 
-当前版本：**v0.0.0.17**（2026-12-20）
+[![Live site](https://img.shields.io/badge/GitHub%20Pages-live-b23a1c?style=flat-square)](https://zhoumengyang17.github.io/film-stock-encyclopedia/)
+[![Version](https://img.shields.io/badge/version-0.0.0.17-2f5d50?style=flat-square)](#whats-new-in-00017)
+[![Entries](https://img.shields.io/badge/entries-410-87621f?style=flat-square)](#the-three-volumes)
+[![Offline](https://img.shields.io/badge/offline-single--file%20HTML-201c17?style=flat-square)](#quick-start)
 
----
+A curated, offline-first reference for **135, 120 and large-format photographic film** — **410 film stocks** with structured parameter tables, real packaging photographs, manufacturer positioning, six-axis analysis, shooting and processing guides, and cited references.
 
-## 三册内容
+**Browse online:** <https://zhoumengyang17.github.io/film-stock-encyclopedia/>
 
-| 分册 | 词条 | 品牌 | 参考文献 | 实拍包装 | 网页版 | 文本版 | 数据表 |
-| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
-| 135 全画幅 | 269 | 38 | 325 | 199 / 269 | [打开 HTML](135胶卷百科_0.0.0.17.html) | [Markdown](135胶卷百科_0.0.0.17.md) | [TSV](135胶卷百科_0.0.0.17.tsv) |
-| 120 中画幅 | 105 | 30 | 341 | 91 / 105 | [打开 HTML](120胶卷百科_0.0.0.17.html) | [Markdown](120胶卷百科_0.0.0.17.md) | [TSV](120胶卷百科_0.0.0.17.tsv) |
-| 大画幅页片 | 36 | 14 | 341 | 29 / 36 | [打开 HTML](大画幅胶卷百科_0.0.0.17.html) | [Markdown](大画幅胶卷百科_0.0.0.17.md) | [TSV](大画幅胶卷百科_0.0.0.17.tsv) |
+> The encyclopedia entries and interface are written in Simplified Chinese. This README is available in English and [简体中文](README.zh-CN.md).
 
-合计 **410 款词条**、**319 款真实外包装实拍**。网页版为单文件离线 HTML，样式、脚本与图片全部内嵌；Markdown 为完整文本版；TSV 为便于表格软件与数据分析使用的平面数据表。
+## Screenshots
 
-## 每册包含什么
+### Search, filter and compare
 
-- **词条档案**：别名、画幅、ISO、工艺类型、色彩、颗粒、宽容度、推荐曝光、冲洗方式、在产状态、置信度与参考文献编号。
-- **真实外包装**：详情页使用真实胶卷盒 / 暗盒照片，不用 CSS 3D 渲染盒或生成卡片代替；没有可靠照片时保持留空。
-- **官方定位与原文**：厂商官方页面、官方数据表原文译文及产品线定位。
-- **专业分析面板**：六维评分、曝光宽容度、推拉空间、色调倾向、生命周期与阳光十六速查。
-- **出片操作全指南**：测光、场景配方、滤镜、闪光灯、镜头搭配、拍摄流程、冲洗扫描、后期与常见故障。
-- **引用与延伸**：每款词条独立参考文献、维基原文与相关胶卷跳转。
+[<img src="docs/assets/135-library.png" alt="135 film library with search bar, brand filter, process filters and film stock cards" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html)
 
-## 0.0.0.17 更新
+### Real packaging, not placeholder renders
 
-- **真实包装**：135 册详情页改用真实外包装实拍，替换此前的 CSS 渲染盒。
-- **业务卷补录**：135 册新增日本国内业务卷 Fujicolor Industrial 100 / 400，并归入 Fujifilm 品牌顺序（编号 91 / 93）。
-- **三册复核**：重排编号与品牌索引，修复统计概览、参考文献与导出文件中的旧数据；HTML / Markdown / TSV 顺序与编号保持一致。
-- **数据自检**：字段完整性、统计重算、引用完整性、品牌映射、TSV 列数与内嵌图片解码全量校验。
+[<img src="docs/assets/135-detail-packaging.png" alt="Fujicolor Industrial 100 entry with a real box and canister photograph and a cited 17-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html)
 
-## 离线使用
+| 120 medium format | Large-format sheet film |
+| --- | --- |
+| [<img src="docs/assets/120-detail.png" alt="CatLABS X FILM 320 Pro 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) | [<img src="docs/assets/large-format-detail.png" alt="ADOX CMS 20 II PRO large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) |
 
-1. 下载所需分册的 `.html` 文件（或者 `git clone` 本仓库）。
-2. 直接用浏览器打开，无需联网或启动本地服务器。
-3. 需要进一步整理、引用或做数据分析时，使用同名 `.md` 与 `.tsv` 文件。
+<details>
+<summary>Dark mode preview</summary>
+<br>
+<img src="docs/assets/135-dark.png" alt="135 film library in dark mode" width="100%">
+</details>
 
-三册 HTML 均支持浅色 / 深色主题与窄屏布局；位于仓库根目录的 [`index.html`](index.html) 是在线导航页。
+## The three volumes
 
-## 收录口径与说明
+Each volume is a self-contained encyclopedia with its own offline HTML file, Markdown text edition and TSV data table.
 
-- 135 册以 Wikipedia《List of photographic films》为总底册并逐项核对，同时补充厂商官方资料与独立评测；收录 269 款传统 135 胶卷。
-- 120 册收录 105 款、大画幅册收录 36 款，以当前版本词条表为准；胶卷市场的小众分装卷、区域版本与停产型号会持续变化，欢迎通过 Issue 补充遗漏与纠错。
-- 参数、价格、在产状态与包装版本因地区和时间而异，购买前请以厂商或经销商最新信息为准。
-- 词条中引用的文献、官方原文与第三方图片版权归原权利人所有；本仓库仅作学习、检索与摄影参考，如权利人希望移除相关内容请通过 Issue 联系。
+| Volume | Entries | Brands | References | Real packaging | Open |
+| --- | ---: | ---: | ---: | ---: | --- |
+| **135 / 35 mm** | 269 | 38 | 325 | 199 / 269 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) · [Markdown](135胶卷百科_0.0.0.17.md) · [TSV](135胶卷百科_0.0.0.17.tsv) |
+| **120 / medium format** | 105 | 30 | 341 | 91 / 105 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) · [Markdown](120胶卷百科_0.0.0.17.md) · [TSV](120胶卷百科_0.0.0.17.tsv) |
+| **Large format / sheet** | 36 | 14 | 341 | 29 / 36 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) · [Markdown](大画幅胶卷百科_0.0.0.17.md) · [TSV](大画幅胶卷百科_0.0.0.17.tsv) |
+| **Total** | **410** | — | — | **319 / 410** | [Volume portal](index.html) |
 
-## 许可与反馈
+## What's inside
 
-本仓库未声明开源许可证；除引用内容外，原创整理文字与页面代码可供个人学习、检索与摄影参考，转载或商业使用请先联系作者。发现数据错误、错图或遗漏，欢迎提交 [Issue](https://github.com/zhoumengyang17/film-stock-encyclopedia/issues)。
+- **Real packaging photographs** — 319 entries include a verified box, canister or sheet-film package photo. Entries without a reliable photo are left intentionally empty rather than filled with rendered boxes.
+- **Structured archive** — 16–18 cited fields per entry (type, nominal ISO, process, recommended EI, grain, contrast, latitude, tone, status, origin, formats, confidence, etc.).
+- **Official positioning** — manufacturer product pages and datasheet excerpts with Chinese translations; brand-level fallback is marked explicitly when no standalone product page exists.
+- **Analysis and field guide** — six-axis scoring, exposure latitude, push/pull range, long-exposure reciprocity, a 20-section shooting and processing guide, and format-specific notes for 120 and sheet film.
+- **Reference apparatus** — five general chapters, 46 glossary terms, a 12-stage film life-cycle overview, a long-exposure calculator, brand wiki and full bibliography.
+- **Three output formats** — offline single-file HTML with search, filters and light/dark responsive UI; Markdown for reading; TSV for spreadsheet and data work (66 columns for 135, 68 for 120 and large format).
+- **Zero dependencies** — vanilla HTML, CSS and JavaScript. No build step, server or network connection is required to read the encyclopedia.
+
+## Quick start
+
+```bash
+git clone https://github.com/zhoumengyang17/film-stock-encyclopedia.git
+cd film-stock-encyclopedia
+```
+
+Or download just the `.html` file for a volume and open it in any modern browser. No installation or local server is needed. If you prefer a server:
+
+```bash
+python -m http.server 8000
+# then open http://localhost:8000/
+```
+
+Start at [`index.html`](index.html) for the volume portal, or open a volume directly.
+
+## Repository layout
+
+```text
+film-stock-encyclopedia/
+├── index.html                         # Volume portal / GitHub Pages landing page
+├── 135胶卷百科_0.0.0.17.html           # 135 volume — offline HTML
+├── 135胶卷百科_0.0.0.17.md             # 135 volume — Markdown
+├── 135胶卷百科_0.0.0.17.tsv            # 135 volume — TSV
+├── 120胶卷百科_0.0.0.17.html           # 120 volume — offline HTML
+├── 120胶卷百科_0.0.0.17.md             # 120 volume — Markdown
+├── 120胶卷百科_0.0.0.17.tsv            # 120 volume — TSV
+├── 大画幅胶卷百科_0.0.0.17.html         # Large-format volume — offline HTML
+├── 大画幅胶卷百科_0.0.0.17.md           # Large-format volume — Markdown
+├── 大画幅胶卷百科_0.0.0.17.tsv          # Large-format volume — TSV
+├── docs/assets/                       # Real UI screenshots used in the READMEs
+├── README.md                          # English README (this file)
+├── README.zh-CN.md                    # 简体中文 README
+└── .nojekyll                          # Serve files on GitHub Pages without Jekyll
+```
+
+## What's new in 0.0.0.17
+
+- **Real packaging** — 135 detail pages now use real packaging photographs instead of CSS-rendered boxes; 199 of 269 entries have a real photo.
+- **Business films added** — 135 adds Fujicolor Industrial 100 and Fujicolor Industrial 400 (Japanese domestic business films) under Fujifilm at No.091 and No.093, in brand order.
+- **Consistent rebuild** — numbering and all 38 brand indexes were rebuilt; stale counts, references and export ordering from the 267-entry base were corrected across HTML, Markdown and TSV.
+- **Full audit** — field completeness, statistical recalculation, citation integrity, brand-index mapping, HTML/Markdown/TSV order, TSV column counts and embedded image decoding all passed. Headless-browser checks covered search, filters, citation popups, calculator, themes, responsive layouts and reduced-motion.
+
+## Coverage and data notes
+
+- The **135** volume covers 269 traditional 135 films. It was checked against Wikipedia's *List of photographic films* and expanded with manufacturer sources and independent reviews. Disposable-camera-only stocks and instant film are outside the traditional roll-film scope.
+- The **120** (105 entries) and **large-format** (36 entries) volumes follow the current volume tables. Niche repacks, regional variants and discontinued stocks change over time; sourced corrections are welcome.
+- Availability, prices, packaging and production status vary by region and date. Verify with the manufacturer or dealer before buying.
+- Editorial scores (`[编]`) are qualitative summaries derived from the cited sources, not laboratory measurements.
+- Figures can change as corrections arrive; versioned files are kept separate and never overwritten in place.
+
+## Contributing and corrections
+
+Issues and sourced corrections are welcome. When reporting a data error, please include the volume, entry name, field and a source URL. For a wrong packaging photo, include the corrected image source. Please do not upload copyrighted images you do not have permission to share — link to the source instead.
+
+## License and disclaimer
+
+No open-source license is declared. Original editorial text, page layout and code are shared for personal study, reference and photographic research; contact the author before commercial republication. Manufacturer names, datasheets, quoted text, linked pages and third-party packaging photos remain the property of their respective owners and appear for identification and commentary. If you are a rights holder and would like something removed, please open an Issue.
+
+This project is provided “as is”, without warranty of accuracy, completeness or fitness for a particular purpose.
+
+## Acknowledgements
+
+Thanks to Wikipedia contributors (*List of photographic films*), manufacturer datasheets and product pages, and the reviewers, shops and archives whose public pages helped cross-check specifications and packaging photographs.
