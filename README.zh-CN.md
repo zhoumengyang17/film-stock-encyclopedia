@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/"><img src="https://img.shields.io/badge/GitHub%20Pages-%E5%9C%A8%E7%BA%BF%E6%B5%8F%E8%A7%88-b23a1c?style=flat-square" alt="在线浏览胶卷百科"></a>
-  <a href="#whats-new-in-00120"><img src="https://img.shields.io/badge/version-0.0.1.20-2f5d50?style=flat-square" alt="版本 0.0.1.20"></a>
+  <a href="#whats-new-in-00121"><img src="https://img.shields.io/badge/version-0.0.1.21-2f5d50?style=flat-square" alt="版本 0.0.1.21"></a>
   <a href="#%E4%B8%89%E5%86%8C%E5%86%85%E5%AE%B9"><img src="https://img.shields.io/badge/entries-410-87621f?style=flat-square" alt="410 个词条"></a>
   <a href="#nine-languages"><img src="https://img.shields.io/badge/languages-9-5b4b8a?style=flat-square" alt="九种语言"></a>
   <a href="#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B"><img src="https://img.shields.io/badge/offline-single--file%20HTML-201c17?style=flat-square" alt="单文件离线 HTML"></a>
@@ -30,7 +30,7 @@
 
 ## 目录
 
-[三册内容](#三册内容) · [包含什么](#包含什么) · [截图](#截图) · [九种语言](#nine-languages) · [快速开始](#快速开始) · [作为-ai-skill-使用](#作为-ai-skill-使用) · [仓库结构](#仓库结构) · [0.0.1.20 更新](#whats-new-in-00120) · [收录口径与数据说明](#收录口径与数据说明) · [许可与免责声明](#许可与免责声明)
+[三册内容](#三册内容) · [包含什么](#包含什么) · [截图](#截图) · [九种语言](#nine-languages) · [快速开始](#快速开始) · [作为-ai-skill-使用](#作为-ai-skill-使用) · [仓库结构](#仓库结构) · [0.0.1.21 更新](#whats-new-in-00121) · [收录口径与数据说明](#收录口径与数据说明) · [许可与免责声明](#许可与免责声明)
 
 ## 三册内容
 
@@ -38,9 +38,9 @@
 
 | 分册 | 词条 | 品牌 | 参考文献 | 真实外包装 | 入口 |
 | --- | ---: | ---: | ---: | ---: | --- |
-| **135 全画幅** | 269 | 38 | 325 | 199 / 269 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html) · [Markdown](135胶卷百科_0.0.1.20.md) · [TSV](135胶卷百科_0.0.1.20.tsv) |
-| **120 中画幅** | 105 | 30 | 341 | 91 / 105 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html) · [Markdown](120胶卷百科_0.0.1.20.md) · [TSV](120胶卷百科_0.0.1.20.tsv) |
-| **大画幅页片** | 36 | 14 | 341 | 29 / 36 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html) · [Markdown](大画幅胶卷百科_0.0.1.20.md) · [TSV](大画幅胶卷百科_0.0.1.20.tsv) |
+| **135 全画幅** | 269 | 38 | 325 | 199 / 269 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](135胶卷百科_0.0.1.21.md) · [TSV](135胶卷百科_0.0.1.21.tsv) |
+| **120 中画幅** | 105 | 30 | 341 | 91 / 105 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](120胶卷百科_0.0.1.21.md) · [TSV](120胶卷百科_0.0.1.21.tsv) |
+| **大画幅页片** | 36 | 14 | 341 | 29 / 36 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](大画幅胶卷百科_0.0.1.21.md) · [TSV](大画幅胶卷百科_0.0.1.21.tsv) |
 | **合计** | **410** | — | — | **319 / 410** | [三册导航页](index.html) |
 
 ## 包含什么
@@ -56,7 +56,7 @@
 
 ## 截图
 
-以下截图均为 **0.0.1.20** 页面的真实截屏，没有使用样机图或生成式占位图。
+以下截图均为 **0.0.1.21** 页面的真实截屏，没有使用样机图或生成式占位图。
 
 ### 九种语言
 
@@ -70,17 +70,17 @@
 
 ### 检索、筛选与浏览
 
-[<img src="docs/assets/135-library.png" alt="135 胶卷库浅色界面：语言切换下拉、搜索框、品牌筛选、工艺筛选与胶卷卡片" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html)
+[<img src="docs/assets/135-library.png" alt="135 胶卷库浅色界面：语言切换下拉、搜索框、品牌筛选、工艺筛选与胶卷卡片" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html)
 
 ### 深色模式与主题切换
 
-[<img src="docs/assets/135-dark-mode.png" alt="135 胶卷百科深色模式：语言切换、浅色 / 深色 / 自适应主题切换与大标题" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html)
+[<img src="docs/assets/135-dark-mode.png" alt="135 胶卷百科深色模式：语言切换、浅色 / 深色 / 自适应主题切换与大标题" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html)
 
 ### 详情页的真实外包装实拍
 
 | 135 全画幅<br>柯达 Portra 400 | 120 中画幅<br>富士 Velvia 50 | 大画幅页片<br>柯达 Ektar 100 |
 | --- | --- | --- |
-| [<img src="docs/assets/135-detail-packaging.png" alt="柯达 Portra 400 135 详情页：真实外包装照片、「135 卷片」画幅徽章，以及带引用的 18 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="富士 Velvia 50 120 详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="柯达 Ektar 100 大画幅详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html#film=26) |
+| [<img src="docs/assets/135-detail-packaging.png" alt="柯达 Portra 400 135 详情页：真实外包装照片、「135 卷片」画幅徽章，以及带引用的 18 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="富士 Velvia 50 120 详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="柯达 Ektar 100 大画幅详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=26) |
 
 <a id="nine-languages"></a>
 
@@ -139,15 +139,16 @@ python -m http.server 8000
 ```text
 film-stock-encyclopedia/
 ├── index.html                         # 三册导航页 / GitHub Pages 首页（九语）
-├── 135胶卷百科_0.0.1.20.html           # 135 册 — 离线 HTML（九语）
-├── 135胶卷百科_0.0.1.20.md             # 135 册 — Markdown（简体中文）
-├── 135胶卷百科_0.0.1.20.tsv            # 135 册 — TSV（简体中文）
-├── 120胶卷百科_0.0.1.20.html           # 120 册 — 离线 HTML（九语）
-├── 120胶卷百科_0.0.1.20.md             # 120 册 — Markdown（简体中文）
-├── 120胶卷百科_0.0.1.20.tsv            # 120 册 — TSV（简体中文）
-├── 大画幅胶卷百科_0.0.1.20.html         # 大画幅册 — 离线 HTML（九语）
-├── 大画幅胶卷百科_0.0.1.20.md           # 大画幅册 — Markdown（简体中文）
-├── 大画幅胶卷百科_0.0.1.20.tsv          # 大画幅册 — TSV（简体中文）
+├── 135胶卷百科_0.0.1.21.html           # 135 册 — 离线 HTML（九语）
+├── 135胶卷百科_0.0.1.21.md             # 135 册 — Markdown（简体中文）
+├── 135胶卷百科_0.0.1.21.tsv            # 135 册 — TSV（简体中文）
+├── 120胶卷百科_0.0.1.21.html           # 120 册 — 离线 HTML（九语）
+├── 120胶卷百科_0.0.1.21.md             # 120 册 — Markdown（简体中文）
+├── 120胶卷百科_0.0.1.21.tsv            # 120 册 — TSV（简体中文）
+├── 大画幅胶卷百科_0.0.1.21.html         # 大画幅册 — 离线 HTML（九语）
+├── 大画幅胶卷百科_0.0.1.21.md           # 大画幅册 — Markdown（简体中文）
+├── 大画幅胶卷百科_0.0.1.21.tsv          # 大画幅册 — TSV（简体中文）
+├── archive/                           # 历史版本归档 — 0.0.0.17 / 0.0.0.18 / 0.0.1.18 / 0.0.1.19 / 0.0.1.20（HTML · Markdown · TSV）
 ├── docs/assets/                       # README 使用的真实界面截图
 ├── skill/
 │   ├── film-stock-encyclopedia/       # Agent Skill：SKILL.md + 脚本 + 数据 + 参考文档 + 平台适配 + 安装说明
@@ -158,7 +159,15 @@ film-stock-encyclopedia/
 └── .nojekyll                          # GitHub Pages 原样发布文件
 ```
 
-旧版 0.0.0.17、0.0.0.18、0.0.1.18、0.0.1.19 仍保留在仓库中作为版本存档；当前最新版为 `0.0.1.20`（九语版）。
+旧版 0.0.0.17、0.0.0.18、0.0.1.18、0.0.1.19、0.0.1.20 已统一收录在 [`archive/`](archive/) 中并按版本分目录；根目录的 `0.0.1.21` 文件为当前最新九语版。
+
+<a id="whats-new-in-00121"></a>
+
+## 0.0.1.21 更新
+
+- **仓库根目录瘦身** — 根目录只保留当前 0.0.1.21 三册文件；0.0.0.17、0.0.0.18、0.0.1.18、0.0.1.19、0.0.1.20 的版本文件统一移入 [`archive/`](archive/) 并按版本分目录归档。
+- **日文 README 保留** — [`README.ja.md`](README.ja.md) 继续与英文、简体中文版本并列提供。
+- **版本号递增** — 本次 GitHub 更新将版本递增到 0.0.1.21；站点功能与数据与 0.0.1.20 保持一致。
 
 <a id="whats-new-in-00120"></a>
 

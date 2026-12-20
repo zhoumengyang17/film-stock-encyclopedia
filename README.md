@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/"><img src="https://img.shields.io/badge/GitHub%20Pages-open%20live-b23a1c?style=flat-square" alt="Open the live encyclopedia"></a>
-  <a href="#whats-new-in-00120"><img src="https://img.shields.io/badge/version-0.0.1.20-2f5d50?style=flat-square" alt="Version 0.0.1.20"></a>
+  <a href="#whats-new-in-00121"><img src="https://img.shields.io/badge/version-0.0.1.21-2f5d50?style=flat-square" alt="Version 0.0.1.21"></a>
   <a href="#the-three-volumes"><img src="https://img.shields.io/badge/entries-410-87621f?style=flat-square" alt="410 entries"></a>
   <a href="#nine-languages"><img src="https://img.shields.io/badge/languages-9-5b4b8a?style=flat-square" alt="Nine languages"></a>
   <a href="#quick-start"><img src="https://img.shields.io/badge/offline-single--file%20HTML-201c17?style=flat-square" alt="Offline single-file HTML"></a>
@@ -30,7 +30,7 @@
 
 ## Contents
 
-[The three volumes](#the-three-volumes) · [What's inside](#whats-inside) · [Screenshots](#screenshots) · [Nine languages](#nine-languages) · [Quick start](#quick-start) · [Use as an AI Skill](#use-as-an-ai-skill) · [Repository layout](#repository-layout) · [What's new in 0.0.1.20](#whats-new-in-00120) · [Coverage and data notes](#coverage-and-data-notes) · [License and disclaimer](#license-and-disclaimer)
+[The three volumes](#the-three-volumes) · [What's inside](#whats-inside) · [Screenshots](#screenshots) · [Nine languages](#nine-languages) · [Quick start](#quick-start) · [Use as an AI Skill](#use-as-an-ai-skill) · [Repository layout](#repository-layout) · [What's new in 0.0.1.21](#whats-new-in-00121) · [Coverage and data notes](#coverage-and-data-notes) · [License and disclaimer](#license-and-disclaimer)
 
 ## The three volumes
 
@@ -38,9 +38,9 @@ Each volume is a self-contained encyclopedia with its own offline HTML file, Mar
 
 | Volume | Entries | Brands | References | Real packaging | Open |
 | --- | ---: | ---: | ---: | ---: | --- |
-| **135 / 35 mm** | 269 | 38 | 325 | 199 / 269 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html) · [Markdown](135胶卷百科_0.0.1.20.md) · [TSV](135胶卷百科_0.0.1.20.tsv) |
-| **120 / medium format** | 105 | 30 | 341 | 91 / 105 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html) · [Markdown](120胶卷百科_0.0.1.20.md) · [TSV](120胶卷百科_0.0.1.20.tsv) |
-| **Large format / sheet** | 36 | 14 | 341 | 29 / 36 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html) · [Markdown](大画幅胶卷百科_0.0.1.20.md) · [TSV](大画幅胶卷百科_0.0.1.20.tsv) |
+| **135 / 35 mm** | 269 | 38 | 325 | 199 / 269 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](135胶卷百科_0.0.1.21.md) · [TSV](135胶卷百科_0.0.1.21.tsv) |
+| **120 / medium format** | 105 | 30 | 341 | 91 / 105 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](120胶卷百科_0.0.1.21.md) · [TSV](120胶卷百科_0.0.1.21.tsv) |
+| **Large format / sheet** | 36 | 14 | 341 | 29 / 36 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](大画幅胶卷百科_0.0.1.21.md) · [TSV](大画幅胶卷百科_0.0.1.21.tsv) |
 | **Total** | **410** | — | — | **319 / 410** | [Volume portal](index.html) |
 
 ## What's inside
@@ -56,7 +56,7 @@ Each volume is a self-contained encyclopedia with its own offline HTML file, Mar
 
 ## Screenshots
 
-All screenshots below are real captures of the **0.0.1.20** pages — no mockups or generated placeholder images.
+All screenshots below are real captures of the **0.0.1.21** pages — no mockups or generated placeholder images.
 
 ### Nine languages
 
@@ -70,17 +70,17 @@ Each volume translates its hero, stats, filters, entries and detail dialogs. Lef
 
 ### Search, filter and browse
 
-[<img src="docs/assets/135-library.png" alt="135 film library in light mode with language selector, search bar, brand filter, process filters and film stock cards" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html)
+[<img src="docs/assets/135-library.png" alt="135 film library in light mode with language selector, search bar, brand filter, process filters and film stock cards" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html)
 
 ### Dark mode with theme switch
 
-[<img src="docs/assets/135-dark-mode.png" alt="135 Film Encyclopedia in dark mode showing the language selector, light / dark / auto theme switch and the main title" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html)
+[<img src="docs/assets/135-dark-mode.png" alt="135 Film Encyclopedia in dark mode showing the language selector, light / dark / auto theme switch and the main title" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html)
 
 ### Real packaging photographs on detail pages
 
 | 135 / 35 mm<br>Kodak Portra 400 | 120 / medium format<br>Fujifilm Velvia 50 | Large-format sheet film<br>Kodak Ektar 100 |
 | --- | --- | --- |
-| [<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 135 entry with a real box photograph, a 135 卷片 badge and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="Fujifilm Velvia 50 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="Kodak Ektar 100 large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.20.html#film=26) |
+| [<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 135 entry with a real box photograph, a 135 卷片 badge and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="Fujifilm Velvia 50 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="Kodak Ektar 100 large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=26) |
 
 <a id="nine-languages"></a>
 
@@ -139,15 +139,16 @@ The skill answers with a short spoken conclusion first, then detailed parameters
 ```text
 film-stock-encyclopedia/
 ├── index.html                         # Volume portal / GitHub Pages landing page (nine languages)
-├── 135胶卷百科_0.0.1.20.html           # 135 volume — offline HTML (nine languages)
-├── 135胶卷百科_0.0.1.20.md             # 135 volume — Markdown (Simplified Chinese)
-├── 135胶卷百科_0.0.1.20.tsv            # 135 volume — TSV (Simplified Chinese)
-├── 120胶卷百科_0.0.1.20.html           # 120 volume — offline HTML (nine languages)
-├── 120胶卷百科_0.0.1.20.md             # 120 volume — Markdown (Simplified Chinese)
-├── 120胶卷百科_0.0.1.20.tsv            # 120 volume — TSV (Simplified Chinese)
-├── 大画幅胶卷百科_0.0.1.20.html         # Large-format volume — offline HTML (nine languages)
-├── 大画幅胶卷百科_0.0.1.20.md           # Large-format volume — Markdown (Simplified Chinese)
-├── 大画幅胶卷百科_0.0.1.20.tsv          # Large-format volume — TSV (Simplified Chinese)
+├── 135胶卷百科_0.0.1.21.html           # 135 volume — offline HTML (nine languages)
+├── 135胶卷百科_0.0.1.21.md             # 135 volume — Markdown (Simplified Chinese)
+├── 135胶卷百科_0.0.1.21.tsv            # 135 volume — TSV (Simplified Chinese)
+├── 120胶卷百科_0.0.1.21.html           # 120 volume — offline HTML (nine languages)
+├── 120胶卷百科_0.0.1.21.md             # 120 volume — Markdown (Simplified Chinese)
+├── 120胶卷百科_0.0.1.21.tsv            # 120 volume — TSV (Simplified Chinese)
+├── 大画幅胶卷百科_0.0.1.21.html         # Large-format volume — offline HTML (nine languages)
+├── 大画幅胶卷百科_0.0.1.21.md           # Large-format volume — Markdown (Simplified Chinese)
+├── 大画幅胶卷百科_0.0.1.21.tsv          # Large-format volume — TSV (Simplified Chinese)
+├── archive/                           # Archived editions — 0.0.0.17 / 0.0.0.18 / 0.0.1.18 / 0.0.1.19 / 0.0.1.20 (HTML · Markdown · TSV)
 ├── docs/assets/                       # Real UI screenshots used in the READMEs
 ├── skill/
 │   ├── film-stock-encyclopedia/       # Agent Skill: SKILL.md + scripts + data + references + adapters + INSTALL.md
@@ -158,7 +159,15 @@ film-stock-encyclopedia/
 └── .nojekyll                          # Serve files on GitHub Pages without Jekyll
 ```
 
-Earlier 0.0.0.17, 0.0.0.18, 0.0.1.18 and 0.0.1.19 editions remain in the repository as versioned archives; the `0.0.1.20` files are the current nine-language release.
+Earlier 0.0.0.17, 0.0.0.18, 0.0.1.18, 0.0.1.19 and 0.0.1.20 editions are kept under [`archive/`](archive/), grouped by version; the `0.0.1.21` files at the repository root are the current nine-language release.
+
+<a id="whats-new-in-00121"></a>
+
+## What's new in 0.0.1.21
+
+- **Cleaner repository root** — only the current 0.0.1.21 editions stay at the root; the 0.0.0.17, 0.0.0.18, 0.0.1.18, 0.0.1.19 and 0.0.1.20 editions move into [`archive/`](archive/), grouped by version.
+- **Japanese README** — [`README.ja.md`](README.ja.md) remains available alongside English and Simplified Chinese.
+- **Patch version bump** — bumps the release to 0.0.1.21 for this GitHub update; the site features and data are unchanged from 0.0.1.20.
 
 <a id="whats-new-in-00120"></a>
 
