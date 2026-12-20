@@ -1,5 +1,5 @@
 <a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/">
-  <img src="docs/assets/home.png" alt="胶卷百科首页：135、120 与大画幅三册，共 410 款词条" width="100%">
+  <img src="docs/assets/homepage-full.png" alt="胶卷百科首页整页截图：Chrome 风格首屏、三册百科、功能特点、关于与更新记录" width="100%">
 </a>
 
 # 胶卷百科 · Film Stock Encyclopedia
