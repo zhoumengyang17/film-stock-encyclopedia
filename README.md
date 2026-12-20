@@ -148,7 +148,6 @@ film-stock-encyclopedia/
 ├── 大画幅胶卷百科_0.0.1.21.html         # Large-format volume — offline HTML (nine languages)
 ├── 大画幅胶卷百科_0.0.1.21.md           # Large-format volume — Markdown (Simplified Chinese)
 ├── 大画幅胶卷百科_0.0.1.21.tsv          # Large-format volume — TSV (Simplified Chinese)
-├── archive/                           # Archived editions — 0.0.0.17 / 0.0.0.18 / 0.0.1.18 / 0.0.1.19 / 0.0.1.20 (HTML · Markdown · TSV)
 ├── docs/assets/                       # Real UI screenshots used in the READMEs
 ├── skill/
 │   ├── film-stock-encyclopedia/       # Agent Skill: SKILL.md + scripts + data + references + adapters + INSTALL.md
@@ -159,15 +158,15 @@ film-stock-encyclopedia/
 └── .nojekyll                          # Serve files on GitHub Pages without Jekyll
 ```
 
-Earlier 0.0.0.17, 0.0.0.18, 0.0.1.18, 0.0.1.19 and 0.0.1.20 editions are kept under [`archive/`](archive/), grouped by version; the `0.0.1.21` files at the repository root are the current nine-language release.
+Only the current `0.0.1.21` editions are kept in the repository. The third number marks the major line (for example `0.0.1`) and the last number is the patch version; within a major line, only the newest patch is kept.
 
 <a id="whats-new-in-00121"></a>
 
 ## What's new in 0.0.1.21
 
-- **Cleaner repository root** — only the current 0.0.1.21 editions stay at the root; the 0.0.0.17, 0.0.0.18, 0.0.1.18, 0.0.1.19 and 0.0.1.20 editions move into [`archive/`](archive/), grouped by version.
+- **Only the latest patch is kept** — the repository now contains just the current 0.0.1.21 editions; older patch editions (0.0.1.18–0.0.1.20) and earlier 0.0.0 preview builds have been removed.
+- **Versioning rule** — the third number is the major line (for example `0.0.1`); the last number is the patch version. Patch releases replace the current file set instead of accumulating old copies.
 - **Japanese README** — [`README.ja.md`](README.ja.md) remains available alongside English and Simplified Chinese.
-- **Patch version bump** — bumps the release to 0.0.1.21 for this GitHub update; the site features and data are unchanged from 0.0.1.20.
 
 <a id="whats-new-in-00120"></a>
 
