@@ -1,221 +1,447 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>胶卷百科 · 135 / 120 / 大画幅</title>
 <meta name="description" content="三册离线胶卷百科：135、120 与大画幅共 410 款词条，含真实外包装、参数、官方定位、专业分析与出片指南。">
-<meta name="theme-color" content="#f3eee4">
+<meta name="theme-color" content="#ffffff">
+<script>
+(function(){
+  try{
+    var saved = localStorage.getItem('fs-theme');
+    var dark = saved ? saved === 'dark' : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', dark ? '#202124' : '#ffffff');
+  }catch(e){}
+})();
+</script>
 <style>
   :root{
-    --paper:#f3eee4;
-    --paper-deep:#e9e1d2;
-    --card:#fffdf8;
-    --ink:#201c17;
-    --ink-soft:#4d463d;
-    --muted:#766c60;
-    --line:#d6ccbb;
-    --line-strong:#b8ab97;
-    --accent:#b23a1c;
-    --accent-ink:#fff8f1;
-    --green:#2f5d50;
-    --amber:#87621f;
-    --shadow:0 1px 0 rgba(32,28,23,.04), 0 18px 50px -28px rgba(32,28,23,.28);
-    --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",Georgia,serif;
-    --sans:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",system-ui,sans-serif;
-    --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+    color-scheme: light;
+    --font-sans:"Google Sans","Google Sans Text","Roboto","Noto Sans SC","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    --font-mono:"Roboto Mono","SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+    --bg:#ffffff;
+    --bg-soft:#f8f9fa;
+    --surface:#ffffff;
+    --surface-2:#f1f3f4;
+    --surface-3:#e8eaed;
+    --text:#202124;
+    --text-2:#5f6368;
+    --text-3:#80868b;
+    --outline:#dadce0;
+    --outline-2:#bdc1c6;
+    --tabstrip:#dee1e6;
+    --tab-active:#ffffff;
+    --toolbar:#ffffff;
+    --omni:#f1f3f4;
+    --omni-focus:#ffffff;
+    --blue:#1a73e8;
+    --blue-hover:#1765cc;
+    --blue-soft:#e8f0fe;
+    --blue-on:#ffffff;
+    --v135:#d93025;
+    --v135-soft:#fce8e6;
+    --v135-on:#ffffff;
+    --v120:#1a73e8;
+    --v120-soft:#e8f0fe;
+    --v120-on:#ffffff;
+    --vlf:#188038;
+    --vlf-soft:#e6f4ea;
+    --vlf-on:#ffffff;
+    --amber:#b06000;
+    --amber-soft:#fef7e0;
+    --shadow-1:0 1px 2px rgba(60,64,67,.08), 0 1px 3px 1px rgba(60,64,67,.06);
+    --shadow-2:0 1px 3px rgba(60,64,67,.16), 0 4px 12px 2px rgba(60,64,67,.12);
+    --shadow-menu:0 4px 16px rgba(60,64,67,.28);
+    --hero-bg:
+      radial-gradient(900px 420px at 12% -12%, rgba(26,115,232,.11), transparent 65%),
+      radial-gradient(720px 380px at 88% -8%, rgba(234,67,53,.09), transparent 65%),
+      radial-gradient(760px 440px at 50% 110%, rgba(52,168,83,.07), transparent 70%),
+      var(--bg-soft);
+    --radius-card:24px;
   }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --paper:#181512;
-      --paper-deep:#211d18;
-      --card:#221e19;
-      --ink:#f2eadc;
-      --ink-soft:#cfc4b3;
-      --muted:#9d9283;
-      --line:#3a332a;
-      --line-strong:#54493b;
-      --accent:#e06a43;
-      --accent-ink:#1a120e;
-      --green:#78b8a3;
-      --amber:#d3a34a;
-      --shadow:0 1px 0 rgba(255,255,255,.03), 0 22px 60px -30px rgba(0,0,0,.8);
-    }
+  [data-theme="dark"]{
+    color-scheme: dark;
+    --bg:#202124;
+    --bg-soft:#18191b;
+    --surface:#292a2d;
+    --surface-2:#303134;
+    --surface-3:#3c4043;
+    --text:#e8eaed;
+    --text-2:#bdc1c6;
+    --text-3:#9aa0a6;
+    --outline:#3c4043;
+    --outline-2:#5f6368;
+    --tabstrip:#202124;
+    --tab-active:#292a2d;
+    --toolbar:#292a2d;
+    --omni:#303134;
+    --omni-focus:#3c4043;
+    --blue:#8ab4f8;
+    --blue-hover:#aecbfa;
+    --blue-soft:#1e2b3e;
+    --blue-on:#202124;
+    --v135:#f28b82;
+    --v135-soft:#3b2523;
+    --v135-on:#202124;
+    --v120:#8ab4f8;
+    --v120-soft:#1e2b3e;
+    --v120-on:#202124;
+    --vlf:#81c995;
+    --vlf-soft:#1f3326;
+    --vlf-on:#202124;
+    --amber:#fdd663;
+    --amber-soft:#3a3120;
+    --shadow-1:0 1px 2px rgba(0,0,0,.3), 0 1px 3px 1px rgba(0,0,0,.24);
+    --shadow-2:0 2px 6px rgba(0,0,0,.4), 0 8px 20px 4px rgba(0,0,0,.34);
+    --shadow-menu:0 6px 20px rgba(0,0,0,.55);
+    --hero-bg:
+      radial-gradient(900px 420px at 12% -12%, rgba(138,180,248,.16), transparent 65%),
+      radial-gradient(720px 380px at 88% -8%, rgba(242,139,130,.11), transparent 65%),
+      radial-gradient(760px 440px at 50% 110%, rgba(129,201,149,.10), transparent 70%),
+      var(--bg);
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{
     margin:0;
-    color:var(--ink);
-    background:
-      radial-gradient(1100px 500px at 8% -8%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 60%),
-      radial-gradient(900px 480px at 96% 4%, color-mix(in srgb, var(--green) 8%, transparent), transparent 58%),
-      var(--paper);
-    font-family:var(--sans);
-    line-height:1.7;
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--font-sans);
+    font-size:14px;
+    line-height:1.6;
     -webkit-font-smoothing:antialiased;
     text-rendering:optimizeLegibility;
   }
   a{color:inherit;text-decoration:none}
-  .wrap{width:min(1180px, calc(100% - 48px)); margin-inline:auto}
-  .film-perf{
-    height:12px;
-    background:
-      linear-gradient(90deg, transparent 0 6px, var(--paper) 6px 10px, transparent 10px 18px) 0 50%/18px 6px repeat-x,
-      var(--ink);
-    opacity:.9;
-  }
-  header.site{border-bottom:1px solid var(--line); background:color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter:blur(10px); position:sticky; top:0; z-index:10}
-  .nav{display:flex; align-items:center; justify-content:space-between; gap:18px; min-height:66px}
-  .brand{display:flex; align-items:center; gap:12px; font-family:var(--serif); font-weight:700; letter-spacing:.04em}
-  .brand-mark{width:28px; height:28px; border-radius:50%; background:var(--accent); color:var(--accent-ink); display:grid; place-items:center; font-family:var(--mono); font-size:11px; letter-spacing:0}
-  .brand small{display:block; font-family:var(--mono); font-size:9px; letter-spacing:.18em; color:var(--muted); font-weight:400; line-height:1.2}
-  nav.links{display:flex; align-items:center; gap:22px; font-size:13px; color:var(--ink-soft)}
-  nav.links a{position:relative; padding:6px 0}
-  nav.links a::after{content:""; position:absolute; left:0; right:100%; bottom:0; height:1px; background:var(--accent); transition:right .2s ease}
-  nav.links a:hover::after{right:0}
-  .ver-pill{font-family:var(--mono); font-size:11px; border:1px solid var(--line-strong); padding:5px 10px; border-radius:999px; color:var(--muted); white-space:nowrap}
+  button,input{font:inherit}
+  button{cursor:pointer}
+  ::selection{background:color-mix(in srgb, var(--blue) 24%, transparent)}
+  .wrap{width:min(1120px, calc(100% - 48px)); margin-inline:auto}
+  section[id], main[id]{scroll-margin-top:104px}
+  .skip{position:fixed; left:12px; top:-60px; z-index:200; background:var(--blue); color:var(--blue-on); padding:8px 14px; border-radius:999px; font-size:12px; transition:top .15s ease}
+  .skip:focus{top:10px}
 
-  .hero{padding:74px 0 58px; display:grid; grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr); gap:54px; align-items:end}
-  .kicker{display:flex; align-items:center; gap:10px; font-family:var(--mono); font-size:11px; letter-spacing:.16em; color:var(--accent); text-transform:uppercase; margin:0 0 20px}
-  .kicker::before{content:""; width:34px; height:1px; background:var(--accent)}
-  h1{font-family:var(--serif); font-weight:700; font-size:clamp(42px, 6vw, 78px); line-height:1.12; letter-spacing:-.03em; margin:0 0 24px; text-wrap:balance}
-  h1 em{font-style:normal; color:var(--accent)}
-  .lead{font-size:clamp(15px, 1.7vw, 18px); color:var(--ink-soft); max-width:40em; margin:0 0 32px}
-  .hero-actions{display:flex; flex-wrap:wrap; gap:12px}
-  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:10px 18px; border:1px solid var(--line-strong); border-radius:2px; font-size:13px; font-weight:600; letter-spacing:.02em; transition:transform .18s ease, background .18s ease, border-color .18s ease}
-  .btn:hover{transform:translateY(-2px)}
-  .btn.primary{background:var(--ink); color:var(--paper); border-color:var(--ink)}
-  .btn.primary:hover{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
-  .btn.ghost:hover{border-color:var(--ink); background:var(--card)}
+  /* ===== Chrome-like browser chrome ===== */
+  .chrome{position:sticky; top:0; z-index:100; transition:box-shadow .2s ease}
+  .chrome.scrolled{box-shadow:0 1px 6px rgba(32,33,36,.16)}
+  .tabstrip{height:42px; display:flex; align-items:flex-end; gap:6px; padding:0 12px; padding-top:5px; background:var(--tabstrip)}
+  .tabs{display:flex; align-items:flex-end; gap:2px; flex:1 1 auto; min-width:0; overflow-x:auto; scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{display:inline-flex; align-items:center; gap:8px; height:37px; padding:0 14px; border-radius:10px 10px 0 0; color:var(--text-2); font-size:12.5px; font-weight:500; white-space:nowrap; flex:0 0 auto; transition:background .16s ease, color .16s ease; position:relative; user-select:none}
+  .tab:hover{background:color-mix(in srgb, var(--surface) 48%, transparent); color:var(--text)}
+  .tab.active{background:var(--tab-active); color:var(--text); box-shadow:0 -1px 2px rgba(32,33,36,.08)}
+  .tab.active::after{content:""; position:absolute; left:0; right:0; bottom:-1px; height:2px; background:transparent}
+  .tab:focus-visible{outline:2px solid var(--blue); outline-offset:-3px}
+  .fav{width:16px; height:16px; border-radius:50%; flex:0 0 auto; position:relative}
+  .fav-home{background:conic-gradient(from -35deg, #ea4335 0 33.3%, #fbbc04 0 66.6%, #34a853 0 100%); box-shadow:inset 0 0 0 3px #fff, inset 0 0 0 5px #1a73e8}
+  .tab.active .fav-home{box-shadow:inset 0 0 0 3px var(--tab-active), inset 0 0 0 5px #1a73e8}
+  .fav-135{background:var(--v135)}
+  .fav-120{background:var(--v120)}
+  .fav-lf{background:var(--vlf)}
+  .fav::after{content:""; position:absolute; inset:5px; border-radius:50%; background:transparent}
+  .tab-plus{width:30px; height:30px; margin-bottom:4px; border-radius:50%; display:grid; place-items:center; color:var(--text-2); font-size:19px; line-height:1; flex:0 0 auto; transition:background .15s ease}
+  .tab-plus:hover{background:var(--surface-2); color:var(--text)}
+  .tab-plus:focus-visible{outline:2px solid var(--blue); outline-offset:1px}
+  .tabstrip-right{display:flex; align-items:center; gap:8px; flex:0 0 auto; height:37px}
+  .ver-chip{font-family:var(--font-mono); font-size:10.5px; color:var(--text-2); background:color-mix(in srgb, var(--surface) 68%, transparent); border:1px solid color-mix(in srgb, var(--outline) 75%, transparent); padding:3px 9px; border-radius:999px; white-space:nowrap}
+  .toolbar{display:flex; align-items:center; gap:6px; min-height:52px; padding:6px 12px; background:var(--toolbar); border-bottom:1px solid var(--outline)}
+  .navbtns{display:flex; align-items:center; gap:1px; flex:0 0 auto}
+  .iconbtn{width:34px; height:34px; border:0; border-radius:50%; background:transparent; color:var(--text-2); display:grid; place-items:center; flex:0 0 auto; transition:background .15s ease, color .15s ease}
+  .iconbtn:hover{background:var(--surface-2); color:var(--text)}
+  .iconbtn:active{background:var(--surface-3)}
+  .iconbtn:focus-visible{outline:2px solid var(--blue); outline-offset:1px}
+  .iconbtn svg{width:19px; height:19px; display:block}
+  [data-theme="light"] .icon-sun{display:none}
+  [data-theme="dark"] .icon-moon{display:none}
+  .toolbar-right{display:flex; align-items:center; gap:1px; flex:0 0 auto}
+  .omnibox-wrap{position:relative; flex:1 1 auto; min-width:0; max-width:820px; margin:0 auto}
+  .omnibox{display:flex; align-items:center; gap:10px; height:40px; padding:0 8px 0 14px; border-radius:999px; background:var(--omni); border:1px solid transparent; transition:background .16s ease, border-color .16s ease, box-shadow .16s ease}
+  .omnibox:focus-within{background:var(--omni-focus); border-color:var(--outline); box-shadow:0 1px 6px rgba(32,33,36,.18)}
+  .omni-icon{width:17px; height:17px; color:var(--text-2); flex:0 0 auto; display:grid; place-items:center}
+  .omni-icon svg{width:17px; height:17px; display:block}
+  .omnibox input{flex:1 1 auto; min-width:0; width:100%; height:36px; border:0; outline:0; background:transparent; color:var(--text); font-size:13.5px; padding:0}
+  .omnibox input::placeholder{color:var(--text-3)}
+  .omnibox input::-webkit-search-cancel-button{-webkit-appearance:none}
+  .kbd{font-family:var(--font-mono); font-size:10.5px; color:var(--text-3); border:1px solid var(--outline); background:var(--surface); border-radius:6px; padding:1px 6px; line-height:1.45; flex:0 0 auto}
+  .omni-go{width:30px; height:30px; border:0; border-radius:50%; background:transparent; color:var(--blue); display:grid; place-items:center; flex:0 0 auto; transition:background .15s ease}
+  .omni-go:hover{background:var(--blue-soft)}
+  .omni-go svg{width:18px; height:18px}
+  .results{position:absolute; top:calc(100% + 7px); left:0; right:0; z-index:120; background:var(--surface); border:1px solid var(--outline); border-radius:16px; box-shadow:var(--shadow-menu); overflow:hidden; max-height:min(480px, 62vh); overflow-y:auto; overscroll-behavior:contain; padding:6px 0}
+  .results[hidden]{display:none}
+  .res-kicker{padding:7px 16px 3px; font-size:10.5px; font-weight:600; letter-spacing:.08em; color:var(--text-3); text-transform:uppercase}
+  .res-item{display:flex; align-items:center; gap:12px; padding:8px 14px; color:var(--text); outline:0; transition:background .12s ease}
+  .res-item:hover,.res-item[aria-selected="true"],.res-item.active{background:var(--surface-2)}
+  .res-item:focus-visible{background:var(--surface-2); box-shadow:inset 3px 0 0 var(--blue)}
+  .res-icon{width:30px; height:30px; border-radius:50%; display:grid; place-items:center; font-size:9.5px; font-weight:700; flex:0 0 auto; background:var(--vol-soft); color:var(--vol); letter-spacing:0}
+  .res-icon.v135{--vol:var(--v135); --vol-soft:var(--v135-soft)}
+  .res-icon.v120{--vol:var(--v120); --vol-soft:var(--v120-soft)}
+  .res-icon.vlf{--vol:var(--vlf); --vol-soft:var(--vlf-soft)}
+  .res-main{display:block; min-width:0; flex:1 1 auto}
+  .res-title{display:block; font-size:13.5px; font-weight:500; line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .res-meta{display:block; font-size:11.5px; color:var(--text-2); line-height:1.35; margin-top:1px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .res-arrow{color:var(--text-3); font-size:13px; flex:0 0 auto}
+  .res-empty{padding:24px 18px; text-align:center; color:var(--text-2); font-size:13px; line-height:1.7}
+  .res-empty b{display:block; color:var(--text); font-weight:500; margin-bottom:4px}
+  .res-foot{display:flex; justify-content:space-between; gap:12px; padding:8px 16px 6px; border-top:1px solid var(--outline); color:var(--text-3); font-size:10.5px}
 
-  .hero-card{position:relative; background:var(--card); border:1px solid var(--line); box-shadow:var(--shadow); padding:26px 26px 22px; overflow:hidden}
-  .hero-card::before{content:""; position:absolute; inset:0 0 auto; height:6px; background:linear-gradient(90deg,var(--accent) 0 33.33%,var(--green) 33.33% 66.66%,var(--amber) 66.66%)}
-  .hero-card h2{font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--muted); font-weight:500; margin:4px 0 18px; text-transform:uppercase}
-  .stat-row{display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding:13px 0; border-bottom:1px solid var(--line)}
-  .stat-row:last-of-type{border-bottom:0}
-  .stat-row .num{font-family:var(--serif); font-size:34px; line-height:1; font-weight:700; letter-spacing:-.02em}
-  .stat-row .lab{font-size:12px; color:var(--muted); text-align:right}
-  .mini-note{margin:14px 0 0; padding-top:14px; border-top:1px dashed var(--line-strong); font-size:12px; color:var(--muted)}
+  /* ===== Hero ===== */
+  .hero{background:var(--hero-bg); border-bottom:1px solid var(--outline); padding:48px 0 40px}
+  .hero-inner{display:flex; flex-direction:column; align-items:center; text-align:center}
+  .hero-mark{width:62px; height:62px; border-radius:50%; position:relative; background:conic-gradient(from -35deg, #ea4335 0 33.3%, #fbbc04 0 66.6%, #34a853 0 100%); box-shadow:0 2px 8px rgba(60,64,67,.16); margin-bottom:16px; flex:0 0 auto}
+  .hero-mark::before{content:""; position:absolute; inset:7px; border-radius:50%; background:#fff}
+  .hero-mark::after{content:""; position:absolute; width:24px; height:24px; left:50%; top:50%; transform:translate(-50%,-50%); border-radius:50%; background:#1a73e8; box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)}
+  .kicker{margin:0 0 8px; font-size:10.5px; letter-spacing:.16em; color:var(--blue); font-weight:600; text-transform:uppercase}
+  h1{margin:0 0 10px; font-size:clamp(38px,5.5vw,56px); font-weight:600; line-height:1.12; letter-spacing:-.03em}
+  .hero-sub{margin:0 0 22px; max-width:640px; color:var(--text-2); font-size:clamp(13.5px,1.5vw,15.5px); line-height:1.7; text-wrap:balance}
+  .hero-actions{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-bottom:18px}
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:6px; height:40px; padding:0 19px; border-radius:999px; border:1px solid transparent; font:inherit; font-size:13.5px; font-weight:500; white-space:nowrap; transition:background .16s ease, color .16s ease, box-shadow .16s ease, border-color .16s ease, transform .16s ease, filter .16s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn:active{transform:translateY(0)}
+  .btn:focus-visible{outline:3px solid color-mix(in srgb, var(--blue) 36%, transparent); outline-offset:2px}
+  .btn-primary{background:var(--blue); color:var(--blue-on); box-shadow:0 1px 2px rgba(60,64,67,.18)}
+  .btn-primary:hover{background:var(--blue-hover); box-shadow:0 2px 6px rgba(60,64,67,.22)}
+  .btn-tonal{background:var(--blue-soft); color:var(--blue)}
+  .btn-tonal:hover{background:color-mix(in srgb, var(--blue-soft) 78%, var(--blue) 8%)}
+  .btn-text{color:var(--blue); padding-inline:14px}
+  .btn-text:hover{background:var(--blue-soft)}
+  .quick-row{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:7px; margin-bottom:26px; font-size:12px; color:var(--text-3)}
+  .quick-label{margin-right:2px}
+  .chip{border:1px solid var(--outline); background:var(--surface); color:var(--text-2); border-radius:999px; padding:5px 12px; font-size:12px; line-height:1.45; transition:background .15s ease, color .15s ease, border-color .15s ease}
+  .chip:hover{color:var(--blue); border-color:color-mix(in srgb, var(--blue) 45%, var(--outline)); background:var(--blue-soft)}
+  .chip:focus-visible{outline:2px solid var(--blue); outline-offset:2px}
+  .hero-stats{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); width:min(780px,100%); background:var(--surface); border:1px solid var(--outline); border-radius:20px; box-shadow:var(--shadow-1); overflow:hidden}
+  .hero-stats .stat{padding:13px 14px 12px; border-left:1px solid var(--outline)}
+  .hero-stats .stat:first-child{border-left:0}
+  .hero-stats b{display:block; font-size:23px; font-weight:600; line-height:1.2; letter-spacing:-.02em; color:var(--sc)}
+  .hero-stats span{display:block; margin-top:2px; font-size:11.5px; color:var(--text-2); line-height:1.4}
+  .s-blue{--sc:var(--blue)}
+  .s-red{--sc:var(--v135)}
+  .s-green{--sc:var(--vlf)}
+  .s-amber{--sc:var(--amber)}
 
-  .section-head{display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin:22px 0 26px}
-  .section-head h2{font-family:var(--serif); font-size:clamp(28px,3.5vw,42px); line-height:1.2; margin:0; letter-spacing:-.02em}
-  .section-head p{margin:0; max-width:28em; color:var(--muted); font-size:13px; text-align:right}
+  /* ===== Sections ===== */
+  .section{padding:52px 0 8px}
+  .section.band{background:var(--bg-soft); border-top:1px solid var(--outline); border-bottom:1px solid var(--outline); padding:46px 0; margin-top:30px}
+  .sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:22px}
+  .sec-kicker{margin:0 0 5px; font-size:10.5px; letter-spacing:.14em; font-weight:600; color:var(--blue); text-transform:uppercase}
+  .sec-head h2{margin:0; font-size:clamp(24px,3.1vw,32px); line-height:1.25; font-weight:600; letter-spacing:-.02em}
+  .sec-desc{margin:0; max-width:31em; text-align:right; font-size:12.5px; line-height:1.65; color:var(--text-2)}
 
-  .volumes{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; padding-bottom:62px}
-  .volume{--vol:var(--accent); position:relative; display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); box-shadow:var(--shadow); padding:24px 22px 20px; min-height:100%; transition:transform .2s ease, border-color .2s ease}
-  .volume::before{content:""; position:absolute; inset:0 auto 0 0; width:5px; background:var(--vol)}
-  .volume:hover{transform:translateY(-4px); border-color:var(--line-strong)}
-  .vol-top{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px}
-  .vol-no{font-family:var(--mono); font-size:11px; color:var(--vol); letter-spacing:.12em}
-  .format{font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px}
-  .volume h3{font-family:var(--serif); font-size:27px; line-height:1.25; margin:0 0 10px; letter-spacing:-.02em}
-  .vol-desc{font-size:13px; color:var(--ink-soft); margin:0 0 20px; flex:1}
-  .vol-stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); margin-bottom:18px}
-  .vol-stats div{background:var(--card); padding:10px 11px}
-  .vol-stats b{display:block; font-family:var(--serif); font-size:20px; line-height:1.2}
-  .vol-stats span{display:block; font-size:10px; color:var(--muted); letter-spacing:.04em; margin-top:2px}
-  .vol-links{display:flex; flex-wrap:wrap; gap:8px}
-  .vol-links .btn{min-height:38px; padding:8px 12px; font-size:12px; flex:1 1 auto}
-  .vol-links .btn.primary{background:var(--vol); border-color:var(--vol); color:var(--accent-ink)}
-  .vol-links .btn.primary:hover{filter:brightness(1.08)}
+  .volumes{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; padding-bottom:42px}
+  .volume{position:relative; display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--outline); border-radius:var(--radius-card); padding:22px 20px 20px; overflow:hidden; box-shadow:var(--shadow-1); transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease}
+  .volume::before{content:""; position:absolute; left:0; right:0; top:0; height:4px; background:var(--vol)}
+  .volume:hover{transform:translateY(-3px); box-shadow:var(--shadow-2); border-color:var(--outline-2)}
+  .v135{--vol:var(--v135); --vol-soft:var(--v135-soft); --vol-on:var(--v135-on)}
+  .v120{--vol:var(--v120); --vol-soft:var(--v120-soft); --vol-on:var(--v120-on)}
+  .vlf{--vol:var(--vlf); --vol-soft:var(--vlf-soft); --vol-on:var(--vlf-on)}
+  .vol-top{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:14px}
+  .vol-icon{width:42px; height:42px; border-radius:13px; background:var(--vol-soft); color:var(--vol); display:grid; place-items:center; font-size:12px; font-weight:700; font-family:var(--font-mono); letter-spacing:-.02em}
+  .format{font-size:10.5px; color:var(--text-2); border:1px solid var(--outline); border-radius:999px; padding:3px 9px; white-space:nowrap}
+  .volume h3{margin:0 0 7px; font-size:21px; line-height:1.25; font-weight:600; letter-spacing:-.01em}
+  .vol-desc{margin:0 0 15px; flex:1 1 auto; color:var(--text-2); font-size:12.5px; line-height:1.68}
+  .vol-stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; margin-bottom:15px}
+  .vol-stats div{background:var(--bg-soft); border:1px solid var(--outline); border-radius:12px; padding:7px 10px}
+  .vol-stats b{display:block; font-size:16px; line-height:1.25; font-weight:600}
+  .vol-stats span{display:block; margin-top:1px; font-size:10.5px; color:var(--text-2); line-height:1.4}
+  .vol-links{display:flex; flex-wrap:wrap; align-items:center; gap:7px}
+  .vol-links .btn{height:36px; padding:0 14px; font-size:12.5px}
+  .vol-links .vol-open{flex:1 1 120px; background:var(--vol); color:var(--vol-on); box-shadow:none}
+  .vol-links .vol-open:hover{filter:brightness(.96); background:var(--vol)}
+  .vol-links .vol-sub{background:var(--vol-soft); color:var(--vol); padding-inline:12px}
+  .vol-links .vol-sub:hover{filter:brightness(.97); background:var(--vol-soft)}
 
-  .band{border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--paper-deep); padding:52px 0}
-  .feature-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; margin-top:26px}
-  .feature{border-top:2px solid var(--ink); padding-top:16px}
-  .feature .fno{font-family:var(--mono); font-size:11px; color:var(--accent); letter-spacing:.1em}
-  .feature h3{font-family:var(--serif); font-size:20px; margin:8px 0 8px}
-  .feature p{font-size:13px; color:var(--ink-soft); margin:0}
+  .features{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px}
+  .feature{background:var(--surface); border:1px solid var(--outline); border-radius:20px; padding:19px 18px; box-shadow:var(--shadow-1); transition:transform .18s ease, box-shadow .18s ease}
+  .feature:hover{transform:translateY(-2px); box-shadow:var(--shadow-2)}
+  .f-icon{width:40px; height:40px; border-radius:50%; display:grid; place-items:center; margin-bottom:12px}
+  .f-icon svg{width:20px; height:20px; display:block}
+  .f-blue{background:var(--blue-soft); color:var(--blue)}
+  .f-red{background:var(--v135-soft); color:var(--v135)}
+  .f-green{background:var(--vlf-soft); color:var(--vlf)}
+  .f-amber{background:var(--amber-soft); color:var(--amber)}
+  .feature h3{margin:0 0 5px; font-size:14.5px; font-weight:600; line-height:1.4}
+  .feature p{margin:0; font-size:12px; line-height:1.7; color:var(--text-2)}
 
-  .notes{padding:58px 0 66px; display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:46px}
-  .notes h2{font-family:var(--serif); font-size:clamp(26px,3vw,36px); margin:0 0 16px; line-height:1.25}
-  .notes p{font-size:14px; color:var(--ink-soft); margin:0 0 13px}
-  .changelog{border-left:1px solid var(--line); padding-left:28px}
-  .changelog h3{font-family:var(--mono); font-size:11px; letter-spacing:.12em; color:var(--muted); font-weight:500; margin:0 0 16px; text-transform:uppercase}
-  .changelog ul{margin:0; padding:0; list-style:none; display:grid; gap:12px}
-  .changelog li{position:relative; padding-left:18px; font-size:13px; color:var(--ink-soft)}
-  .changelog li::before{content:"↳"; position:absolute; left:0; top:0; color:var(--accent); font-family:var(--mono); font-size:11px}
-  .changelog b{color:var(--ink); font-weight:600}
+  .about-grid{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:18px; align-items:start; padding-bottom:48px}
+  .panel{background:var(--surface); border:1px solid var(--outline); border-radius:var(--radius-card); padding:24px; box-shadow:var(--shadow-1)}
+  .panel h2{margin:0 0 10px; font-size:22px; font-weight:600; letter-spacing:-.01em}
+  .panel p{margin:0 0 10px; color:var(--text-2); font-size:12.5px; line-height:1.75}
+  .panel p:last-child{margin-bottom:0}
+  .panel .meta-line{display:inline-flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:12px; font-size:11px; color:var(--text-2)}
+  .pill{display:inline-flex; align-items:center; gap:5px; border:1px solid var(--outline); border-radius:999px; padding:2px 9px; font-size:10.5px; color:var(--text-2)}
+  .changelog h3{margin:0 0 12px; font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--text-3)}
+  .changelog ul{list-style:none; margin:0; padding:0; display:grid; gap:10px}
+  .changelog li{position:relative; padding-left:16px; color:var(--text-2); font-size:12px; line-height:1.68}
+  .changelog li::before{content:""; position:absolute; left:0; top:.62em; width:6px; height:6px; border-radius:50%; background:var(--blue)}
+  .changelog b{color:var(--text); font-weight:600}
 
-  footer.site{border-top:1px solid var(--line); padding:26px 0 34px; font-size:12px; color:var(--muted)}
-  .foot{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px}
-  .foot a{text-decoration:underline; text-underline-offset:3px; text-decoration-color:var(--line-strong)}
-  .foot a:hover{color:var(--accent)}
-  .disclaimer{max-width:66em; margin:12px 0 0; font-size:11px; line-height:1.7; color:var(--muted)}
+  footer.site{border-top:1px solid var(--outline); background:var(--bg-soft); padding:20px 0 28px; color:var(--text-2); font-size:11.5px}
+  .foot{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px}
+  .foot-links{display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px}
+  .foot a{color:var(--blue)}
+  .foot a:hover{text-decoration:underline; text-underline-offset:3px}
+  .disclaimer{margin:10px 0 0; padding-top:10px; border-top:1px solid var(--outline); color:var(--text-3); font-size:10.5px; line-height:1.7; max-width:840px}
 
-  @media (max-width: 920px){
-    .hero{grid-template-columns:1fr; gap:34px; padding-top:54px}
+  .to-top{position:fixed; right:18px; bottom:18px; width:42px; height:42px; border-radius:50%; border:1px solid var(--outline); background:var(--surface); color:var(--text-2); box-shadow:var(--shadow-2); display:grid; place-items:center; z-index:90; opacity:0; pointer-events:none; transform:translateY(8px); transition:opacity .18s ease, transform .18s ease, background .15s ease}
+  .to-top.show{opacity:1; pointer-events:auto; transform:translateY(0)}
+  .to-top:hover{background:var(--surface-2); color:var(--text)}
+  .to-top:focus-visible{outline:2px solid var(--blue); outline-offset:2px}
+  .to-top svg{width:18px; height:18px}
+
+  @media (max-width: 960px){
     .volumes{grid-template-columns:1fr}
-    .feature-grid{grid-template-columns:1fr; gap:20px}
-    .notes{grid-template-columns:1fr; gap:30px}
-    .changelog{border-left:0; border-top:1px solid var(--line); padding:26px 0 0}
-    .section-head{align-items:flex-start; flex-direction:column}
-    .section-head p{text-align:left}
-    nav.links{display:none}
+    .features{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .about-grid{grid-template-columns:1fr}
+    .sec-head{align-items:flex-start; flex-direction:column; gap:8px}
+    .sec-desc{text-align:left}
   }
-  @media (max-width: 520px){
-    .wrap{width:min(100% - 30px, 1180px)}
-    .hero{padding:42px 0 40px}
-    .hero-card{padding:22px 18px 18px}
-    .volume{padding:22px 18px 18px}
+  @media (max-width: 720px){
+    .wrap{width:min(100% - 30px, 1120px)}
+    section[id], main[id]{scroll-margin-top:96px}
+    .tabstrip{padding-inline:8px}
+    .tab{padding:0 11px; gap:6px; font-size:12px}
+    .tabstrip-right .ver-chip{display:none}
+    .toolbar{gap:4px; padding:6px 8px}
+    .navbtns #fwdBtn,.navbtns #backBtn{display:none}
+    .kbd{display:none}
+    .hero{padding:36px 0 30px}
+    .hero-mark{width:54px; height:54px; margin-bottom:13px}
+    .hero-mark::after{width:21px; height:21px}
+    .hero-sub{font-size:13.5px}
+    .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .hero-stats .stat:nth-child(3){border-left:0; border-top:1px solid var(--outline)}
+    .hero-stats .stat:nth-child(4){border-top:1px solid var(--outline)}
+    .section{padding-top:40px}
+    .section.band{padding:36px 0; margin-top:22px}
+    .volume{padding:20px 17px 18px}
+    .features{grid-template-columns:1fr}
+    .panel{padding:20px 18px}
+    .res-foot span:last-child{display:none}
+    .res-title{white-space:normal; display:-webkit-box; -webkit-line-clamp:1; -webkit-box-orient:vertical}
+  }
+  @media (max-width: 420px){
     .vol-links .btn{flex:1 1 100%}
-    .stat-row .num{font-size:30px}
+    .foot{align-items:flex-start; flex-direction:column}
   }
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto}
-    *{transition:none !important}
+    *,*::before,*::after{transition-duration:.01ms !important; animation-duration:.01ms !important}
   }
 </style>
 </head>
-<body>
-<div class="film-perf" aria-hidden="true"></div>
+<body id="top">
+<a class="skip" href="#main">跳到主要内容</a>
 
-<header class="site">
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="胶卷百科首页">
-      <span class="brand-mark">FS</span>
-      <span>胶卷百科<small>FILM STOCK ENCYCLOPEDIA</small></span>
-    </a>
-    <nav class="links" aria-label="页面导航">
-      <a href="#volumes">三册百科</a>
-      <a href="#features">内容特点</a>
-      <a href="#about">版本说明</a>
-      <a href="https://github.com/zhoumengyang17/film-stock-encyclopedia" rel="noopener">GitHub ↗</a>
+<header class="chrome" id="chromeHeader">
+  <div class="tabstrip">
+    <nav class="tabs" aria-label="浏览器标签页">
+      <a class="tab active" href="index.html" aria-current="page">
+        <span class="fav fav-home" aria-hidden="true"></span>
+        <span>胶卷百科</span>
+      </a>
+      <a class="tab" href="135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html">
+        <span class="fav fav-135" aria-hidden="true"></span>
+        <span>135 胶卷</span>
+      </a>
+      <a class="tab" href="120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html">
+        <span class="fav fav-120" aria-hidden="true"></span>
+        <span>120 胶卷</span>
+      </a>
+      <a class="tab" href="%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html">
+        <span class="fav fav-lf" aria-hidden="true"></span>
+        <span>大画幅</span>
+      </a>
+      <a class="tab-plus" href="#volumes" aria-label="查看三册百科" title="查看三册百科">+</a>
     </nav>
-    <span class="ver-pill">v0.0.0.18 · 2026.12.20</span>
+    <div class="tabstrip-right">
+      <span class="ver-chip" title="数据版本">v0.0.0.18</span>
+    </div>
+  </div>
+  <div class="toolbar">
+    <div class="navbtns" aria-label="浏览导航">
+      <button class="iconbtn" type="button" id="backBtn" aria-label="后退" title="后退">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+      </button>
+      <button class="iconbtn" type="button" id="fwdBtn" aria-label="前进" title="前进">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+      </button>
+      <button class="iconbtn" type="button" id="reloadBtn" aria-label="刷新页面" title="刷新">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.65 6.35A7.95 7.95 0 0 0 12 4a8 8 0 1 0 7.73 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+      </button>
+    </div>
+
+    <div class="omnibox-wrap" id="searchWrap">
+      <form class="omnibox" id="searchForm" role="search" autocomplete="off">
+        <span class="omni-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        </span>
+        <input id="q" type="search" name="q" placeholder="搜索 410 款胶卷，或输入品牌 / 画幅 / ISO" role="combobox" aria-label="搜索胶卷、品牌或画幅" aria-autocomplete="list" aria-controls="results" aria-expanded="false" aria-haspopup="listbox" aria-activedescendant="" spellcheck="false" autocapitalize="off">
+        <kbd class="kbd" title="按 / 或 Ctrl+K 聚焦搜索">/</kbd>
+        <button class="omni-go" type="submit" aria-label="搜索" title="搜索">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+        </button>
+      </form>
+      <div class="results" id="results" role="listbox" aria-label="搜索结果" hidden></div>
+    </div>
+
+    <div class="toolbar-right">
+      <button class="iconbtn" type="button" id="themeBtn" aria-label="切换为深色模式" title="切换深色 / 浅色模式">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1zm0 2c.19 0 .37.01.55.02a7.4 7.4 0 0 0 4.7 10.44A7 7 0 1 1 12 5z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.79 1.42-1.41zM4 10.5H1v2h3v-2zm9-9.95h-2V3.5h2V.55zm7.45 3.91l-1.41-1.41-1.79 1.79 1.41 1.41 1.79-1.79zm-3.21 13.7l1.79 1.8 1.41-1.41-1.8-1.79-1.4 1.4zM20 10.5v2h3v-2h-3zm-8-5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm0 11a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm-1 5.95h2V19.5h-2v2.95zm-7.45-3.91l1.41 1.41 1.79-1.8-1.41-1.41-1.79 1.8z"/></svg>
+      </button>
+      <a class="iconbtn" href="https://github.com/zhoumengyang17/film-stock-encyclopedia" target="_blank" rel="noopener" aria-label="GitHub 仓库" title="GitHub 仓库">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+      </a>
+    </div>
   </div>
 </header>
 
-<main id="top">
-  <section class="wrap hero" aria-labelledby="hero-title">
-    <div>
-      <p class="kicker">Offline Film Reference · 三册合辑</p>
-      <h1 id="hero-title">把每一卷胶片，<br><em>整理成档案。</em></h1>
-      <p class="lead">135、120 与大画幅三册胶卷百科：410 款词条的参数、真实外包装、官方定位、专业分析与出片指南，全部收进可离线打开的单文件 HTML。</p>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-mark" aria-hidden="true"></div>
+      <p class="kicker">Film Stock Encyclopedia · 410 Stocks</p>
+      <h1 id="hero-title">胶卷百科</h1>
+      <p class="hero-sub">把 135、120 与大画幅的胶片档案，收进一个可离线打开的浏览器。真实外包装、结构化参数、官方定位与出片指南，一次查清。</p>
       <div class="hero-actions">
-        <a class="btn primary" href="#volumes">浏览三册百科 <span aria-hidden="true">↓</span></a>
-        <a class="btn ghost" href="https://github.com/zhoumengyang17/film-stock-encyclopedia" rel="noopener">查看 GitHub 仓库 ↗</a>
+        <a class="btn btn-primary" href="#volumes">浏览三册百科</a>
+        <a class="btn btn-tonal" href="#features">了解功能</a>
+        <a class="btn btn-text" href="https://github.com/zhoumengyang17/film-stock-encyclopedia" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
+      </div>
+      <div class="quick-row" aria-label="快捷搜索">
+        <span class="quick-label">试试搜索</span>
+        <button class="chip" type="button" data-q="Portra 400">Portra 400</button>
+        <button class="chip" type="button" data-q="Velvia 50">Velvia 50</button>
+        <button class="chip" type="button" data-q="Ektar 100">Ektar 100</button>
+        <button class="chip" type="button" data-q="T-Max 400">T-Max 400</button>
+        <button class="chip" type="button" data-q="HP5 Plus">HP5 Plus</button>
+      </div>
+      <div class="hero-stats" aria-label="全站数据概览">
+        <div class="stat s-blue"><b>410</b><span>款胶卷与页片词条</span></div>
+        <div class="stat s-red"><b>3</b><span>册：135 / 120 / 大画幅</span></div>
+        <div class="stat s-green"><b>319</b><span>款附真实外包装实拍</span></div>
+        <div class="stat s-amber"><b>35 MB</b><span>HTML · Markdown · TSV</span></div>
       </div>
     </div>
-    <aside class="hero-card" aria-label="全站统计">
-      <h2>Collection at a glance</h2>
-      <div class="stat-row"><span class="num">410</span><span class="lab">款胶卷与页片词条</span></div>
-      <div class="stat-row"><span class="num">3</span><span class="lab">册：135 / 120 / 大画幅</span></div>
-      <div class="stat-row"><span class="num">319</span><span class="lab">款附真实外包装实拍</span></div>
-      <div class="stat-row"><span class="num">35 MB</span><span class="lab">HTML · Markdown · TSV</span></div>
-      <p class="mini-note">无需联网或安装依赖，下载后用浏览器打开即可检索、筛选与对比。</p>
-    </aside>
   </section>
 
-  <section id="volumes" class="wrap" aria-labelledby="volumes-title">
-    <div class="section-head">
-      <h2 id="volumes-title">三册百科</h2>
-      <p>按画幅独立成册，每册都提供网页版、Markdown 文本版与 TSV 数据表。</p>
+  <section id="volumes" class="wrap section" aria-labelledby="volumes-title">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">The Three Volumes</p>
+        <h2 id="volumes-title">三册百科</h2>
+      </div>
+      <p class="sec-desc">按画幅独立成册，每册都提供可离线打开的网页版、Markdown 文本版与 TSV 数据表。</p>
     </div>
     <div class="volumes">
-
-      <article class="volume" style="--vol:#b23a1c">
-        <div class="vol-top"><span class="vol-no">VOL. 01</span><span class="format">135 / 35mm</span></div>
+      <article class="volume v135">
+        <div class="vol-top">
+          <span class="vol-icon" aria-hidden="true">135</span>
+          <span class="format">135 / 35mm</span>
+        </div>
         <h3>135 胶卷百科</h3>
         <p class="vol-desc">从日常彩色负片、黑白负片到反转片与电影卷，收录 269 款 135 胶卷，其中 199 款附真实外包装实拍。</p>
         <div class="vol-stats">
@@ -225,14 +451,17 @@
           <div><b>199 / 269</b><span>实拍包装</span></div>
         </div>
         <div class="vol-links">
-          <a class="btn primary" href="135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html">打开百科 →</a>
-          <a class="btn ghost" href="135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.md">Markdown</a>
-          <a class="btn ghost" href="135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.tsv">TSV</a>
+          <a class="btn vol-open" href="135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html">打开百科 →</a>
+          <a class="btn vol-sub" href="135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.md">Markdown</a>
+          <a class="btn vol-sub" href="135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.tsv">TSV</a>
         </div>
       </article>
 
-      <article class="volume" style="--vol:#2f5d50">
-        <div class="vol-top"><span class="vol-no">VOL. 02</span><span class="format">120 / Medium Format</span></div>
+      <article class="volume v120">
+        <div class="vol-top">
+          <span class="vol-icon" aria-hidden="true">120</span>
+          <span class="format">120 / Medium Format</span>
+        </div>
         <h3>120 胶卷百科</h3>
         <p class="vol-desc">覆盖 120 中画幅彩色负片、黑白片与反转片，105 款词条按画幅补充规格、实操与长曝光建议。</p>
         <div class="vol-stats">
@@ -242,14 +471,17 @@
           <div><b>91 / 105</b><span>实拍包装</span></div>
         </div>
         <div class="vol-links">
-          <a class="btn primary" href="120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html">打开百科 →</a>
-          <a class="btn ghost" href="120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.md">Markdown</a>
-          <a class="btn ghost" href="120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.tsv">TSV</a>
+          <a class="btn vol-open" href="120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html">打开百科 →</a>
+          <a class="btn vol-sub" href="120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.md">Markdown</a>
+          <a class="btn vol-sub" href="120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.tsv">TSV</a>
         </div>
       </article>
 
-      <article class="volume" style="--vol:#87621f">
-        <div class="vol-top"><span class="vol-no">VOL. 03</span><span class="format">Sheet Film / 4×5–8×10</span></div>
+      <article class="volume vlf">
+        <div class="vol-top">
+          <span class="vol-icon" aria-hidden="true">4×5</span>
+          <span class="format">Sheet Film / 4×5–8×10</span>
+        </div>
         <h3>大画幅胶卷百科</h3>
         <p class="vol-desc">面向 4×5、5×7、8×10 等页片规格，收录 36 款大画幅胶片，附页片实操、倒易律与冲洗建议。</p>
         <div class="vol-stats">
@@ -259,56 +491,77 @@
           <div><b>29 / 36</b><span>实拍包装</span></div>
         </div>
         <div class="vol-links">
-          <a class="btn primary" href="%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html">打开百科 →</a>
-          <a class="btn ghost" href="%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.md">Markdown</a>
-          <a class="btn ghost" href="%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.tsv">TSV</a>
+          <a class="btn vol-open" href="%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html">打开百科 →</a>
+          <a class="btn vol-sub" href="%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.md">Markdown</a>
+          <a class="btn vol-sub" href="%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.tsv">TSV</a>
         </div>
       </article>
-
     </div>
   </section>
 
   <section id="features" class="band" aria-labelledby="features-title">
     <div class="wrap">
-      <div class="section-head" style="margin-bottom:0">
-        <h2 id="features-title">案头工具，而不是参数清单</h2>
-        <p>从“这支卷是什么”到“这卷怎么拍、怎么冲”，把散落的信息整理成可查、可比、可离线保存的参考资料。</p>
+      <div class="sec-head" style="margin-bottom:20px">
+        <div>
+          <p class="sec-kicker">Built For Reference</p>
+          <h2 id="features-title">案头工具，而不是参数清单</h2>
+        </div>
+        <p class="sec-desc">从“这支卷是什么”到“这卷怎么拍、怎么冲”，把散落的信息整理成可查、可比、可离线保存的参考资料。</p>
       </div>
-      <div class="feature-grid">
+      <div class="features">
         <div class="feature">
-          <span class="fno">01 / LOOK</span>
+          <span class="f-icon f-red" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16zm-9 5.7L5 17.5V9.1l7 4v8.6zm1-10.4L6.2 7.3 12 4.1l5.8 3.2L13 11.3zm7 6.2-7 4.1v-8.6l7-4v8.5z"/></svg>
+          </span>
           <h3>真实外包装实拍</h3>
-          <p>详情页优先使用真实胶卷盒与暗盒照片，而不是用通用图标或渲染图代替；找不到可靠照片的词条保持留空。</p>
+          <p>详情页优先使用真实胶卷盒与暗盒照片，不用通用图标或占位渲染；找不到可靠照片的词条保持留空。</p>
         </div>
         <div class="feature">
-          <span class="fno">02 / COMPARE</span>
-          <h3>可检索 · 可筛选 · 可对比</h3>
-          <p>按品牌、工艺、ISO、彩色/黑白、在产状态筛选，支持全文搜索、专业分析六维评分与参数横向对比。</p>
+          <span class="f-icon f-blue" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          </span>
+          <h3>跨三册全库检索</h3>
+          <p>首页即可搜索全部 410 款胶卷，按品牌、工艺、ISO 筛选，支持全文检索、六维评分与参数横向对比。</p>
         </div>
         <div class="feature">
-          <span class="fno">03 / OFFLINE</span>
+          <span class="f-icon f-green" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+          </span>
           <h3>单文件离线百科</h3>
-          <p>每册 HTML 的样式、脚本与实拍图都封装在同一个文件中；同时提供 Markdown 与 TSV，便于二次整理和引用。</p>
+          <p>每册 HTML 的样式、脚本与实拍图都封装在同一个文件中；同时提供 Markdown 与 TSV，便于二次整理与引用。</p>
+        </div>
+        <div class="feature">
+          <span class="f-icon f-amber" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12zM10 9h8v2h-8zm0 3h4v2h-4zm0-6h8v2h-8z"/></svg>
+          </span>
+          <h3>可追溯的来源与评分</h3>
+          <p>325 / 341 篇参考文献逐项标注，官方原文与编者归纳 [编] 分开呈现，参数可追溯、分析可比较。</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="about" class="wrap notes" aria-labelledby="about-title">
-    <div>
-      <h2 id="about-title">关于 0.0.0.18</h2>
-      <p>本版修复 135 册详情页与列表卡片缺失画幅徽章的问题：统一补上「135 卷片」标签；三册仍为 135 册 269 款、120 册 105 款、大画幅册 36 款，编号、品牌分组、统计概览与 Markdown / TSV 导出顺序保持一致。</p>
-      <p>收录范围以各册词条表为准。胶卷的在产状态、区域版本与包装会随时间变化，购买前请以厂商与经销商最新信息为准。</p>
-      <p>词条中的引用文献、官方原文与第三方图片版权归原权利人所有，本仓库仅作学习、检索与摄影参考。</p>
-    </div>
-    <div class="changelog">
-      <h3>Changelog · v0.0.0.18</h3>
-      <ul>
-        <li><b>135 画幅徽章：</b>135 册详情页顶部与列表卡片补上「135 卷片」徽章，与 120、大画幅两册统一。</li>
-        <li><b>0.0.0.17 真实包装：</b>135 册详情页改用真实外包装照片，替换此前的 CSS 渲染盒。</li>
-        <li><b>0.0.0.17 业务卷补录：</b>135 册新增日本国内业务卷 Fujicolor Industrial 100 / 400，并归入 Fujifilm 品牌顺序。</li>
-        <li><b>0.0.0.17 三册复核：</b>重排编号与品牌索引，修复统计概览、参考文献与导出文件的旧数据。</li>
-      </ul>
+  <section id="about" class="wrap section" aria-labelledby="about-title">
+    <div class="about-grid">
+      <div class="panel">
+        <div class="meta-line">
+          <span class="pill">数据版本 v0.0.0.18</span>
+          <span class="pill">更新于 2026-12-20</span>
+        </div>
+        <h2 id="about-title">关于胶卷百科</h2>
+        <p>胶卷百科收录 135 册 269 款、120 册 105 款、大画幅册 36 款，共 410 款胶卷与页片。每一册都是可离线打开的单文件 HTML，同时提供 Markdown 与 TSV 版本，方便检索、对比和二次整理。</p>
+        <p>收录范围以各册词条表为准。胶卷的在产状态、区域版本与包装会随时间变化，购买前请以厂商与经销商最新信息为准。</p>
+        <p>词条中的引用文献、官方原文与第三方图片版权归原权利人所有，本仓库仅作学习、检索与摄影参考。</p>
+      </div>
+      <div class="panel changelog">
+        <h3>Changelog · v0.0.0.18</h3>
+        <ul>
+          <li><b>首页改版：</b>采用 Chrome / Material 风格，新增跨三册全库搜索，可直达 410 款胶卷的详情词条。</li>
+          <li><b>135 画幅徽章：</b>135 册详情页顶部与列表卡片补上「135 卷片」徽章，与 120、大画幅两册统一。</li>
+          <li><b>0.0.0.17 真实包装：</b>135 册详情页改用真实外包装照片，替换此前的 CSS 渲染盒。</li>
+          <li><b>0.0.0.17 业务卷补录：</b>135 册新增日本国内业务卷 Fujicolor Industrial 100 / 400，并归入 Fujifilm 品牌顺序。</li>
+        </ul>
+      </div>
     </div>
   </section>
 </main>
@@ -317,11 +570,292 @@
   <div class="wrap">
     <div class="foot">
       <span>胶卷百科 · Film Stock Encyclopedia · v0.0.0.18</span>
-      <span><a href="https://github.com/zhoumengyang17/film-stock-encyclopedia" rel="noopener">GitHub 仓库</a> · <a href="https://github.com/zhoumengyang17/film-stock-encyclopedia/blob/main/README.zh-CN.md" rel="noopener">中文说明</a> · <a href="https://github.com/zhoumengyang17/film-stock-encyclopedia/blob/main/README.md" rel="noopener">English</a> · 更新于 2026-12-20</span>
+      <span class="foot-links">
+        <a href="https://github.com/zhoumengyang17/film-stock-encyclopedia" target="_blank" rel="noopener">GitHub 仓库</a>
+        <a href="https://github.com/zhoumengyang17/film-stock-encyclopedia/blob/main/README.zh-CN.md" target="_blank" rel="noopener">中文说明</a>
+        <a href="https://github.com/zhoumengyang17/film-stock-encyclopedia/blob/main/README.md" target="_blank" rel="noopener">English</a>
+        <a href="#top" id="footTop">返回顶部 ↑</a>
+      </span>
     </div>
     <p class="disclaimer">免责声明：本页为个人整理的摄影参考资料，不保证所有参数、价格、在产状态与版本信息始终准确；第三方图片来源与文字引用归原作者所有，如有错误或版权问题请通过 GitHub 仓库反馈。</p>
   </div>
 </footer>
 
+<button class="to-top" type="button" id="toTop" aria-label="返回顶部" title="返回顶部">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+</button>
+
+<script>
+(function(){
+  'use strict';
+  var DATA = {"135":[[0,"ADOX","ADOX CMS 20 II PRO","CMS 20 II PRO","黑白负片","20","135 卷片"],[1,"ADOX","ADOX HR-50","HR-50","黑白负片","50","135 卷片"],[2,"ADOX","ADOX CHS 100 II","CHS 100 II","黑白负片","100","135 卷片"],[3,"ADOX","ADOX Scala 50","Scala 50","黑白反转片","50","135 卷片"],[4,"ADOX","ADOX Color Mission Helios","Color Mission Helios","彩色负片","3","135 卷片"],[5,"ADOX","ADOX Color Mission 200","Color Mission 200","彩色负片","200","135 卷片"],[6,"Agfa-Gevaert","Agfa Copex Rapid","Copex Rapid","黑白负片","50","135 卷片"],[7,"AgfaPhoto","AgfaPhoto APX 100","APX 100","黑白负片","100","135 卷片"],[8,"AgfaPhoto","AgfaPhoto APX 200","APX 200","黑白负片","200","135 卷片"],[9,"AgfaPhoto","AgfaPhoto APX 400","APX 400","黑白负片","400","135 卷片"],[10,"AgfaPhoto","AgfaPhoto Color 400","Color 400","彩色负片","400","135 卷片"],[11,"Argenti","Argenti Nanotomic X","Nanotomic X","黑白负片","32","135 卷片"],[12,"Argenti","Argenti Scale-X","Scale-X","黑白负片","100","135 卷片"],[13,"Argenti","Argenti Pan-X","Pan-X","黑白负片","100","135 卷片"],[14,"Argenti","Argenti ARF+ Reporter Film Plus","ARF+ Reporter Film Plus","黑白负片","400","135 卷片"],[15,"Bergger","Bergger Pancro 400","Pancro 400","黑白负片","400","135 卷片"],[16,"CatLABS","CatLABS X FILM 100 Color","X FILM 100 Color","彩色负片","100","135 卷片"],[17,"CatLABS","CatLABS X FILM 320","X FILM 320","黑白负片","320","135 卷片"],[18,"CatLABS","CatLABS X FILM 320 Pro","X FILM 320 Pro","黑白负片","320","135 卷片"],[19,"CineStill","CineStill bwXX","bwXX","黑白负片","250","135 卷片"],[20,"CineStill","CineStill 50D","50D","彩色负片","50","135 卷片"],[21,"CineStill","CineStill 400D","400D","彩色负片","400","135 卷片"],[22,"CineStill","800T","800T","彩色负片","800","135 卷片"],[23,"dubblefilm","dubblefilm Daily black&white","Daily black&white","黑白负片","400","135 卷片"],[24,"dubblefilm","dubblefilm Apollo","Apollo","彩色负片","200","135 卷片"],[25,"dubblefilm","dubblefilm Bubblegum","Bubblegum","彩色负片","200","135 卷片"],[26,"dubblefilm","dubblefilm Jelly","Jelly","彩色负片","200","135 卷片"],[27,"dubblefilm","dubblefilm Pacific","Pacific","彩色负片","200","135 卷片"],[28,"dubblefilm","dubblefilm Solar","Solar","彩色负片","200","135 卷片"],[29,"dubblefilm","dubblefilm Stereo","Stereo","彩色负片","200","135 卷片"],[30,"dubblefilm","dubblefilm Daily Color","Daily Color","彩色负片","400","135 卷片"],[31,"Ferrania","Ferrania Orto","Orto","黑白负片","50","135 卷片"],[32,"Ferrania","Ferrania P30","P30","黑白负片","80","135 卷片"],[33,"Ferrania","Ferrania P33","P33","黑白负片","160","135 卷片"],[34,"Film Photography Project","FPP Super Positive Film","Super Positive Film","黑白负片","0.8","135 卷片"],[35,"Film Photography Project","FPP Mz3 Fine Grain","Mz3 Fine Grain","黑白负片","3","135 卷片"],[36,"Film Photography Project","FPP Eastman Kodak 5302 Fine Grain","Eastman Kodak 5302 Fine Grain","黑白负片","3","135 卷片"],[37,"Film Photography Project","FPP Fine Grain Six","Fine Grain Six","黑白负片","6","135 卷片"],[38,"Film Photography Project","FPP Low ISO Black & White","Low ISO Black & White","黑白负片","6","135 卷片"],[39,"Film Photography Project","FPP Blue Sensitive","Blue Sensitive","黑白负片","6","135 卷片"],[40,"Film Photography Project","FPP Sonic 25 BW Film","Sonic 25 BW Film","黑白负片","25","135 卷片"],[41,"Film Photography Project","FPP Eastman Kodak Hi-Con 2369","Eastman Kodak Hi-Con 2369","黑白负片","25","135 卷片"],[42,"Film Photography Project","FPP Eastman Kodak Hi-Fi 2374","Eastman Kodak Hi-Fi 2374","黑白负片","50","135 卷片"],[43,"Film Photography Project","FPP Emulsion X","Emulsion X","黑白负片","100","135 卷片"],[44,"Film Photography Project","FPP S 200 ISO","S 200 ISO","黑白负片","200","135 卷片"],[45,"Film Photography Project","FPP Film Love（Hearts / Shamrocks）","Film Love (Hearts) /Film Love (Shamrocks)","黑白负片","200","135 卷片"],[46,"Film Photography Project","FPP Dracula","Dracula","黑白负片","64","135 卷片"],[47,"Film Photography Project","FPP WolfMan","WolfMan","黑白负片","100","135 卷片"],[48,"Film Photography Project","FPP Frankenstein","Frankenstein","黑白负片","200","135 卷片"],[49,"Film Photography Project","FPP Let It Snow","Let It Snow","黑白负片","100","135 卷片"],[50,"Film Photography Project","FPP Derev Pan 100","Derev Pan 100","黑白负片","100","135 卷片"],[51,"Film Photography Project","FPP Derev Pan 200","Derev Pan 200","黑白负片","200","135 卷片"],[52,"Film Photography Project","FPP Derev Pan 400","Derev Pan 400","黑白负片","400","135 卷片"],[53,"Film Photography Project","FPP BW 100","BW 100","黑白负片","100","135 卷片"],[54,"Film Photography Project","FPP Tasma NK-2","Tasma NK-2","黑白负片","100","135 卷片"],[55,"Film Photography Project","FPP New Classic EZ400","New Classic EZ400","黑白负片","400","135 卷片"],[56,"Film Photography Project","FPP X2","X2","黑白负片","200","135 卷片"],[57,"Film Photography Project","FPP Svema FN64","Svema FN64","黑白负片","64","135 卷片"],[58,"Film Photography Project","FPP Svema Foto 100","Svema Foto 100","黑白负片","100","135 卷片"],[59,"Film Photography Project","FPP Svema Foto 200","Svema Foto 200","黑白负片","200","135 卷片"],[60,"Film Photography Project","FPP Svema Foto 400","Svema Foto 400","黑白负片","400","135 卷片"],[61,"Film Photography Project","FPP THE MUMMY 400","THE MUMMY 400","黑白负片","400","135 卷片"],[62,"Film Photography Project","FPP Low ISO Color","Low ISO Color","彩色负片","1.6","135 卷片"],[63,"Film Photography Project","FPP Blue Ultra Color","Blue Ultra Color","彩色负片","3","135 卷片"],[64,"Film Photography Project","FPP Retrochrome 400","Retrochrome 400","彩色反转片","400","135 卷片"],[65,"Film Washi","Film Washi 'F'","'F'","黑白负片","100","135 卷片"],[66,"Film Washi","Film Washi 'P'","'P'","黑白负片","100","135 卷片"],[67,"Film Washi","Film Washi 'V'","'V'","黑白负片","100","135 卷片"],[68,"Film Washi","Film Washi 'W'","'W'","黑白负片","25","135 卷片"],[69,"Film Washi","Film Washi 'Z'","'Z'","黑白负片","400","135 卷片"],[70,"Film Washi","Film Washi 'X'","'X'","彩色负片","100","135 卷片"],[71,"Flic Film","Flic Film Wolfen 100","'Wolfen 100'","黑白负片","100","135 卷片"],[72,"Flic Film","Flic Film XX-250","XX-250","黑白负片","250","135 卷片"],[73,"Flic Film","Flic UltraPan 100","Flic UltraPan 100","黑白负片","100","135 卷片"],[74,"Flic Film","Flic UltraPan 200","Flic UltraPan 200","黑白负片","200","135 卷片"],[75,"Flic Film","Flic UltraPan 400","Flic UltraPan 400","黑白负片","400","135 卷片"],[76,"Flic Film","Flic Film Cine color 50D","Cine color 50D","电影卷","50","135 卷片"],[77,"Flic Film","Flic Film Cine color 250D","Cine color 250D","电影卷","250","135 卷片"],[78,"Flic Film","Flic Film Cine color 200T","Cine color 200T","电影卷","200","135 卷片"],[79,"Flic Film","Flic Film Cine color 500T","Cine color 500T","电影卷","500","135 卷片"],[80,"Flic Film","Flic Film Elektra 100","Elektra 100","彩色负片","100","135 卷片"],[81,"Flic Film","Flic Film Aurora 800","Aurora 800","彩色负片","800","135 卷片"],[82,"Flic Film","Flic Film Chrome","Chrome","彩色反转片","100","135 卷片"],[83,"Foma","Fomapan 100 Classic","Fomapan 100 Classic","黑白负片","100","135 卷片"],[84,"Foma","Fomapan 200 Creative","Fomapan 200 Creative","黑白负片","200","135 卷片"],[85,"Foma","Fomapan 400 Action","Fomapan 400 Action","黑白负片","400","135 卷片"],[86,"Foma","Retropan 320 Soft","Retropan 320 Soft","黑白负片","320","135 卷片"],[87,"Foma","Foma Ortho 400","Foma Ortho 400","黑白负片","400","135 卷片"],[88,"Foma","Fomapan R 100","Fomapan R 100","黑白反转片","100","135 卷片"],[89,"Fujifilm","富士 Acros II 100 / 新阿科斯","Neopan 100 Acros II","黑白负片","100","135 卷片"],[90,"Fujifilm","富士 Fujicolor 100","Fujicolor 100","彩色负片","100","135 卷片"],[91,"Fujifilm","富士 Fujicolor 100 业务卷（日本国内）","Fujicolor Industrial 100","彩色负片","100","135 卷片"],[92,"Fujifilm","富士 Superia Premium 400","Fujicolor Superia Premium 400","彩色负片","400","135 卷片"],[93,"Fujifilm","富士 Fujicolor 400 业务卷（日本国内）","Fujicolor Industrial 400","彩色负片","400","135 卷片"],[94,"Fujifilm","富士 200 / Fujifilm 200","200","彩色负片","200","135 卷片"],[95,"Fujifilm","富士 400 / Fujifilm 400","400","彩色负片","400","135 卷片"],[96,"Fujifilm","维尔维亚50 / Velvia 50","Fujichrome Velvia 50","彩色反转片","50","135 卷片"],[97,"Fujifilm","维尔维亚100 / Velvia 100","Fujichrome Velvia 100","彩色反转片","100","135 卷片"],[98,"Fujifilm","普罗维亚 100F / Provia 100F","Fujichrome Provia 100F","彩色反转片","100","135 卷片"],[99,"Harman","哈曼 Phoenix 200（初代）","Phoenix 200","彩色负片","200","135 卷片"],[100,"Harman","哈曼 Phoenix II 200","Phoenix II 200","彩色负片","200","135 卷片"],[101,"Harman","哈曼 RED 125","RED 125","彩色负片","125","135 卷片"],[102,"Harman","哈曼 Switch Azure 125","Switch Azure 125","彩色负片","125","135 卷片"],[103,"Harman","哈曼 Phoenix 125","Phoenix 125","彩色负片","125","135 卷片"],[104,"Holga","Holga 400","400","黑白负片","400","135 卷片"],[105,"Ilford","伊尔福 PAN 100","PAN 100","黑白负片","100","135 卷片"],[106,"Ilford","伊尔福 PAN 400","PAN 400","黑白负片","400","135 卷片"],[107,"Ilford","潘F+ 50 / Pan F Plus","PANF Plus","黑白负片","50","135 卷片"],[108,"Ilford","FP4 Plus 125","FP4 Plus","黑白负片","125","135 卷片"],[109,"Ilford","HP5 Plus 400","HP5 Plus","黑白负片","400","135 卷片"],[110,"Ilford","德尔塔100 / Delta 100","DELTA 100","黑白负片","100","135 卷片"],[111,"Ilford","德尔塔400 / Delta 400","DELTA 400","黑白负片","400","135 卷片"],[112,"Ilford","德尔塔3200 / Delta 3200","DELTA 3200","黑白负片","1000","135 卷片"],[113,"Ilford","正色片 Plus / Ortho Plus","ORTHO Plus","黑白负片","80D 40T","135 卷片"],[114,"Ilford","SFX 200","SFX 200","黑白负片","200","135 卷片"],[115,"Ilford","XP2 Super","XP2 Super","彩色负片","400","135 卷片"],[116,"Ilford Imaging (Europe)","Ilfocolor 400 Vintage tone","Ilfocolor 400 Vintage tone","彩色负片","400","135 卷片"],[117,"Ilford Imaging (Europe)","Ilfocolor 400 Plus Vintage tone","Ilfocolor 400 Plus Vintage tone","彩色负片","400","135 卷片"],[118,"Ilford Imaging (Europe)","Ilfocolor 400 Cine tone","Ilfocolor 400 Cine tone","电影卷","400","135 卷片"],[119,"Ilford Imaging (Europe)","Ilfochrome 100","Ilfochrome 100","彩色反转片","100","135 卷片"],[120,"Japan Camera Hunter","Streetpan 400","Streetpan 400","黑白负片","400","135 卷片"],[121,"Kentmere","Kentmere PAN 100","PAN 100","黑白负片","100","135 卷片"],[122,"Kentmere","Kentmere PAN 200","PAN 200","黑白负片","200","135 卷片"],[123,"Kentmere","Kentmere PAN 400","PAN 400","黑白负片","400","135 卷片"],[124,"Kodak","三X / Tri-X 400","Tri-X","黑白负片","320/ 400","135 卷片"],[125,"Kodak","T-Max 100 / TMX","T-Max 100(Ektapan 100)","黑白负片","100","135 卷片"],[126,"Kodak","T-Max 400 / TMY-2","T-Max 400(Ektapan 400)","黑白负片","400","135 卷片"],[127,"Kodak","T-Max P3200 / TMZ","T-Max P3200(Ektapan P3200)","黑白负片","800","135 卷片"],[128,"Kodak","柯达 Kodacolor 100","Kodacolor 100","彩色负片","100","135 卷片"],[129,"Kodak","柯达 Kodacolor 200","Kodacolor 200","彩色负片","200","135 卷片"],[130,"Kodak","ColorPlus 200","ColorPlus 200","彩色负片","200","135 卷片"],[131,"Kodak","Pro Image 100","ProImage 100","彩色负片","EI 100*","135 卷片"],[132,"Kodak","金200 / Gold 200","Gold 200","彩色负片","200","135 卷片"],[133,"Kodak","全能400 / UltraMax 400","UltraMax 400","彩色负片","400","135 卷片"],[134,"Kodak","埃克塔100 / Ektar 100","Ektar 100","彩色负片","100","135 卷片"],[135,"Kodak","波特拉160 / Portra 160","Portra 160(Ektacolor Pro 160)","彩色负片","160","135 卷片"],[136,"Kodak","炮塔 400 / Portra 400","Portra 400(Ektacolor Pro 400)","彩色负片","400","135 卷片"],[137,"Kodak","波特拉800 / Portra 800","Portra 800(Ektacolor Pro 800)","彩色负片","800","135 卷片"],[138,"Kodak","埃克塔克罗姆 E100 / Ektachrome E100","Ektachrome E100","彩色反转片","100","135 卷片"],[139,"Kono!","Kono! Monolit 64","Monolit 64","黑白负片","64","135 卷片"],[140,"Kono!","Kono! Rekorder 100-200","Rekorder 100-200","黑白负片","100-200","135 卷片"],[141,"Kono!","Kono! Donau 6","Donau 6","彩色负片","6","135 卷片"],[142,"Kono!","Kono! Kolorit 125 Tungsten","Kolorit 125 Tungsten","彩色负片","125","135 卷片"],[143,"Kono!","Kono! Kolorit 400 Tungsten","Kolorit 400 Tungsten","彩色负片","400","135 卷片"],[144,"Kono!","Kono! Rotwild 400","Rotwild 400","彩色负片","400","135 卷片"],[145,"Kono!","Kono! Alien 200","Alien 200","彩色负片","200","135 卷片"],[146,"Kono!","Kono! UFO 200","UFO 200","彩色负片","200","135 卷片"],[147,"Kono!","Kono! Katz 200","Katz 200","彩色负片","200","135 卷片"],[148,"Kono!","Kono! Luft 200","Luft 200","彩色负片","200","135 卷片"],[149,"Kono!","Kono! Liebe 200","Liebe 200","彩色负片","200","135 卷片"],[150,"Kono!","Kono! Wintermärchen 200","Wintermärchen 200","彩色负片","200","135 卷片"],[151,"Kosmo Foto","Kosmo Foto Mono 100","Mono","黑白负片","100","135 卷片"],[152,"Kosmo Foto","Kosmo Foto Agent Shadow 400","Agent Shadow","黑白负片","400","135 卷片"],[153,"Lomography","Earl Grey 100","Earl Grey","黑白负片","100","135 卷片"],[154,"Lomography","Lady Grey 400","Lady Grey","黑白负片","400","135 卷片"],[155,"Lomography","Berlin 400","Berlin 400","黑白负片","400","135 卷片"],[156,"Lomography","Potsdam 100","Potsdam 100","黑白负片","100","135 卷片"],[157,"Lomography","Fantome Kino 8","Fantome Kino","黑白负片","8","135 卷片"],[158,"Lomography","Babylon Kino 13","Babylon Kino","黑白负片","13","135 卷片"],[159,"Lomography","Color Negative 100","Color Negative 100","彩色负片","100","135 卷片"],[160,"Lomography","Color Negative 400","Color Negative 400","彩色负片","400","135 卷片"],[161,"Lomography","Color Negative 800","Color Negative 800","彩色负片","800","135 卷片"],[162,"Lomography","LomoChrome Turquoise XR","LomoChrome Turquoise XR","彩色负片","100-400","135 卷片"],[163,"Lomography","LomoChrome Purple XR","LomoChrome Purple XR","彩色负片","100-400","135 卷片"],[164,"Lomography","Redscale XR","Redscale XR","彩色负片","50-200","135 卷片"],[165,"Lomography","LomoChrome Metropolis XR","LomoChrome Metropolis XR","彩色负片","100-400","135 卷片"],[166,"Lomography","LomoChrome Color '92","LomoChrome Color '92","彩色负片","400","135 卷片"],[167,"Lomography","LomoChrome Color '92 Sun-kissed","LomoChrome Color '92 Sun-kissed","彩色负片","400","135 卷片"],[168,"Lomography","LomoChrome Classicolor 200","LomoChrome Classicolor 200","彩色负片","200","135 卷片"],[169,"Luckyfilm","乐凯 SHD 100","SHD 100","黑白负片","100","135 卷片"],[170,"Luckyfilm","乐凯 SHD 400","SHD 400","黑白负片","400","135 卷片"],[171,"Luckyfilm","乐凯 MONO 400","MONO 400","黑白负片","400","135 卷片"],[172,"Luckyfilm","乐凯 C200","C200","彩色负片","200","135 卷片"],[173,"Luckyfilm","乐凯 C400","C400","彩色负片","400","135 卷片"],[174,"Optik Oldschool","Optik Oldschool Motion DBL-X","Motion DBL-X","黑白负片","250","135 卷片"],[175,"Optik Oldschool","Optik Oldschool OptiMono 100","OptiMono 100","黑白负片","100","135 卷片"],[176,"Optik Oldschool","Optik Oldschool Motion 200T","Motion 200T","电影卷","200","135 卷片"],[177,"Optik Oldschool","Optik Oldschool Motion 250D","Motion 250D","电影卷","250","135 卷片"],[178,"Optik Oldschool","Optik Oldschool Motion 500T","Motion 500T","电影卷","500","135 卷片"],[179,"Optik Oldschool","Optik Oldschool OptiColour 200","OptiColour 200","彩色负片","200","135 卷片"],[180,"Optik Oldschool","Optik Oldschool SantaColor 800","SantaColor 800","彩色负片","800","135 卷片"],[181,"Optik Oldschool","Optik Oldschool SantaColor 100","SantaColor 100","彩色负片","100","135 卷片"],[182,"Oriental","Oriental Seagull 100","Seagull 100","黑白负片","100","135 卷片"],[183,"Oriental","Oriental Seagull 400","Seagull 400","黑白负片","400","135 卷片"],[184,"Original Wolfen","Original Wolfen UN 54","UN 54","黑白负片","100","135 卷片"],[185,"Original Wolfen","Original Wolfen NP 100","NP 100","黑白负片","100","135 卷片"],[186,"Original Wolfen","Original Wolfen P 400","P 400","黑白负片","250","135 卷片"],[187,"Original Wolfen","Original Wolfen NC 500","NC 500","彩色负片","400","135 卷片"],[188,"Original Wolfen","Original Wolfen NC 400","NC 400","彩色负片","400","135 卷片"],[189,"Revolog","Revolog Snovlox","Snovlox","黑白负片","200","135 卷片"],[190,"Revolog","Revolog Echo","Echo","彩色负片","200","135 卷片"],[191,"Revolog","Revolog Kolor","Kolor","彩色负片","200","135 卷片"],[192,"Revolog","Revolog Kosmos","Kosmos","彩色负片","200","135 卷片"],[193,"Revolog","Revolog Laser","Laser","彩色负片","200","135 卷片"],[194,"Revolog","Revolog Nebula","Nebula","彩色负片","200","135 卷片"],[195,"Revolog","Revolog Plexus","Plexus","彩色负片","200","135 卷片"],[196,"Revolog","Revolog Rasp","Rasp","彩色负片","200","135 卷片"],[197,"Revolog","Revolog Streak","Streak","彩色负片","200","135 卷片"],[198,"Revolog","Revolog Tesla I","Tesla I","彩色负片","200","135 卷片"],[199,"Revolog","Revolog Tesla II","Tesla II","彩色负片","200","135 卷片"],[200,"Revolog","Revolog Texture","Texture","彩色负片","200","135 卷片"],[201,"Revolog","Revolog Volvox","Volvox","彩色负片","200","135 卷片"],[202,"Revolog","Revolog 460 nm","460 nm","彩色负片","200","135 卷片"],[203,"Revolog","Revolog 600 nm","600 nm","彩色负片","200","135 卷片"],[204,"Rollei","Rollei RPX 25","RPX 25","黑白负片","25","135 卷片"],[205,"Rollei","Rollei RPX 100","RPX 100","黑白负片","100","135 卷片"],[206,"Rollei","Rollei RPX 400","RPX 400","黑白负片","400","135 卷片"],[207,"Rollei","Rollei Ortho 25 Plus","Ortho 25 Plus","黑白负片","25","135 卷片"],[208,"Rollei","Rollei Retro 80S","Retro 80S","黑白负片","80","135 卷片"],[209,"Rollei","Rollei SuperPan 200","SuperPan 200","黑白负片","200","135 卷片"],[210,"Rollei","Rollei Retro 400S","Retro 400S","黑白负片","400","135 卷片"],[211,"Rollei","Rollei Infrared 400","Infrared 400","黑白负片","400","135 卷片"],[212,"Rollei","Rollei Blackbird","Blackbird","黑白负片","25-100","135 卷片"],[213,"Rollei","Rollei Paul & Reinhold 640","Paul & Reinhold","黑白负片","640","135 卷片"],[214,"Rollei","Rollei Redbird","Redbird","彩色负片","400","135 卷片"],[215,"Rollei","Rollei CrossBird","CrossBird","彩色反转片","200","135 卷片"],[216,"SFL","SFL T-25","T-25","黑白负片","125","135 卷片"],[217,"SFL","SFL T-42","T-42","黑白负片","125","135 卷片"],[218,"SFL","SFL UN54","UN54","黑白负片","100","135 卷片"],[219,"SFL","SFL UN75","UN75","黑白负片","320","135 卷片"],[220,"SFL","SFL Double-X 5222","Double-X 5222","黑白负片","250","135 卷片"],[221,"SFL","SFL A-Color 125","A-Color 125","彩色负片","125","135 卷片"],[222,"SFL","SFL 50D","50D","电影卷","50","135 卷片"],[223,"SFL","SFL 250D","250D","电影卷","250","135 卷片"],[224,"SFL","SFL 200T","200T","电影卷","200","135 卷片"],[225,"SFL","SFL 500T","500T","电影卷","500","135 卷片"],[226,"Shanghai","上海 GP3 100 PAN","GP3 100 PAN","黑白负片","100","135 卷片"],[227,"Shanghai","上海 GP3 400 PAN","GP3 400 PAN","黑白负片","400","135 卷片"],[228,"Shanghai","上海 神光 400","Shenguang 400","彩色负片","400","135 卷片"],[229,"Silberra","Silberra S25","S25","黑白负片","25","135 卷片"],[230,"Silberra","Silberra Orta 50","Orta 50","黑白负片","50","135 卷片"],[231,"Silberra","Silberra Pan 50 / Ultima 50","Pan 50 /Ultima 50","黑白负片","50","135 卷片"],[232,"Silberra","Silberra Ultima 100","Ultima 100","黑白负片","100","135 卷片"],[233,"Silberra","Silberra Pan 160 / Ultima 160","Pan 160 /Ultima 160","黑白负片","160","135 卷片"],[234,"Silberra","Silberra Pan 200 / Ultima 200","Pan 200 /Ultima 200","黑白负片","200","135 卷片"],[235,"Silberra","Silberra U200","U200","黑白负片","200","135 卷片"],[236,"Silberra","Silberra U400","U400","黑白负片","400","135 卷片"],[237,"Silberra","Silberra Cinema UN54","Cinema UN54","黑白负片","100","135 卷片"],[238,"Silberra","Silberra Cinema 75N+","Cinema 75N+","黑白负片","400","135 卷片"],[239,"Silberra","Silberra Cinema 52XX","Cinema 52XX","黑白负片","200","135 卷片"],[240,"Silberra","Silberra Color 50","Color 50","彩色负片","50","135 卷片"],[241,"Silberra","Silberra Color 100","Color 100","彩色负片","100","135 卷片"],[242,"Silberra","Silberra Color 160","Color 160","彩色负片","160","135 卷片"],[243,"SPUR","SPUR DSX","DSX","黑白负片","32-64","135 卷片"],[244,"SPUR","SPUR Ultra R 800","Ultra R 800","黑白负片","6","135 卷片"],[245,"Svema (Astrum)","Svema MZ-3（МЗ-3）","МЗ-3 (MZ-3)","黑白负片","3","135 卷片"],[246,"Svema (Astrum)","Svema FN64（ФН 64）","ФН 64","黑白负片","64","135 卷片"],[247,"Svema (Astrum)","Svema Foto 100（Фото 100）","Фoto 100 (Foto 100)","黑白负片","100","135 卷片"],[248,"Svema (Astrum)","Svema Foto 200（Фото 200）","Фoto 200 (Foto 200)","黑白负片","200","135 卷片"],[249,"Svema (Astrum)","Svema Foto 400（Фото 400）","Фoto 400 (Foto 400)","黑白负片","400","135 卷片"],[250,"Svema (Astrum)","Svema A-2Sh（А-2Ш）","А-2Ш","彩色负片","400","135 卷片"],[251,"Svema (Astrum)","Svema NK-2Sh（НК-2Ш）","|НК-2Ш","黑白负片","100","135 卷片"],[252,"Svema (Astrum)","Svema Color 125","Color","彩色负片","125","135 卷片"],[253,"UltraFine","UltraFine Ortho Litho 10","Ortho Litho Film","黑白负片","10","135 卷片"],[254,"UltraFine","UltraFine Finesse 100","Finesse 100","黑白负片","100","135 卷片"],[255,"UltraFine","UltraFine Finesse 400","Finesse 400","黑白负片","400","135 卷片"],[256,"UltraFine","UltraFine Xtreme 100","Xtreme 100","黑白负片","100","135 卷片"],[257,"UltraFine","UltraFine Xtreme 400","Xtreme 400","黑白负片","400","135 卷片"],[258,"Vibe","Vibe Photo B&W 100","Photo B&W 100","黑白负片","100","135 卷片"],[259,"Vibe","Vibe Photo B&W 400","Photo B&W 400","黑白负片","400","135 卷片"],[260,"Vibe","Vibe Photo 400","Photo 400","彩色负片","400","135 卷片"],[261,"Vibe","Vibe Photo 800","Photo 800","彩色负片","800","135 卷片"],[262,"Yodica","Yodica Antares","Antares","彩色负片","400","135 卷片"],[263,"Yodica","Yodica Andromeda","Andromeda","彩色负片","400","135 卷片"],[264,"Yodica","Yodica Atlas","Atlas","彩色负片","400","135 卷片"],[265,"Yodica","Yodica Pegasus","Pegasus","彩色负片","400","135 卷片"],[266,"Yodica","Yodica Polaris","Polaris","彩色负片","400","135 卷片"],[267,"Yodica","Yodica Sirio","Sirio","彩色负片","400","135 卷片"],[268,"Yodica","Yodica Vega","Vega","彩色负片","400","135 卷片"]],"120":[[1,"ADOX","ADOX CMS 20 II PRO","CMS 20 II PRO","黑白负片","20","120 卷片"],[2,"ADOX","ADOX HR-50","HR-50","黑白负片","50","120 卷片"],[3,"ADOX","ADOX CHS 100 II","CHS 100 II","黑白负片","100","120 卷片"],[4,"Agfa-Gevaert","Agfa Copex Rapid","Copex Rapid","黑白负片","50","120 卷片"],[5,"Bergger","Bergger Pancro 400","Pancro 400","黑白负片","400","120 卷片"],[6,"CatLABS","CatLABS X FILM 100 Color","X FILM 100 Color","彩色负片","100","120 卷片"],[7,"CatLABS","CatLABS X FILM 320 Pro","X FILM 320 Pro","黑白负片","320","120 卷片"],[8,"CineStill","CineStill bwXX","bwXX","黑白负片","250","120 卷片"],[9,"CineStill","CineStill 50D","50D","彩色负片","50","120 卷片"],[10,"CineStill","CineStill 400D","400D","彩色负片","400","120 卷片"],[11,"CineStill","800T","800T","彩色负片","800","120 卷片"],[12,"Ferrania","Ferrania Orto","Orto","黑白负片","50","120 卷片"],[13,"Ferrania","Ferrania P30","P30","黑白负片","80","120 卷片"],[14,"Film Photography Project","FPP Dracula","Dracula","黑白负片","64","120 卷片"],[15,"Film Photography Project","FPP WolfMan","WolfMan","黑白负片","100","120 卷片"],[16,"Film Photography Project","FPP Frankenstein","Frankenstein","黑白负片","200","120 卷片"],[17,"Film Photography Project","FPP THE MUMMY 400","THE MUMMY 400","黑白负片","400","120 卷片"],[18,"Film Washi","Film Washi 'P'","'P'","黑白负片","100","120 卷片"],[19,"Film Washi","Film Washi 'V'","'V'","黑白负片","100","120 卷片"],[20,"Film Washi","Film Washi 'W'","'W'","黑白负片","25","120 卷片"],[21,"Flic Film","Flic UltraPan 100","Flic UltraPan 100","黑白负片","100","120 卷片"],[22,"Flic Film","Flic UltraPan 200","Flic UltraPan 200","黑白负片","200","120 卷片"],[23,"Flic Film","Flic UltraPan 400","Flic UltraPan 400","黑白负片","400","120 卷片"],[24,"Foma","Fomapan 100 Classic","Fomapan 100 Classic","黑白负片","100","120 卷片"],[25,"Foma","Fomapan 200 Creative","Fomapan 200 Creative","黑白负片","200","120 卷片"],[26,"Foma","Fomapan 400 Action","Fomapan 400 Action","黑白负片","400","120 卷片"],[27,"Foma","Retropan 320 Soft","Retropan 320 Soft","黑白负片","320","120 卷片"],[28,"Foma","Foma Ortho 400","Foma Ortho 400","黑白负片","400","120 卷片"],[29,"Fujifilm","富士 Acros II 100 / 新阿科斯","Neopan 100 Acros II","黑白负片","100","120 卷片"],[30,"Fujifilm","维尔维亚50 / Velvia 50","Fujichrome Velvia 50","彩色反转片","50","120 卷片"],[31,"Fujifilm","维尔维亚100 / Velvia 100","Fujichrome Velvia 100","彩色反转片","100","120 卷片"],[32,"Fujifilm","普罗维亚 100F / Provia 100F","Fujichrome Provia 100F","彩色反转片","100","120 卷片"],[33,"Harman","哈曼 Phoenix 200（初代）","Phoenix 200","彩色负片","200","120 卷片"],[34,"Harman","哈曼 Phoenix II 200","Phoenix II 200","彩色负片","200","120 卷片"],[35,"Harman","哈曼 RED 125","RED 125","彩色负片","125","120 卷片"],[36,"Harman","哈曼 Switch Azure 125","Switch Azure 125","彩色负片","125","120 卷片"],[37,"Harman","哈曼 Phoenix 125","Phoenix 125","彩色负片","125","120 卷片"],[38,"Holga","Holga 400","400","黑白负片","400","120 卷片"],[39,"Ilford","潘F+ 50 / Pan F Plus","PANF Plus","黑白负片","50","120 卷片"],[40,"Ilford","FP4 Plus 125","FP4 Plus","黑白负片","125","120 卷片"],[41,"Ilford","HP5 Plus 400","HP5 Plus","黑白负片","400","120 卷片"],[42,"Ilford","德尔塔100 / Delta 100","DELTA 100","黑白负片","100","120 卷片"],[43,"Ilford","德尔塔400 / Delta 400","DELTA 400","黑白负片","400","120 卷片"],[44,"Ilford","德尔塔3200 / Delta 3200","DELTA 3200","黑白负片","1000","120 卷片"],[45,"Ilford","正色片 Plus / Ortho Plus","ORTHO Plus","黑白负片","80D 40T","120 卷片"],[46,"Ilford","SFX 200","SFX 200","黑白负片","200","120 卷片"],[47,"Ilford","XP2 Super","XP2 Super","彩色负片","400","120 卷片"],[48,"Japan Camera Hunter","Streetpan 400","Streetpan 400","黑白负片","400","120 卷片"],[49,"Kentmere","Kentmere PAN 100","PAN 100","黑白负片","100","120 卷片"],[50,"Kentmere","Kentmere PAN 200","PAN 200","黑白负片","200","120 卷片"],[51,"Kentmere","Kentmere PAN 400","PAN 400","黑白负片","400","120 卷片"],[52,"Kodak","三X / Tri-X 400","Tri-X","黑白负片","320/ 400","120 卷片"],[53,"Kodak","T-Max 100 / TMX","T-Max 100(Ektapan 100)","黑白负片","100","120 卷片"],[54,"Kodak","T-Max 400 / TMY-2","T-Max 400(Ektapan 400)","黑白负片","400","120 卷片"],[55,"Kodak","金200 / Gold 200","Gold 200","彩色负片","200","120 卷片"],[56,"Kodak","埃克塔100 / Ektar 100","Ektar 100","彩色负片","100","120 卷片"],[57,"Kodak","波特拉160 / Portra 160","Portra 160(Ektacolor Pro 160)","彩色负片","160","120 卷片"],[58,"Kodak","炮塔 400 / Portra 400","Portra 400(Ektacolor Pro 400)","彩色负片","400","120 卷片"],[59,"Kodak","波特拉800 / Portra 800","Portra 800(Ektacolor Pro 800)","彩色负片","800","120 卷片"],[60,"Kodak","埃克塔克罗姆 E100 / Ektachrome E100","Ektachrome E100","彩色反转片","100","120 卷片"],[61,"Kosmo Foto","Kosmo Foto Mono 100","Mono","黑白负片","100","120 卷片"],[62,"Lomography","Earl Grey 100","Earl Grey","黑白负片","100","120 卷片"],[63,"Lomography","Lady Grey 400","Lady Grey","黑白负片","400","120 卷片"],[64,"Lomography","Berlin 400","Berlin 400","黑白负片","400","120 卷片"],[65,"Lomography","Potsdam 100","Potsdam 100","黑白负片","100","120 卷片"],[66,"Lomography","Color Negative 100","Color Negative 100","彩色负片","100","120 卷片"],[67,"Lomography","Color Negative 400","Color Negative 400","彩色负片","400","120 卷片"],[68,"Lomography","Color Negative 800","Color Negative 800","彩色负片","800","120 卷片"],[69,"Lomography","LomoChrome Turquoise XR","LomoChrome Turquoise XR","彩色负片","100-400","120 卷片"],[70,"Lomography","LomoChrome Purple XR","LomoChrome Purple XR","彩色负片","100-400","120 卷片"],[71,"Lomography","Redscale XR","Redscale XR","彩色负片","50-200","120 卷片"],[72,"Lomography","LomoChrome Metropolis XR","LomoChrome Metropolis XR","彩色负片","100-400","120 卷片"],[73,"Lomography","LomoChrome Color '92","LomoChrome Color '92","彩色负片","400","120 卷片"],[74,"Lomography","LomoChrome Color '92 Sun-kissed","LomoChrome Color '92 Sun-kissed","彩色负片","400","120 卷片"],[75,"Luckyfilm","乐凯 SHD 100","SHD 100","黑白负片","100","120 卷片"],[76,"Luckyfilm","乐凯 SHD 400","SHD 400","黑白负片","400","120 卷片"],[77,"Luckyfilm","乐凯 C200","C200","彩色负片","200","120 卷片"],[78,"Optik Oldschool","Optik Oldschool OptiColour 200","OptiColour 200","彩色负片","200","120 卷片"],[79,"Original Wolfen","Original Wolfen NP 100","NP 100","黑白负片","100","120 卷片"],[80,"Revolog","Revolog 460 nm","460 nm","彩色负片","200","120 卷片"],[81,"Revolog","Revolog 600 nm","600 nm","彩色负片","200","120 卷片"],[82,"Rollei","Rollei RPX 25","RPX 25","黑白负片","25","120 卷片"],[83,"Rollei","Rollei RPX 100","RPX 100","黑白负片","100","120 卷片"],[84,"Rollei","Rollei RPX 400","RPX 400","黑白负片","400","120 卷片"],[85,"Rollei","Rollei Ortho 25 Plus","Ortho 25 Plus","黑白负片","25","120 卷片"],[86,"Rollei","Rollei Retro 80S","Retro 80S","黑白负片","80","120 卷片"],[87,"Rollei","Rollei SuperPan 200","SuperPan 200","黑白负片","200","120 卷片"],[88,"Rollei","Rollei Retro 400S","Retro 400S","黑白负片","400","120 卷片"],[89,"Rollei","Rollei Infrared 400","Infrared 400","黑白负片","400","120 卷片"],[90,"Rollei","Rollei CrossBird","CrossBird","彩色反转片","200","120 卷片"],[91,"SFL","SFL A-Color 125","A-Color 125","彩色负片","125","120 卷片"],[92,"SFL","SFL 250D","250D","电影卷","250","120 卷片"],[93,"SFL","SFL 200T","200T","电影卷","200","120 卷片"],[94,"SFL","SFL 500T","500T","电影卷","500","120 卷片"],[95,"Shanghai","上海 GP3 100 PAN","GP3 100 PAN","黑白负片","100","120 卷片"],[96,"Shanghai","上海 GP3 400 PAN","GP3 400 PAN","黑白负片","400","120 卷片"],[97,"Silberra","Silberra Pan 160 / Ultima 160","Pan 160 /Ultima 160","黑白负片","160","120 卷片"],[98,"Silberra","Silberra Color 50","Color 50","彩色负片","50","120 卷片"],[99,"Silberra","Silberra Color 100","Color 100","彩色负片","100","120 卷片"],[100,"Silberra","Silberra Color 160","Color 160","彩色负片","160","120 卷片"],[101,"SPUR","SPUR DSX","DSX","黑白负片","32-64","120 卷片"],[102,"Svema (Astrum)","Svema FN64（ФН 64）","ФН 64","黑白负片","64","120 卷片"],[103,"Svema (Astrum)","Svema Foto 100（Фото 100）","Фoto 100 (Foto 100)","黑白负片","100","120 卷片"],[104,"UltraFine","UltraFine Xtreme 100","Xtreme 100","黑白负片","100","120 卷片"],[105,"UltraFine","UltraFine Xtreme 400","Xtreme 400","黑白负片","400","120 卷片"]],"LF":[[1,"ADOX","ADOX CMS 20 II PRO","CMS 20 II PRO","黑白负片","20","大画幅页片"],[2,"ADOX","ADOX HR-50","HR-50","黑白负片","50","大画幅页片"],[3,"ADOX","ADOX CHS 100 II","CHS 100 II","黑白负片","100","大画幅页片"],[4,"ADOX","ADOX Color Mission Helios","Color Mission Helios","彩色负片","3","大画幅页片"],[5,"Bergger","Bergger Pancro 400","Pancro 400","黑白负片","400","大画幅页片"],[6,"CatLABS","CatLABS X FILM 100 Color","X FILM 100 Color","彩色负片","100","大画幅页片"],[7,"CineStill","CineStill 400D","400D","彩色负片","400","大画幅页片"],[8,"Film Photography Project","FPP Frankenstein","Frankenstein","黑白负片","200","大画幅页片"],[9,"Film Photography Project","FPP THE MUMMY 400","THE MUMMY 400","黑白负片","400","大画幅页片"],[10,"Film Washi","Film Washi 'P'","'P'","黑白负片","100","大画幅页片"],[11,"Film Washi","Film Washi 'W'","'W'","黑白负片","25","大画幅页片"],[12,"Foma","Fomapan 100 Classic","Fomapan 100 Classic","黑白负片","100","大画幅页片"],[13,"Foma","Fomapan 200 Creative","Fomapan 200 Creative","黑白负片","200","大画幅页片"],[14,"Foma","Fomapan 400 Action","Fomapan 400 Action","黑白负片","400","大画幅页片"],[15,"Foma","Retropan 320 Soft","Retropan 320 Soft","黑白负片","320","大画幅页片"],[16,"Foma","Foma Ortho 400","Foma Ortho 400","黑白负片","400","大画幅页片"],[17,"Fujifilm","维尔维亚100 / Velvia 100","Fujichrome Velvia 100","彩色反转片","100","大画幅页片"],[18,"Fujifilm","普罗维亚 100F / Provia 100F","Fujichrome Provia 100F","彩色反转片","100","大画幅页片"],[19,"Ilford","FP4 Plus 125","FP4 Plus","黑白负片","125","大画幅页片"],[20,"Ilford","HP5 Plus 400","HP5 Plus","黑白负片","400","大画幅页片"],[21,"Ilford","德尔塔100 / Delta 100","DELTA 100","黑白负片","100","大画幅页片"],[22,"Ilford","正色片 Plus / Ortho Plus","ORTHO Plus","黑白负片","80D 40T","大画幅页片"],[23,"Kodak","三X / Tri-X 400","Tri-X","黑白负片","320/ 400","大画幅页片"],[24,"Kodak","T-Max 100 / TMX","T-Max 100(Ektapan 100)","黑白负片","100","大画幅页片"],[25,"Kodak","T-Max 400 / TMY-2","T-Max 400(Ektapan 400)","黑白负片","400","大画幅页片"],[26,"Kodak","埃克塔100 / Ektar 100","Ektar 100","彩色负片","100","大画幅页片"],[27,"Kodak","波特拉160 / Portra 160","Portra 160(Ektacolor Pro 160)","彩色负片","160","大画幅页片"],[28,"Kodak","炮塔 400 / Portra 400","Portra 400(Ektacolor Pro 400)","彩色负片","400","大画幅页片"],[29,"Kodak","埃克塔克罗姆 E100 / Ektachrome E100","Ektachrome E100","彩色反转片","100","大画幅页片"],[30,"Optik Oldschool","Optik Oldschool OptiColour 200","OptiColour 200","彩色负片","200","大画幅页片"],[31,"Rollei","Rollei RPX 25","RPX 25","黑白负片","25","大画幅页片"],[32,"Rollei","Rollei Ortho 25 Plus","Ortho 25 Plus","黑白负片","25","大画幅页片"],[33,"Rollei","Rollei Infrared 400","Infrared 400","黑白负片","400","大画幅页片"],[34,"Svema (Astrum)","Svema FN64（ФН 64）","ФН 64","黑白负片","64","大画幅页片"],[35,"Svema (Astrum)","Svema Foto 100（Фото 100）","Фoto 100 (Foto 100)","黑白负片","100","大画幅页片"],[36,"UltraFine","UltraFine Ortho Litho 10","Ortho Litho Film","黑白负片","10","大画幅页片"]]};
+
+  var VOLS = {
+    '135': {cls:'v135', icon:'135', label:'135 卷片', name:'135 胶卷百科', meta:'269 款 · 38 个品牌 · 199 款实拍包装', href:'135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html', keys:'135 35mm 全画幅 胶卷 135胶卷'},
+    '120': {cls:'v120', icon:'120', label:'120 卷片', name:'120 胶卷百科', meta:'105 款 · 30 个品牌 · 91 款实拍包装', href:'120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html', keys:'120 中画幅 120胶卷 medium format'},
+    'LF':  {cls:'vlf', icon:'4×5', label:'大画幅页片', name:'大画幅胶卷百科', meta:'36 款 · 14 个品牌 · 29 款实拍包装', href:'%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html', keys:'大画幅 页片 45 4x5 57 5x7 810 8x10 large format sheet'}
+  };
+
+  function norm(s){
+    return String(s == null ? '' : s).toLowerCase().replace(/[\s\-_/\\()（）·.,，。:：×x]+/g, '');
+  }
+  var VOL_ORDER = ['135', '120', 'LF'];
+  var FILMS = [];
+  VOL_ORDER.forEach(function(v){
+    var vol = VOLS[v];
+    (DATA[v] || []).forEach(function(row){
+      var f = {v:v, i:row[0], brand:row[1], cn:row[2], en:row[3], cat:row[4], iso:row[5], fmt:row[6]};
+      f.href = vol.href + '#film=' + f.i;
+      f.title = f.cn || f.en || f.brand;
+      f.meta = vol.label + ' · ' + f.brand + ' · ' + f.cat + ' · ISO ' + f.iso;
+      f.hay = norm([f.brand, f.cn, f.en, f.cat, 'iso' + f.iso, f.iso, f.fmt, vol.label, vol.name].join(' '));
+      f.hayCompact = norm([f.brand, f.cn, f.en, f.cat, f.iso, f.fmt].join(''));
+      f.hayLower = [f.brand, f.cn, f.en, f.cat, 'iso ' + f.iso, f.fmt].join(' ').toLowerCase();
+      FILMS.push(f);
+    });
+  });
+  var VOL_LIST = VOL_ORDER.map(function(k){
+    var v = VOLS[k];
+    return {type:'vol', key:k, cls:v.cls, icon:v.icon, title:v.name, meta:v.meta, href:v.href, keys:v.keys, hayLower:v.keys.toLowerCase()};
+  });
+  function filmBy(v, i){
+    for (var k = 0; k < FILMS.length; k++) if (FILMS[k].v === v && FILMS[k].i === i) return FILMS[k];
+    return null;
+  }
+  var HOT = [filmBy('135',136), filmBy('120',30), filmBy('LF',26), filmBy('135',126), filmBy('120',41)].filter(Boolean);
+
+  var input = document.getElementById('q');
+  var results = document.getElementById('results');
+  var wrap = document.getElementById('searchWrap');
+  var form = document.getElementById('searchForm');
+  var items = [];
+  var activeIndex = -1;
+
+  function el(tag, cls, text){
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  function makeItem(item, idx){
+    var a = el('a', 'res-item');
+    a.id = 'res-' + idx;
+    a.href = item.href;
+    a.setAttribute('role', 'option');
+    a.setAttribute('aria-selected', 'false');
+    a.tabIndex = -1;
+    var ic = el('span', 'res-icon ' + item.cls, item.icon);
+    ic.setAttribute('aria-hidden', 'true');
+    var main = el('span', 'res-main');
+    main.appendChild(el('span', 'res-title', item.title));
+    main.appendChild(el('span', 'res-meta', item.meta));
+    var arrow = el('span', 'res-arrow', '↗');
+    arrow.setAttribute('aria-hidden', 'true');
+    a.appendChild(ic); a.appendChild(main); a.appendChild(arrow);
+    a.addEventListener('mouseenter', function(){ setActive(idx); });
+    return a;
+  }
+  function setActive(idx){
+    items.forEach(function(n, i){
+      var on = i === idx;
+      n.setAttribute('aria-selected', on ? 'true' : 'false');
+      n.classList.toggle('active', on);
+    });
+    activeIndex = idx;
+    if (idx >= 0 && items[idx]) {
+      input.setAttribute('aria-activedescendant', items[idx].id);
+      if (items[idx].scrollIntoView) items[idx].scrollIntoView({block:'nearest'});
+    } else {
+      input.removeAttribute('aria-activedescendant');
+    }
+  }
+  function render(list, query, note, total){
+    results.textContent = '';
+    items = [];
+    activeIndex = -1;
+    input.removeAttribute('aria-activedescendant');
+    if (!list.length) {
+      var empty = el('div', 'res-empty');
+      empty.appendChild(el('b', null, '没有找到“' + query + '”'));
+      empty.appendChild(document.createTextNode('试试品牌、英文名、中文名或 ISO，例如 Kodak、Velvia、400。'));
+      results.appendChild(empty);
+    } else {
+      var group = el('div', 'res-kicker', note || '搜索结果');
+      results.appendChild(group);
+      list.forEach(function(item, idx){
+        var node = makeItem(item, idx);
+        items.push(node);
+        results.appendChild(node);
+      });
+      var foot = el('div', 'res-foot');
+      var n = total == null ? list.length : total;
+      var msg = n > list.length
+        ? '显示前 ' + list.length + ' 条，共 ' + n + ' 条 · ↑↓ 选择 · Enter 打开'
+        : '找到 ' + list.length + ' 条结果 · ↑↓ 选择 · Enter 打开';
+      foot.appendChild(el('span', null, msg));
+      foot.appendChild(el('span', null, 'Esc 关闭'));
+      results.appendChild(foot);
+    }
+    results.hidden = false;
+    input.setAttribute('aria-expanded', 'true');
+  }
+  function openDefault(){
+    var list = VOL_LIST.concat(HOT.map(function(f){
+      return {cls:VOLS[f.v].cls, icon:VOLS[f.v].icon, title:f.title, meta:f.meta, href:f.href};
+    }));
+    render(list, '', '三册百科 · 热门检索');
+  }
+  function search(query){
+    var raw = query.trim();
+    if (!raw) { openDefault(); return; }
+    var qn = norm(raw);
+    var terms = raw.toLowerCase().split(/\s+/).filter(Boolean);
+    var compactTerms = terms.map(norm).filter(Boolean);
+    var volHits = VOL_LIST.filter(function(v){
+      var key = v.hayLower;
+      return compactTerms.every(function(t){ return key.indexOf(t) >= 0 || norm(key).indexOf(t) >= 0; });
+    });
+    var films = [];
+    for (var i = 0; i < FILMS.length; i++) {
+      var f = FILMS[i];
+      var ok = compactTerms.length ? compactTerms.every(function(t){
+        return f.hay.indexOf(t) >= 0 || f.hayCompact.indexOf(t) >= 0;
+      }) : (f.hayCompact.indexOf(qn) >= 0);
+      if (!ok) continue;
+      var score = 5;
+      var titleN = norm([f.cn, f.en].join(' '));
+      var brandN = norm(f.brand);
+      if (titleN === qn || titleN.indexOf(qn) === 0) score = 0;
+      else if (titleN.indexOf(qn) >= 0) score = 1;
+      else if (brandN.indexOf(qn) === 0) score = 2;
+      else if (f.hay.indexOf(qn) >= 0) score = 3;
+      else score = 4;
+      films.push({f:f, score:score, order:i});
+    }
+    films.sort(function(a, b){ return a.score - b.score || a.order - b.order; });
+    var list = volHits.concat(films.slice(0, 10).map(function(x){
+      var f = x.f;
+      var cls = VOLS[f.v].cls;
+      return {cls:cls, icon:VOLS[f.v].icon, title:f.title, meta:f.meta, href:f.href};
+    }));
+    render(list, raw, volHits.length ? '画幅与胶卷' : '胶卷词条', volHits.length + films.length);
+  }
+  function closeResults(){
+    results.hidden = true;
+    input.setAttribute('aria-expanded', 'false');
+    input.removeAttribute('aria-activedescendant');
+    activeIndex = -1;
+    items.forEach(function(n){ n.setAttribute('aria-selected', 'false'); n.classList.remove('active'); });
+  }
+  function openItem(idx){
+    if (idx < 0 || idx >= items.length) return false;
+    var target = items[idx];
+    if (target && target.href) { window.location.href = target.href; return true; }
+    return false;
+  }
+
+  input.addEventListener('focus', function(){
+    if (!results.hidden) return;
+    if (input.value.trim()) search(input.value); else openDefault();
+  });
+  input.addEventListener('input', function(){
+    if (!input.value.trim()) openDefault(); else search(input.value);
+  });
+  input.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      if (results.hidden) { if (input.value.trim()) search(input.value); else openDefault(); }
+      if (!items.length) return;
+      e.preventDefault();
+      var next;
+      if (e.key === 'ArrowDown') next = activeIndex < items.length - 1 ? activeIndex + 1 : 0;
+      else next = activeIndex > 0 ? activeIndex - 1 : items.length - 1;
+      setActive(next);
+    } else if (e.key === 'Enter') {
+      if (!results.hidden) {
+        e.preventDefault();
+        if (activeIndex >= 0) openItem(activeIndex);
+        else if (items.length) openItem(0);
+        else if (!input.value.trim()) openDefault();
+      }
+    } else if (e.key === 'Escape') {
+      if (!results.hidden) { e.preventDefault(); closeResults(); }
+      else input.blur();
+    }
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (results.hidden) { if (input.value.trim()) search(input.value); else openDefault(); }
+    if (activeIndex >= 0) openItem(activeIndex);
+    else if (items.length) openItem(0);
+  });
+  document.addEventListener('pointerdown', function(e){
+    if (!wrap.contains(e.target)) closeResults();
+  });
+  document.addEventListener('keydown', function(e){
+    var t = e.target;
+    var typing = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable);
+    if (e.key === '/' && !typing) {
+      e.preventDefault();
+      input.focus();
+      input.select();
+    } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      input.focus();
+      input.select();
+    }
+  });
+  document.querySelectorAll('.chip[data-q]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      input.value = btn.getAttribute('data-q') || '';
+      input.focus();
+      search(input.value);
+      var top = wrap.getBoundingClientRect().top;
+      if (top < 0) window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+  });
+
+  // Chrome-like toolbar controls
+  var backBtn = document.getElementById('backBtn');
+  var fwdBtn = document.getElementById('fwdBtn');
+  var reloadBtn = document.getElementById('reloadBtn');
+  if (backBtn) backBtn.addEventListener('click', function(){ history.back(); });
+  if (fwdBtn) fwdBtn.addEventListener('click', function(){ history.forward(); });
+  if (reloadBtn) reloadBtn.addEventListener('click', function(){ location.reload(); });
+
+  // Theme toggle
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('themeBtn');
+  function syncThemeButton(){
+    var dark = root.dataset.theme === 'dark';
+    if (themeBtn) {
+      themeBtn.setAttribute('aria-label', dark ? '切换为浅色模式' : '切换为深色模式');
+      themeBtn.title = dark ? '切换浅色模式' : '切换深色模式';
+    }
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', dark ? '#202124' : '#ffffff');
+  }
+  syncThemeButton();
+  if (themeBtn) themeBtn.addEventListener('click', function(){
+    var dark = root.dataset.theme === 'dark';
+    root.dataset.theme = dark ? 'light' : 'dark';
+    try { localStorage.setItem('fs-theme', root.dataset.theme); } catch(e){}
+    syncThemeButton();
+  });
+
+  // Header shadow + back to top
+  var header = document.getElementById('chromeHeader');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset || 0;
+    if (header) header.classList.toggle('scrolled', y > 4);
+    if (toTop) toTop.classList.toggle('show', y > 560);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if (toTop) toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+  var footTop = document.getElementById('footTop');
+  if (footTop) footTop.addEventListener('click', function(e){ e.preventDefault(); window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
 </body>
 </html>

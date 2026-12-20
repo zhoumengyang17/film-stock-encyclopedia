@@ -59,6 +59,7 @@ Each volume is a self-contained encyclopedia with its own offline HTML file, Mar
 - **Reference apparatus** — five general chapters, 46 glossary terms, a 12-stage film life-cycle overview, a long-exposure calculator, brand wiki and full bibliography.
 - **Three output formats** — offline single-file HTML with search, filters and light/dark responsive UI; Markdown for reading; TSV for spreadsheet and data work (66 columns for 135, 68 for 120 and large format).
 - **Zero dependencies** — vanilla HTML, CSS and JavaScript. No build step, server or network connection is required to read the encyclopedia.
+- **Cross-volume search on the landing page** — the Chrome / Material-style homepage searches all 410 entries by brand, Chinese or English name, category or ISO, then jumps straight to the matching entry.
 
 ## Quick start
 
@@ -98,6 +99,7 @@ film-stock-encyclopedia/
 
 ## What's new in 0.0.0.18
 
+- **Homepage redesigned** — the landing page now uses a Chrome / Material-inspired layout with an omnibox-style search across all 410 entries and direct deep links into each volume.
 - **135 format badge fixed** — every 135 detail header and library card now shows the `135 卷片` format badge, matching `120 卷片` and `大画幅页片` in the other two volumes.
 - **From 0.0.0.17 — real packaging** — 135 detail pages use real packaging photographs instead of CSS-rendered boxes; 199 of 269 entries have a real photo.
 - **From 0.0.0.17 — business films added** — 135 adds Fujicolor Industrial 100 and Fujicolor Industrial 400 (Japanese domestic business films) under Fujifilm at No.091 and No.093, in brand order.
