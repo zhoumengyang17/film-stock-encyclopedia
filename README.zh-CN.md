@@ -75,7 +75,7 @@ python -m http.server 8000
 
 ## 作为 AI Skill 使用
 
-同一套 410 款胶卷资料现已封装为可移植的 **Agent Skill**，支持 **ChatGPT / Custom GPT、Claude、Copilot、Cursor、DeepSeek、Doubao（豆包）、ERNIE Bot（文心一言）、Gemini、Grok、iFlytek Spark（讯飞星火）、Kimi、Perplexity、Qwen（通义千问）、Tencent Yuanbao（腾讯元宝）、WorkBuddy、Zhipu Qingyan（智谱清言）** 等常用 AI 助手——只要平台支持 Agent Skills 或自定义知识库 / 指令，就可以直接用文字或语音提问调用。
+同一套 410 款胶卷资料现已封装为可移植的 **Agent Skill**，面向**支持双向语音对话**（能听懂你的语音并开口回答）的常用 AI 助手：**ChatGPT、Claude、Copilot、Cursor、DeepSeek、Doubao（豆包）、ERNIE Bot（文心一言）、Gemini、Grok、iFlytek Spark（讯飞星火）、Kimi、Perplexity、Qwen（通义千问）、Tencent Yuanbao（腾讯元宝）、Zhipu Qingyan（智谱清言）**。只要平台同时支持 Agent Skills 或自定义知识库 / 指令，就可以直接用语音或文字提问调用。
 
 - **下载：** [`skill/film-stock-encyclopedia-skill.zip`](skill/film-stock-encyclopedia-skill.zip)
 - **技能文件夹：** [`skill/film-stock-encyclopedia/`](skill/film-stock-encyclopedia/) — 含 `SKILL.md`、离线 Python 查询脚本（`scripts/filmstock.py`，仅用标准库）、`data/`、`references/`、各平台适配提示词与安装说明

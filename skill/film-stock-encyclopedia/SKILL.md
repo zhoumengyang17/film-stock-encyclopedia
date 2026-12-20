@@ -128,7 +128,7 @@ film-stock-encyclopedia/
 │   ├── films-135.md / films-120.md / films-large-format.md   # 人读精编参考
 │   └── guides/
 │       ├── 00-reading-guide.md … 09-sources.md              # 通用指南与文献表
-└── adapters/                   # ChatGPT Custom GPT / 通用知识库模式适配
+└── adapters/                   # ChatGPT Projects / 通用知识库模式适配
 ```
 
 **当运行环境不能执行 Python 时**（例如只在知识库里检索的 GPT / 聊天型助手）：

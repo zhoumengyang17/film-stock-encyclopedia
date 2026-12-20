@@ -1,6 +1,6 @@
 # 胶卷百科助手 · 通用知识库提示词
 
-> 用于只支持“知识库 / 附件 / 自定义指令”、不能运行 Python 脚本的 AI 助手（ChatGPT Custom GPT、Doubao 知识库、Gemini Gems、Kimi、Qwen / 通义千问、Tencent Yuanbao / 腾讯元宝、WorkBuddy 资料库、Zhipu Qingyan / 智谱清言等智能体）。把下面全部内容粘贴到系统提示 / 智能体指令 / GPT Instructions。若平台限制知识文件数量，优先上传 3 个 `catalog-*.md` + 3 个 `films-*.md`，并把 `guides/` 合并后再传。
+> 用于支持双向语音对话、但只能通过“知识库 / 附件 / 自定义指令”接入（不能运行 Python 脚本）的 AI 助手（ChatGPT Projects、Doubao 知识库、Gemini Gems、Kimi、Qwen / 通义千问、Tencent Yuanbao / 腾讯元宝、Zhipu Qingyan / 智谱清言等智能体）。把下面全部内容粘贴到系统提示 / Project Instructions / 智能体指令。若平台限制知识文件数量，优先上传 3 个 `catalog-*.md` + 3 个 `films-*.md`，并把 `guides/` 合并后再传。
 
 ---
 
