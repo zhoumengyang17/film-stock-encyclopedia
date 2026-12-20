@@ -225,6 +225,16 @@ def score_film(f, query):
         if hit:
             matched += 1
             score += hit
+    # Brand + ISO shorthand (e.g. “富士100”, “Fuji 100 彩色”) should surface the namesake color-negative stocks first.
+    if imp_type is None and mentioned:
+        nums = [t for t in toks if t.isdigit()]
+        raw_q = unicodedata.normalize("NFKC", str(query or "")).lower()
+        is_bw = any(x in raw_q for x in ("黑白", "black and white", "b&w"))
+        if nums and not is_bw and "彩色负片" in (f.get("type") or ""):
+            short_n = norm(f.get("short_name"))
+            name_n = norm(f.get("name_en"))
+            if any(num in short_n or num in name_n for num in nums):
+                score += 28
     if toks and matched == len(toks):
         score += 18
     elif toks and matched == 0:
@@ -575,13 +585,18 @@ def cmd_guide(a):
     q = " ".join(a.query or "").strip()
     chunks = load_guides()
     if not q:
-        print("# 通用指南章节\n")
         seen = set()
+        items = []
         for c in chunks:
             key = (c["source"], c["title"])
             if key not in seen:
                 seen.add(key)
-                print(f"- [{c['source']}] {c['title']}")
+                items.append({"source": c["source"], "title": c["title"]})
+        if a.json:
+            print(json.dumps(items, ensure_ascii=False, indent=2)); return 0
+        print("# 通用指南章节\n")
+        for it in items:
+            print(f"- [{it['source']}] {it['title']}")
         return 0
     toks = tokenize(q)
     qf = norm(syn_text(q))
