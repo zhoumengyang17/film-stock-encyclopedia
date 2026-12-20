@@ -1,6 +1,6 @@
 {
   "name": "film-stock-encyclopedia",
-  "version": "0.0.1.21",
+  "version": "0.0.1.22",
   "updated": "2026-12-21",
   "site": "https://zhoumengyang17.github.io/film-stock-encyclopedia/",
   "volumes": {
@@ -22,6 +22,6 @@
   },
   "total": 410,
   "guide_chunks": 141,
-  "reference_count": 341,
-  "notes": "结构化数据来自三册百科 v0.0.1.21 的 TSV；引用编号对应 references/guides/09-sources.md。"
+  "reference_count": 346,
+  "notes": "结构化数据来自三册百科 v0.0.1.22 的 TSV（含 135 册业务卷词条文献 R401–R405）。"
 }

@@ -1,0 +1,52 @@
+name: Data correction
+description: Report an incorrect film fact, citation, or packaging photo
+title: "[Data]: "
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please provide a verifiable source URL for each factual correction. Do not upload copyrighted photos you do not have permission to share."
+  - type: dropdown
+    id: volume
+    attributes:
+      label: Volume
+      options:
+        - 135 / 35 mm
+        - 120 / medium format
+        - Large format
+        - Portal / general
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Entry ID or name
+      placeholder: "For example: 135-91 Fujicolor Industrial 100"
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Field or section
+      placeholder: "ISO, status, citation, packaging photo, ..."
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current value
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed correction
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      placeholder: "https://..."
+    validations:
+      required: true

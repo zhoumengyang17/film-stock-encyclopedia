@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/"><img src="https://img.shields.io/badge/GitHub%20Pages-%E5%9C%A8%E7%BA%BF%E6%B5%8F%E8%A7%88-b23a1c?style=flat-square" alt="在线浏览胶卷百科"></a>
-  <a href="#whats-new-in-00121"><img src="https://img.shields.io/badge/version-0.0.1.21-2f5d50?style=flat-square" alt="版本 0.0.1.21"></a>
+  <a href="#whats-new-in-00122"><img src="https://img.shields.io/badge/version-0.0.1.22-2f5d50?style=flat-square" alt="版本 0.0.1.22"></a>
   <a href="#%E4%B8%89%E5%86%8C%E5%86%85%E5%AE%B9"><img src="https://img.shields.io/badge/entries-410-87621f?style=flat-square" alt="410 个词条"></a>
   <a href="#nine-languages"><img src="https://img.shields.io/badge/languages-9-5b4b8a?style=flat-square" alt="九种语言"></a>
   <a href="#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B"><img src="https://img.shields.io/badge/offline-single--file%20HTML-201c17?style=flat-square" alt="单文件离线 HTML"></a>
@@ -30,7 +30,7 @@
 
 ## 目录
 
-[三册内容](#三册内容) · [包含什么](#包含什么) · [截图](#截图) · [九种语言](#nine-languages) · [快速开始](#快速开始) · [作为-ai-skill-使用](#作为-ai-skill-使用) · [仓库结构](#仓库结构) · [0.0.1.21 更新](#whats-new-in-00121) · [收录口径与数据说明](#收录口径与数据说明) · [许可与免责声明](#许可与免责声明)
+[三册内容](#三册内容) · [包含什么](#包含什么) · [截图](#截图) · [九种语言](#nine-languages) · [快速开始](#快速开始) · [作为-ai-skill-使用](#作为-ai-skill-使用) · [仓库结构](#仓库结构) · [0.0.1.22 更新](#whats-new-in-00122) · [收录口径与数据说明](#收录口径与数据说明) · [许可与免责声明](#许可与免责声明)
 
 ## 三册内容
 
@@ -38,9 +38,9 @@
 
 | 分册 | 词条 | 品牌 | 参考文献 | 真实外包装 | 入口 |
 | --- | ---: | ---: | ---: | ---: | --- |
-| **135 全画幅** | 269 | 38 | 325 | 199 / 269 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](135胶卷百科_0.0.1.21.md) · [TSV](135胶卷百科_0.0.1.21.tsv) |
-| **120 中画幅** | 105 | 30 | 341 | 91 / 105 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](120胶卷百科_0.0.1.21.md) · [TSV](120胶卷百科_0.0.1.21.tsv) |
-| **大画幅页片** | 36 | 14 | 341 | 29 / 36 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](大画幅胶卷百科_0.0.1.21.md) · [TSV](大画幅胶卷百科_0.0.1.21.tsv) |
+| **135 全画幅** | 269 | 38 | 325 | 199 / 269 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](135胶卷百科_0.0.1.22.md) · [TSV](135胶卷百科_0.0.1.22.tsv) |
+| **120 中画幅** | 105 | 30 | 341 | 91 / 105 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](120胶卷百科_0.0.1.22.md) · [TSV](120胶卷百科_0.0.1.22.tsv) |
+| **大画幅页片** | 36 | 14 | 341 | 29 / 36 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](大画幅胶卷百科_0.0.1.22.md) · [TSV](大画幅胶卷百科_0.0.1.22.tsv) |
 | **合计** | **410** | — | — | **319 / 410** | [三册导航页](index.html) |
 
 ## 包含什么
@@ -56,7 +56,7 @@
 
 ## 截图
 
-以下截图均为 **0.0.1.21** 页面的真实截屏，没有使用样机图或生成式占位图。
+以下截图均为 **0.0.1.22** 页面的真实截屏，没有使用样机图或生成式占位图。
 
 ### 九种语言
 
@@ -70,17 +70,17 @@
 
 ### 检索、筛选与浏览
 
-[<img src="docs/assets/135-library.png" alt="135 胶卷库浅色界面：语言切换下拉、搜索框、品牌筛选、工艺筛选与胶卷卡片" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html)
+[<img src="docs/assets/135-library.png" alt="135 胶卷库浅色界面：语言切换下拉、搜索框、品牌筛选、工艺筛选与胶卷卡片" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html)
 
 ### 深色模式与主题切换
 
-[<img src="docs/assets/135-dark-mode.png" alt="135 胶卷百科深色模式：语言切换、浅色 / 深色 / 自适应主题切换与大标题" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html)
+[<img src="docs/assets/135-dark-mode.png" alt="135 胶卷百科深色模式：语言切换、浅色 / 深色 / 自适应主题切换与大标题" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html)
 
 ### 详情页的真实外包装实拍
 
 | 135 全画幅<br>柯达 Portra 400 | 120 中画幅<br>富士 Velvia 50 | 大画幅页片<br>柯达 Ektar 100 |
 | --- | --- | --- |
-| [<img src="docs/assets/135-detail-packaging.png" alt="柯达 Portra 400 135 详情页：真实外包装照片、「135 卷片」画幅徽章，以及带引用的 18 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="富士 Velvia 50 120 详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="柯达 Ektar 100 大画幅详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=26) |
+| [<img src="docs/assets/135-detail-packaging.png" alt="柯达 Portra 400 135 详情页：真实外包装照片、「135 卷片」画幅徽章，以及带引用的 18 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="富士 Velvia 50 120 详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="柯达 Ektar 100 大画幅详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=26) |
 
 <a id="nine-languages"></a>
 
@@ -139,15 +139,19 @@ python -m http.server 8000
 ```text
 film-stock-encyclopedia/
 ├── index.html                         # 三册导航页 / GitHub Pages 首页（九语）
-├── 135胶卷百科_0.0.1.21.html           # 135 册 — 离线 HTML（九语）
-├── 135胶卷百科_0.0.1.21.md             # 135 册 — Markdown（简体中文）
-├── 135胶卷百科_0.0.1.21.tsv            # 135 册 — TSV（简体中文）
-├── 120胶卷百科_0.0.1.21.html           # 120 册 — 离线 HTML（九语）
-├── 120胶卷百科_0.0.1.21.md             # 120 册 — Markdown（简体中文）
-├── 120胶卷百科_0.0.1.21.tsv            # 120 册 — TSV（简体中文）
-├── 大画幅胶卷百科_0.0.1.21.html         # 大画幅册 — 离线 HTML（九语）
-├── 大画幅胶卷百科_0.0.1.21.md           # 大画幅册 — Markdown（简体中文）
-├── 大画幅胶卷百科_0.0.1.21.tsv          # 大画幅册 — TSV（简体中文）
+├── 135胶卷百科_0.0.1.22.html           # 135 册 — 离线 HTML（九语）
+├── 135胶卷百科_0.0.1.22.md             # 135 册 — Markdown（简体中文）
+├── 135胶卷百科_0.0.1.22.tsv            # 135 册 — TSV（简体中文）
+├── 120胶卷百科_0.0.1.22.html           # 120 册 — 离线 HTML（九语）
+├── 120胶卷百科_0.0.1.22.md             # 120 册 — Markdown（简体中文）
+├── 120胶卷百科_0.0.1.22.tsv            # 120 册 — TSV（简体中文）
+├── 大画幅胶卷百科_0.0.1.22.html         # 大画幅册 — 离线 HTML（九语）
+├── 大画幅胶卷百科_0.0.1.22.md           # 大画幅册 — Markdown（简体中文）
+├── 大画幅胶卷百科_0.0.1.22.tsv          # 大画幅册 — TSV（简体中文）
+├── .github/                           # CI 工作流、Issue 表单与 PR 模板
+├── tests/                             # 数据一致性、CLI、HTML 与 Skill 包自动测试
+├── scripts/                           # 维护脚本（重建 Skill 压缩包）
+├── examples/                          # 常用查询示例
 ├── docs/assets/                       # README 使用的真实界面截图
 ├── skill/
 │   ├── film-stock-encyclopedia/       # Agent Skill：SKILL.md + 脚本 + 数据 + 参考文档 + 平台适配 + 安装说明
@@ -155,16 +159,26 @@ film-stock-encyclopedia/
 ├── README.md                          # English README
 ├── README.zh-CN.md                    # 简体中文 README（本文件）
 ├── README.ja.md                       # 日本語 README
+├── LICENSE / THIRD-PARTY-NOTICES.md   # 个人使用许可与第三方素材归属
+├── CONTRIBUTING.md / CODE_OF_CONDUCT.md / SECURITY.md / CHANGELOG.md
 └── .nojekyll                          # GitHub Pages 原样发布文件
 ```
 
-仓库中只保留当前 `0.0.1.21` 三册文件。版本号第三位为阶段大版本（例如 `0.0.1`），最后一位为小版本；同系列小版本只保留最新一份，不再保留旧小版本。
+仓库中只保留当前 `0.0.1.22` 三册文件。版本号第三位为阶段大版本（例如 `0.0.1`），最后一位为小版本；同系列小版本只保留最新一份，不再保留旧小版本。
+
+<a id="whats-new-in-00122"></a>
+
+## 0.0.1.22 更新
+
+- **全仓库审计与 Bug 修复** — 补齐 135 册两款富士业务卷词条引用的 5 条缺失文献（`R401–R405`），清理全部 346 条文献的 URL 字段，并修复离线 Skill 脚本，使“阴天人像”“overcast portrait”“portrait film”等中英文场景提问能返回相关推荐，不再出现空结果或被“慎用场景”反向加分的问题。
+- **发布规范骨架** — 新增 `LICENSE`、`THIRD-PARTY-NOTICES.md`、`CONTRIBUTING.md`、`CODE_OF_CONDUCT.md`、`SECURITY.md`、`CHANGELOG.md`、Issue / PR 模板、GitHub Actions CI、自动化测试、示例与 `.gitignore`。
+- **只保留最新小版本** — 仓库根目录现仅保留 `0.0.1.22` 三册文件；旧 `0.0.1.21` 文件已按小版本规则删除，可在 Git 历史中回溯。
 
 <a id="whats-new-in-00121"></a>
 
 ## 0.0.1.21 更新
 
-- **只保留最新小版本** — 仓库现在只保留当前 0.0.1.21 的三册文件；旧小版本（0.0.1.18–0.0.1.20）以及更早的 0.0.0 预览版均已删除。
+- **只保留最新小版本** — 该版本起仓库只保留 0.0.1.21 当前文件，删除了更早的 0.0.1.18–0.0.1.20 及 0.0.0 预览版。
 - **版本规则** — 第三位是阶段大版本（例如 `0.0.1`），最后一位是小版本；小版本更新时只保留最新一份，不再累积旧文件。
 - **日文 README** — [`README.ja.md`](README.ja.md) 继续与英文、简体中文版本并列提供。
 
@@ -174,14 +188,14 @@ film-stock-encyclopedia/
 
 - **新增日文 README** — GitHub 仓库页面现在除英文和简体中文外，也提供日文说明：[README.ja.md](README.ja.md)。
 - **版本号递增** — 本次 GitHub 更新将项目版本递增到 0.0.1.20；站点九语功能与数据与 0.0.1.19 保持一致。
-- **历史版本保留** — 0.0.1.19 的 HTML、Markdown 与 TSV 文件继续保留在仓库中。
+- **历史版本保留（当时）** — 0.0.1.19 的三册文件当时放入归档；后按 0.0.1.21 起的小版本保留规则清理，仅可在 Git 历史中查阅。
 
 <a id="whats-new-in-00119"></a>
 
 ## 0.0.1.19 更新
 
 - **版本号递增** — 本次 GitHub 更新将项目版本递增到 0.0.1.19；0.0.1.18 的九语功能与数据保持不变。
-- **历史版本保留** — 0.0.1.18 的 HTML、Markdown 与 TSV 文件继续保留在仓库中，便于回溯。
+- **历史版本保留（当时）** — 0.0.1.18 的三册文件当时保留用于回溯；后按 0.0.1.21 起的小版本保留规则清理，仅可在 Git 历史中查阅。
 
 <a id="whats-new-in-00118"></a>
 
@@ -202,15 +216,15 @@ film-stock-encyclopedia/
 - 在产状态、价格、包装与地区版本随时间和地区变化，购买前请以厂商或经销商最新信息为准。
 - 编者综合分（`[编]`）是根据所引文献归纳的定性评分，不是实验室实测数据。
 - 长尾译文为机器辅助完成并经过占位符泄漏与关键术语检查；核心 UI、标题、图例、统计与动态提示经过人工校对。原始引文在适当处保留原文标题。
-- 数据会随纠错更新；历史版本按版本号独立保存，不覆盖旧文件。
+- 数据会随纠错更新；旧小版本不保留在工作树中，历史版本可在 Git 提交历史中回溯。
 
 ## 参与纠错
 
-欢迎提交 Issue 指正。报告数据错误时，请注明分册、词条名、字段与来源 URL；包装照片有误时，请附上正确的图片来源。请勿上传没有授权分享的受版权保护图片，可以改为提供原图链接。
+欢迎提交 Issue 或 Pull Request 指正；详细流程见 [CONTRIBUTING.md](CONTRIBUTING.md)，安全问题请按 [SECURITY.md](SECURITY.md) 私下报告。报告数据错误时，请注明分册、词条名、字段与来源 URL；包装照片有误时，请附上正确的图片来源。请勿上传没有授权分享的受版权保护图片，可以改为提供原图链接。
 
 ## 许可与免责声明
 
-> **许可状态：** 本仓库未声明开源许可证。除引用内容外，原创整理文字、页面布局与代码供个人学习、检索与摄影研究使用；商业转载或再发布请联系作者。
+> **许可状态：** 根目录 [`LICENSE`](LICENSE) 为本项目原创内容声明“保留所有权利 / 个人使用许可”，并非 OSI 开源许可证。除引用内容外的原创整理文字、页面布局与代码，仅供个人学习、检索、摄影研究与非商业分享使用；商业转载、再发布或衍生数据库需事先获得作者许可。第三方素材的归属与移除方式见 [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md)。
 
 厂商名称、数据表、引文、外链页面及第三方包装照片版权归各自权利人所有，在此用于识别与说明；如权利人希望移除相关内容，请通过 Issue 联系。
 

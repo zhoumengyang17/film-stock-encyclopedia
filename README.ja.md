@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/"><img src="https://img.shields.io/badge/GitHub%20Pages-%E3%83%A9%E3%82%A4%E3%83%96%E7%89%88-b23a1c?style=flat-square" alt="オンライン版を開く"></a>
-  <a href="#whats-new-in-00121"><img src="https://img.shields.io/badge/version-0.0.1.21-2f5d50?style=flat-square" alt="バージョン 0.0.1.21"></a>
+  <a href="#whats-new-in-00122"><img src="https://img.shields.io/badge/version-0.0.1.22-2f5d50?style=flat-square" alt="バージョン 0.0.1.22"></a>
   <a href="#three-volumes"><img src="https://img.shields.io/badge/entries-410-87621f?style=flat-square" alt="収録 410 本"></a>
   <a href="#nine-languages"><img src="https://img.shields.io/badge/languages-9-5b4b8a?style=flat-square" alt="9 言語"></a>
   <a href="#quick-start"><img src="https://img.shields.io/badge/offline-single--file%20HTML-201c17?style=flat-square" alt="オフライン単一ファイル HTML"></a>
@@ -30,7 +30,7 @@
 
 ## 目次
 
-[3 つの分冊](#three-volumes) · [収録内容](#whats-inside) · [スクリーンショット](#screenshots) · [9 言語](#nine-languages) · [クイックスタート](#quick-start) · [AI Skill として使う](#use-as-an-ai-skill) · [リポジトリ構成](#repository-layout) · [0.0.1.21 の更新](#whats-new-in-00121) · [収録範囲とデータについて](#coverage-and-data-notes) · [ライセンスと免責事項](#license-and-disclaimer)
+[3 つの分冊](#three-volumes) · [収録内容](#whats-inside) · [スクリーンショット](#screenshots) · [9 言語](#nine-languages) · [クイックスタート](#quick-start) · [AI Skill として使う](#use-as-an-ai-skill) · [リポジトリ構成](#repository-layout) · [0.0.1.22 の更新](#whats-new-in-00122) · [収録範囲とデータについて](#coverage-and-data-notes) · [ライセンスと免責事項](#license-and-disclaimer)
 
 <a id="three-volumes"></a>
 
@@ -40,9 +40,9 @@
 
 | 分冊 | 収録数 | ブランド数 | 参考文献 | 実物パッケージ | 開く |
 | --- | ---: | ---: | ---: | ---: | --- |
-| **135 / 35 mm** | 269 | 38 | 325 | 199 / 269 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](135胶卷百科_0.0.1.21.md) · [TSV](135胶卷百科_0.0.1.21.tsv) |
-| **120 / 中判** | 105 | 30 | 341 | 91 / 105 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](120胶卷百科_0.0.1.21.md) · [TSV](120胶卷百科_0.0.1.21.tsv) |
-| **大判 / シート** | 36 | 14 | 341 | 29 / 36 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](大画幅胶卷百科_0.0.1.21.md) · [TSV](大画幅胶卷百科_0.0.1.21.tsv) |
+| **135 / 35 mm** | 269 | 38 | 325 | 199 / 269 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](135胶卷百科_0.0.1.22.md) · [TSV](135胶卷百科_0.0.1.22.tsv) |
+| **120 / 中判** | 105 | 30 | 341 | 91 / 105 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](120胶卷百科_0.0.1.22.md) · [TSV](120胶卷百科_0.0.1.22.tsv) |
+| **大判 / シート** | 36 | 14 | 341 | 29 / 36 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](大画幅胶卷百科_0.0.1.22.md) · [TSV](大画幅胶卷百科_0.0.1.22.tsv) |
 | **合計** | **410** | — | — | **319 / 410** | [分冊ポータル](index.html) |
 
 <a id="whats-inside"></a>
@@ -62,7 +62,7 @@
 
 ## スクリーンショット
 
-以下のスクリーンショットはすべて **0.0.1.21** ページの実撮影です。モックアップや生成画像は使用していません。
+以下のスクリーンショットはすべて **0.0.1.22** ページの実撮影です。モックアップや生成画像は使用していません。
 
 ### 9 言語
 
@@ -76,17 +76,17 @@
 
 ### 検索・絞り込み・閲覧
 
-[<img src="docs/assets/135-library.png" alt="ライトモードの 135 フィルム一覧。言語セレクター、検索バー、ブランドフィルター、現像フィルター、フィルムカード" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html)
+[<img src="docs/assets/135-library.png" alt="ライトモードの 135 フィルム一覧。言語セレクター、検索バー、ブランドフィルター、現像フィルター、フィルムカード" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html)
 
 ### ダークモードとテーマ切替
 
-[<img src="docs/assets/135-dark-mode.png" alt="ダークモードの 135 フィルム百科事典。言語セレクター、ライト／ダーク／自動のテーマ切替、メインタイトル" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html)
+[<img src="docs/assets/135-dark-mode.png" alt="ダークモードの 135 フィルム百科事典。言語セレクター、ライト／ダーク／自動のテーマ切替、メインタイトル" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html)
 
 ### 詳細ページの実物パッケージ写真
 
 | 135 / 35 mm<br>Kodak Portra 400 | 120 / 中判<br>Fujifilm Velvia 50 | 大判シートフィルム<br>Kodak Ektar 100 |
 | --- | --- | --- |
-| [<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 の 135 詳細ページ。実物の箱の写真、135 巻のバッジ、出典付き 18 項目のアーカイブ表" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="Fujifilm Velvia 50 の 120 詳細ページ。実物パッケージ" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="Kodak Ektar 100 の大判詳細ページ。実物パッケージ" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=26) |
+| [<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 の 135 詳細ページ。実物の箱の写真、135 巻のバッジ、出典付き 18 項目のアーカイブ表" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="Fujifilm Velvia 50 の 120 詳細ページ。実物パッケージ" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="Kodak Ektar 100 の大判詳細ページ。実物パッケージ" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=26) |
 
 <a id="nine-languages"></a>
 
@@ -151,15 +151,19 @@ python -m http.server 8000
 ```text
 film-stock-encyclopedia/
 ├── index.html                         # 分冊ポータル / GitHub Pages トップページ（9 言語）
-├── 135胶卷百科_0.0.1.21.html           # 135 分冊 — オフライン HTML（9 言語）
-├── 135胶卷百科_0.0.1.21.md             # 135 分冊 — Markdown（簡体字中国語）
-├── 135胶卷百科_0.0.1.21.tsv            # 135 分冊 — TSV（簡体字中国語）
-├── 120胶卷百科_0.0.1.21.html           # 120 分冊 — オフライン HTML（9 言語）
-├── 120胶卷百科_0.0.1.21.md             # 120 分冊 — Markdown（簡体字中国語）
-├── 120胶卷百科_0.0.1.21.tsv            # 120 分冊 — TSV（簡体字中国語）
-├── 大画幅胶卷百科_0.0.1.21.html         # 大判分冊 — オフライン HTML（9 言語）
-├── 大画幅胶卷百科_0.0.1.21.md           # 大判分冊 — Markdown（簡体字中国語）
-├── 大画幅胶卷百科_0.0.1.21.tsv          # 大判分冊 — TSV（簡体字中国語）
+├── 135胶卷百科_0.0.1.22.html           # 135 分冊 — オフライン HTML（9 言語）
+├── 135胶卷百科_0.0.1.22.md             # 135 分冊 — Markdown（簡体字中国語）
+├── 135胶卷百科_0.0.1.22.tsv            # 135 分冊 — TSV（簡体字中国語）
+├── 120胶卷百科_0.0.1.22.html           # 120 分冊 — オフライン HTML（9 言語）
+├── 120胶卷百科_0.0.1.22.md             # 120 分冊 — Markdown（簡体字中国語）
+├── 120胶卷百科_0.0.1.22.tsv            # 120 分冊 — TSV（簡体字中国語）
+├── 大画幅胶卷百科_0.0.1.22.html         # 大判分冊 — オフライン HTML（9 言語）
+├── 大画幅胶卷百科_0.0.1.22.md           # 大判分冊 — Markdown（簡体字中国語）
+├── 大画幅胶卷百科_0.0.1.22.tsv          # 大判分冊 — TSV（簡体字中国語）
+├── .github/                           # CI ワークフロー、Issue フォーム、PR テンプレート
+├── tests/                             # データ整合性・CLI・HTML・Skill パッケージの自動テスト
+├── scripts/                           # 保守スクリプト（Skill パッケージ zip の再生成）
+├── examples/                          # コピーして使えるクエリ例
 ├── docs/assets/                       # README で使用している UI の実撮影スクリーンショット
 ├── skill/
 │   ├── film-stock-encyclopedia/       # Agent Skill：SKILL.md + scripts + data + references + adapters + INSTALL.md
@@ -167,16 +171,26 @@ film-stock-encyclopedia/
 ├── README.md                          # 英語 README
 ├── README.zh-CN.md                    # 簡体字中国語 README
 ├── README.ja.md                       # 日本語 README（このファイル）
+├── LICENSE / THIRD-PARTY-NOTICES.md   # 個人利用ライセンスと第三者素材の表示
+├── CONTRIBUTING.md / CODE_OF_CONDUCT.md / SECURITY.md / CHANGELOG.md
 └── .nojekyll                          # Jekyll を使わずに GitHub Pages で配信
 ```
 
-リポジトリには現在の `0.0.1.21` 版のみを残しています。バージョン番号の 3 桁目をメジャー系列（例：`0.0.1`）、末尾をパッチ版とし、同じ系列の古いパッチ版は残しません。
+リポジトリには現在の `0.0.1.22` 版のみを残しています。バージョン番号の 3 桁目をメジャー系列（例：`0.0.1`）、末尾をパッチ版とし、同じ系列の古いパッチ版は残しません。
+
+<a id="whats-new-in-00122"></a>
+
+## 0.0.1.22 の更新
+
+- **リポジトリ全体の監査とバグ修正** — 135 分冊の業務用フィルム 2 項目が引用する欠落文献 5 件（`R401–R405`）を補完し、全 346 件の文献 URL を整理しました。またオフライン Skill の CLI を修正し、「阴天人像」「overcast portrait」「portrait film」など中日英のシーン質問で、空結果や「使用を避ける場面」による逆転が起きず適切な推薦が返るようにしました。
+- **公開向けの標準構成** — `LICENSE`、`THIRD-PARTY-NOTICES.md`、`CONTRIBUTING.md`、`CODE_OF_CONDUCT.md`、`SECURITY.md`、`CHANGELOG.md`、Issue / PR テンプレート、GitHub Actions CI、自動テスト、サンプル、`.gitignore` を追加しました。
+- **最新パッチ版のみを保持** — リポジトリ直下は `0.0.1.22` 版のみです。旧 `0.0.1.21` ファイルはパッチ保持規則に従って削除し、Git 履歴から参照できます。
 
 <a id="whats-new-in-00121"></a>
 
 ## 0.0.1.21 の更新
 
-- **最新のパッチ版のみを保持** — リポジトリには現在の 0.0.1.21 版だけを残し、旧パッチ版（0.0.1.18〜0.0.1.20）と以前の 0.0.0 プレビュー版は削除しました。
+- **最新のパッチ版のみを保持** — この更新では 0.0.1.21 版のみを残し、旧パッチ版（0.0.1.18〜0.0.1.20）と以前の 0.0.0 プレビュー版を削除しました。
 - **バージョン規則** — 3 桁目をメジャー系列（例：`0.0.1`）、末尾をパッチ版とし、パッチ更新時は旧ファイルを累積せず最新版のみを残します。
 - **日本語 README** — [`README.ja.md`](README.ja.md) は English・简体中文 と並んで引き続き利用できます。
 
@@ -186,14 +200,14 @@ film-stock-encyclopedia/
 
 - **日本語 README を追加** — GitHub のリポジトリページで、English と简体中文 に加えて日本語でも読めるようになりました：[README.ja.md](README.ja.md)。
 - **パッチバージョン更新** — 今回の GitHub 更新に合わせてバージョンを 0.0.1.20 に更新しました。サイトの 9 言語機能とデータは 0.0.1.19 から変更ありません。
-- **履歴を保持** — 0.0.1.19 の HTML・Markdown・TSV 版はバージョン付きアーカイブとしてそのまま残しています。
+- **履歴を保持（当時）** — 0.0.1.19 の各版は当時アーカイブに残しましたが、0.0.1.21 以降のパッチ保持規則で作業ツリーから削除し、現在は Git 履歴にのみ残っています。
 
 <a id="whats-new-in-00119"></a>
 
 ## 0.0.1.19 の更新
 
 - **パッチバージョン更新** — 今回の GitHub 更新に合わせてプロジェクトのバージョンを 0.0.1.19 に更新しました。0.0.1.18 の 9 言語機能はそのままです。
-- **履歴を保持** — 0.0.1.18 の HTML・Markdown・TSV 版も新しい 0.0.1.19 ファイルと並んで利用できます。
+- **履歴を保持（当時）** — 0.0.1.18 の各版も当時は 0.0.1.19 と並んで利用できましたが、0.0.1.21 以降のパッチ保持規則で削除し、現在は Git 履歴にのみ残っています。
 
 <a id="whats-new-in-00118"></a>
 
@@ -216,17 +230,17 @@ film-stock-encyclopedia/
 - 在庫、価格、パッケージ、生産状況は地域と時期によって異なります。購入前にメーカーまたは販売店で確認してください。
 - 編集スコア（`[编]`）は出典に基づく定性的な要約であり、実験室での測定値ではありません。
 - ロングテールの翻訳は機械翻訳を併用し、文字化けや重要用語を確認しています。主要な UI、見出し、凡例、統計、動的プロンプトは人手で調整しています。出典の引用は適切な場合、原題のまま残しています。
-- 数値は訂正に伴い変わる場合があります。バージョン付きファイルは個別に保管し、上書きしません。
+- 数値は訂正に伴い変わる場合があります。旧パッチ版は作業ツリーに残さず、Git のコミット履歴から参照できます。
 
 ## コントリビューションと訂正
 
-Issues と出典付きの訂正を歓迎します。データの誤りを報告する場合は、分冊名、項目名、フィールド、出典 URL を添えてください。パッケージ写真の誤りについては、正しい画像の出典を添えてください。共有許諾のない著作権画像はアップロードせず、出典へのリンクを記載してください。
+Issues と出典付きの訂正を歓迎します。手順は [CONTRIBUTING.md](CONTRIBUTING.md)、脆弱性の非公開報告は [SECURITY.md](SECURITY.md) を参照してください。データの誤りを報告する場合は、分冊名、項目名、フィールド、出典 URL を添えてください。パッケージ写真の誤りについては、正しい画像の出典を添えてください。共有許諾のない著作権画像はアップロードせず、出典へのリンクを記載してください。
 
 <a id="license-and-disclaimer"></a>
 
 ## ライセンスと免責事項
 
-> **ライセンスの状態：** オープンソースライセンスは明示されていません。独自の編集テキスト、ページレイアウト、コードは個人の学習・参考・写真研究のために共有しています。商用の再公開については事前に作者へご連絡ください。
+> **ライセンスの状態：** リポジトリ直下の [`LICENSE`](LICENSE) に、独自コンテンツは「全権利留保・個人利用ライセンス」（OSI オープンソースライセンスではありません）であることを明記しています。引用部分を除く独自の編集テキスト、ページレイアウト、コードは、個人の学習・検索・写真研究・非商用共有のために提供され、商用の再公開や派生データベースの作成には事前の許諾が必要です。第三者素材の帰属と削除依頼は [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) を参照してください。
 
 メーカー名、データシート、引用文、リンク先ページ、第三者のパッケージ写真は、それぞれの権利者の財産であり、識別と解説のために掲載しています。権利者で削除をご希望の場合は、Issue を作成してください。
 

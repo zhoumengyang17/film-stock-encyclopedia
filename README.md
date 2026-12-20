@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/"><img src="https://img.shields.io/badge/GitHub%20Pages-open%20live-b23a1c?style=flat-square" alt="Open the live encyclopedia"></a>
-  <a href="#whats-new-in-00121"><img src="https://img.shields.io/badge/version-0.0.1.21-2f5d50?style=flat-square" alt="Version 0.0.1.21"></a>
+  <a href="#whats-new-in-00122"><img src="https://img.shields.io/badge/version-0.0.1.22-2f5d50?style=flat-square" alt="Version 0.0.1.22"></a>
   <a href="#the-three-volumes"><img src="https://img.shields.io/badge/entries-410-87621f?style=flat-square" alt="410 entries"></a>
   <a href="#nine-languages"><img src="https://img.shields.io/badge/languages-9-5b4b8a?style=flat-square" alt="Nine languages"></a>
   <a href="#quick-start"><img src="https://img.shields.io/badge/offline-single--file%20HTML-201c17?style=flat-square" alt="Offline single-file HTML"></a>
@@ -30,7 +30,7 @@
 
 ## Contents
 
-[The three volumes](#the-three-volumes) · [What's inside](#whats-inside) · [Screenshots](#screenshots) · [Nine languages](#nine-languages) · [Quick start](#quick-start) · [Use as an AI Skill](#use-as-an-ai-skill) · [Repository layout](#repository-layout) · [What's new in 0.0.1.21](#whats-new-in-00121) · [Coverage and data notes](#coverage-and-data-notes) · [License and disclaimer](#license-and-disclaimer)
+[The three volumes](#the-three-volumes) · [What's inside](#whats-inside) · [Screenshots](#screenshots) · [Nine languages](#nine-languages) · [Quick start](#quick-start) · [Use as an AI Skill](#use-as-an-ai-skill) · [Repository layout](#repository-layout) · [What's new in 0.0.1.22](#whats-new-in-00122) · [Coverage and data notes](#coverage-and-data-notes) · [License and disclaimer](#license-and-disclaimer)
 
 ## The three volumes
 
@@ -38,9 +38,9 @@ Each volume is a self-contained encyclopedia with its own offline HTML file, Mar
 
 | Volume | Entries | Brands | References | Real packaging | Open |
 | --- | ---: | ---: | ---: | ---: | --- |
-| **135 / 35 mm** | 269 | 38 | 325 | 199 / 269 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](135胶卷百科_0.0.1.21.md) · [TSV](135胶卷百科_0.0.1.21.tsv) |
-| **120 / medium format** | 105 | 30 | 341 | 91 / 105 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](120胶卷百科_0.0.1.21.md) · [TSV](120胶卷百科_0.0.1.21.tsv) |
-| **Large format / sheet** | 36 | 14 | 341 | 29 / 36 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html) · [Markdown](大画幅胶卷百科_0.0.1.21.md) · [TSV](大画幅胶卷百科_0.0.1.21.tsv) |
+| **135 / 35 mm** | 269 | 38 | 325 | 199 / 269 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](135胶卷百科_0.0.1.22.md) · [TSV](135胶卷百科_0.0.1.22.tsv) |
+| **120 / medium format** | 105 | 30 | 341 | 91 / 105 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](120胶卷百科_0.0.1.22.md) · [TSV](120胶卷百科_0.0.1.22.tsv) |
+| **Large format / sheet** | 36 | 14 | 341 | 29 / 36 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](大画幅胶卷百科_0.0.1.22.md) · [TSV](大画幅胶卷百科_0.0.1.22.tsv) |
 | **Total** | **410** | — | — | **319 / 410** | [Volume portal](index.html) |
 
 ## What's inside
@@ -56,7 +56,7 @@ Each volume is a self-contained encyclopedia with its own offline HTML file, Mar
 
 ## Screenshots
 
-All screenshots below are real captures of the **0.0.1.21** pages — no mockups or generated placeholder images.
+All screenshots below are real captures of the **0.0.1.22** pages — no mockups or generated placeholder images.
 
 ### Nine languages
 
@@ -70,17 +70,17 @@ Each volume translates its hero, stats, filters, entries and detail dialogs. Lef
 
 ### Search, filter and browse
 
-[<img src="docs/assets/135-library.png" alt="135 film library in light mode with language selector, search bar, brand filter, process filters and film stock cards" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html)
+[<img src="docs/assets/135-library.png" alt="135 film library in light mode with language selector, search bar, brand filter, process filters and film stock cards" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html)
 
 ### Dark mode with theme switch
 
-[<img src="docs/assets/135-dark-mode.png" alt="135 Film Encyclopedia in dark mode showing the language selector, light / dark / auto theme switch and the main title" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html)
+[<img src="docs/assets/135-dark-mode.png" alt="135 Film Encyclopedia in dark mode showing the language selector, light / dark / auto theme switch and the main title" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html)
 
 ### Real packaging photographs on detail pages
 
 | 135 / 35 mm<br>Kodak Portra 400 | 120 / medium format<br>Fujifilm Velvia 50 | Large-format sheet film<br>Kodak Ektar 100 |
 | --- | --- | --- |
-| [<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 135 entry with a real box photograph, a 135 卷片 badge and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="Fujifilm Velvia 50 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="Kodak Ektar 100 large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.21.html#film=26) |
+| [<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 135 entry with a real box photograph, a 135 卷片 badge and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="Fujifilm Velvia 50 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="Kodak Ektar 100 large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=26) |
 
 <a id="nine-languages"></a>
 
@@ -139,15 +139,19 @@ The skill answers with a short spoken conclusion first, then detailed parameters
 ```text
 film-stock-encyclopedia/
 ├── index.html                         # Volume portal / GitHub Pages landing page (nine languages)
-├── 135胶卷百科_0.0.1.21.html           # 135 volume — offline HTML (nine languages)
-├── 135胶卷百科_0.0.1.21.md             # 135 volume — Markdown (Simplified Chinese)
-├── 135胶卷百科_0.0.1.21.tsv            # 135 volume — TSV (Simplified Chinese)
-├── 120胶卷百科_0.0.1.21.html           # 120 volume — offline HTML (nine languages)
-├── 120胶卷百科_0.0.1.21.md             # 120 volume — Markdown (Simplified Chinese)
-├── 120胶卷百科_0.0.1.21.tsv            # 120 volume — TSV (Simplified Chinese)
-├── 大画幅胶卷百科_0.0.1.21.html         # Large-format volume — offline HTML (nine languages)
-├── 大画幅胶卷百科_0.0.1.21.md           # Large-format volume — Markdown (Simplified Chinese)
-├── 大画幅胶卷百科_0.0.1.21.tsv          # Large-format volume — TSV (Simplified Chinese)
+├── 135胶卷百科_0.0.1.22.html           # 135 volume — offline HTML (nine languages)
+├── 135胶卷百科_0.0.1.22.md             # 135 volume — Markdown (Simplified Chinese)
+├── 135胶卷百科_0.0.1.22.tsv            # 135 volume — TSV (Simplified Chinese)
+├── 120胶卷百科_0.0.1.22.html           # 120 volume — offline HTML (nine languages)
+├── 120胶卷百科_0.0.1.22.md             # 120 volume — Markdown (Simplified Chinese)
+├── 120胶卷百科_0.0.1.22.tsv            # 120 volume — TSV (Simplified Chinese)
+├── 大画幅胶卷百科_0.0.1.22.html         # Large-format volume — offline HTML (nine languages)
+├── 大画幅胶卷百科_0.0.1.22.md           # Large-format volume — Markdown (Simplified Chinese)
+├── 大画幅胶卷百科_0.0.1.22.tsv          # Large-format volume — TSV (Simplified Chinese)
+├── .github/                           # CI workflow, issue forms and PR template
+├── tests/                             # Automated data, CLI, HTML and skill-package checks
+├── scripts/                           # Maintenance scripts (rebuild the skill package zip)
+├── examples/                          # Copy-paste query examples
 ├── docs/assets/                       # Real UI screenshots used in the READMEs
 ├── skill/
 │   ├── film-stock-encyclopedia/       # Agent Skill: SKILL.md + scripts + data + references + adapters + INSTALL.md
@@ -155,16 +159,26 @@ film-stock-encyclopedia/
 ├── README.md                          # English README (this file)
 ├── README.zh-CN.md                    # 简体中文 README
 ├── README.ja.md                       # 日本語 README
+├── LICENSE / THIRD-PARTY-NOTICES.md   # Personal-use license and third-party attribution
+├── CONTRIBUTING.md / CODE_OF_CONDUCT.md / SECURITY.md / CHANGELOG.md
 └── .nojekyll                          # Serve files on GitHub Pages without Jekyll
 ```
 
-Only the current `0.0.1.21` editions are kept in the repository. The third number marks the major line (for example `0.0.1`) and the last number is the patch version; within a major line, only the newest patch is kept.
+Only the current `0.0.1.22` editions are kept in the repository. The third number marks the major line (for example `0.0.1`) and the last number is the patch version; within a major line, only the newest patch is kept.
+
+<a id="whats-new-in-00122"></a>
+
+## What's new in 0.0.1.22
+
+- **Repository audit and bug fixes** — restored the five missing 135-volume citations (`R401–R405`, cited by the two Fujicolor Industrial business-roll entries), cleaned all 346 reference URL fields, and fixed the offline skill CLI so Chinese and English scene queries such as `阴天人像`, `overcast portrait` and `portrait film` return relevant recommendations instead of empty or inverted results.
+- **Publishing baseline** — added `LICENSE`, `THIRD-PARTY-NOTICES.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CHANGELOG.md`, issue/PR templates, GitHub Actions CI, automated tests, examples and `.gitignore`.
+- **Only the latest patch is kept** — repository root now contains only the `0.0.1.22` editions; the previous `0.0.1.21` files were removed under the patch-retention rule and remain available in Git history.
 
 <a id="whats-new-in-00121"></a>
 
 ## What's new in 0.0.1.21
 
-- **Only the latest patch is kept** — the repository now contains just the current 0.0.1.21 editions; older patch editions (0.0.1.18–0.0.1.20) and earlier 0.0.0 preview builds have been removed.
+- **Only the latest patch is kept** — at that release the repository kept just the 0.0.1.21 editions and removed older patch editions (0.0.1.18–0.0.1.20) and earlier 0.0.0 preview builds.
 - **Versioning rule** — the third number is the major line (for example `0.0.1`); the last number is the patch version. Patch releases replace the current file set instead of accumulating old copies.
 - **Japanese README** — [`README.ja.md`](README.ja.md) remains available alongside English and Simplified Chinese.
 
@@ -174,14 +188,14 @@ Only the current `0.0.1.21` editions are kept in the repository. The third numbe
 
 - **Japanese README** — GitHub's repository page now offers a Japanese guide alongside English and Simplified Chinese: [README.ja.md](README.ja.md).
 - **Patch version bump** — bumps the project version to 0.0.1.20 for this GitHub update; the nine-language site and data are unchanged from 0.0.1.19.
-- **Archived history preserved** — the 0.0.1.19 HTML, Markdown and TSV editions remain available as versioned archives.
+- **Archived history preserved (at the time)** — the 0.0.1.19 editions were later deleted from the working tree under the 0.0.1.21 patch-retention rule and remain available in Git history.
 
 <a id="whats-new-in-00119"></a>
 
 ## What's new in 0.0.1.19
 
 - **Patch version bump** — increments the project version to 0.0.1.19 for this GitHub update; the nine-language feature set from 0.0.1.18 is unchanged.
-- **Archived history preserved** — the 0.0.1.18 HTML, Markdown and TSV editions remain available alongside the new 0.0.1.19 files.
+- **Archived history preserved (at the time)** — the 0.0.1.18 editions were later deleted from the working tree under the 0.0.1.21 patch-retention rule and remain available in Git history.
 
 <a id="whats-new-in-00118"></a>
 
@@ -202,15 +216,15 @@ Only the current `0.0.1.21` editions are kept in the repository. The third numbe
 - Availability, prices, packaging and production status vary by region and date. Verify with the manufacturer or dealer before buying.
 - Editorial scores (`[编]`) are qualitative summaries derived from the cited sources, not laboratory measurements.
 - Long-tail translations are machine-assisted and checked for leakage and key terminology; the core UI, headings, legends, statistics and dynamic prompts are hand-curated. Source citations keep their original titles where appropriate.
-- Figures can change as corrections arrive; versioned files are kept separate and never overwritten in place.
+- Figures can change as corrections arrive; old patch editions are removed from the working tree and remain available in Git history.
 
 ## Contributing and corrections
 
-Issues and sourced corrections are welcome. When reporting a data error, please include the volume, entry name, field and a source URL. For a wrong packaging photo, include the corrected image source. Please do not upload copyrighted images you do not have permission to share — link to the source instead.
+Issues and sourced corrections are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and [SECURITY.md](SECURITY.md) for private vulnerability reports. When reporting a data error, please include the volume, entry name, field and a source URL. For a wrong packaging photo, include the corrected image source. Please do not upload copyrighted images you do not have permission to share — link to the source instead.
 
 ## License and disclaimer
 
-> **License status:** no open-source license is declared. Original editorial text, page layout and code are shared for personal study, reference and photographic research; contact the author before commercial republication.
+> **License status:** see [`LICENSE`](LICENSE). Original editorial text, page layout and code are released under a proprietary personal-use license (all rights reserved): free for personal study, reference, photographic research and non-commercial sharing; commercial republication or derivative databases require prior permission. Third-party material is excluded and covered in [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
 
 Manufacturer names, datasheets, quoted text, linked pages and third-party packaging photos remain the property of their respective owners and appear for identification and commentary. If you are a rights holder and would like something removed, please open an Issue.
 

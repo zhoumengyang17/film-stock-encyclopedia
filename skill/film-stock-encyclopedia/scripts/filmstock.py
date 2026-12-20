@@ -77,11 +77,26 @@ SYN_RULES = [
     (r"\btrix\b", " tri-x "),
     (r"\btmax\b", " t-max "),
     (r"\bpro400h\b", " pro 400h "),
+    # English natural-language scene / type words → Chinese data vocabulary.
+    (r"\bblack[\s-]+and[\s-]+white\b|\bb\s*&\s*w\b|\bmonochrome\b", " 黑白 "),
+    (r"\bcolou?r[\s-]+negative\b", " 彩色负片 "),
+    (r"\bslide\s+film\b|\btransparency\b|\breversal\s+film\b|\bslide\b", " 反转片 "),
+    (r"\bportrait(?:s)?\b", " 人像 "),
+    (r"\bovercast\b|\bcloudy\b", " 阴天 "),
+    (r"\bnight(?:time)?\b|\blow[\s-]+light\b", " 夜景 "),
+    (r"\blandscape(?:s)?\b|\bscenery\b", " 风光 "),
+    (r"\bstreet(?:\s+photography)?\b", " 扫街 "),
+    (r"\bindoor(?:s)?\b", " 室内 "),
+    (r"\bsunset\b|\bdusk\b", " 日落 "),
+    (r"\bcheap\b|\bbudget\b|\baffordable\b", " 便宜 "),
+    (r"\bstudent(?:s)?\b", " 学生 "),
+    (r"\btravel\b|\btrip\b", " 旅行 "),
+    (r"黄昏|傍晚", " 日落 "),
 ]
 SYN_RE = [(re.compile(p, re.I), r) for p, r in SYN_RULES]
 
 STOP = set("""推荐 选择 哪款 哪个 什么 怎么 怎么样 如何 适合 用于 拍摄 拍 胶卷 胶片 的 和 与 还是 对比 比较 区别 我想 想买 买 用 哪 有 吗 呢 啊 款 一个 一些 可以 能 请 帮我 查 一下 介绍 讲 讲讲 说说 一点 关于 这款 那款 这个 那个 我 你 他 它 是 不 在 里 中 推荐一下
-the a an for of to film stock recommend best vs compare which is what how and or with for in on about please tell me show""".split())
+the a an for of to film stock recommend best vs compare which is what how and or with in on about please tell me show photography photo photos picture pictures shoot shooting cheap budget""".split())
 
 
 def syn_text(s):
@@ -89,6 +104,41 @@ def syn_text(s):
     for rx, repl in SYN_RE:
         s = rx.sub(repl, s)
     return s
+
+
+CJK_TERMS = sorted([
+    "彩色反转片", "黑白反转片", "彩色负片", "黑白负片", "电影卷", "反转片", "负片",
+    "阴天", "人像", "夜景", "弱光", "低光", "风光", "扫街", "街拍", "旅行", "日常",
+    "晴天", "室内", "日落", "逆光", "商业", "学生", "便宜", "性价比", "纪实", "婚礼",
+    "写真", "建筑", "食物", "微距", "闪光灯", "户外", "雨天", "雪景", "高反差", "低反差",
+    "黑白", "自冲", "显影", "定影", "冲洗", "扫描", "推拉", "迫冲", "测光", "曝光",
+    "倒易律", "长曝光", "装卷", "皮腔", "补偿", "安检", "术语", "指南", "入门",
+    "专业", "颗粒", "宽容度", "反差", "色调", "肤色", "锐度", "业务卷", "颜色",
+], key=len, reverse=True)
+
+
+def split_cjk_terms(t):
+    """Longest-match split of a concatenated Chinese query into known terms.
+
+    Chinese has no spaces; queries such as "阴天人像" or "拍人像用什么" need to
+    yield "阴天" + "人像" rather than arbitrary bigrams (which would create
+    accidental matches like "天人" across "晴天" + "人像").
+    """
+    found = []
+    i = 0
+    while i < len(t):
+        hit = None
+        for w in CJK_TERMS:
+            if t.startswith(w, i):
+                hit = w
+                break
+        if hit:
+            if hit not in STOP:
+                found.append(hit)
+            i += len(hit)
+        else:
+            i += 1
+    return found
 
 
 def tokenize(s):
@@ -102,7 +152,11 @@ def tokenize(s):
             # keep single-char technical words barely useful; drop pure particles
             if t in "的了吗呢啊和与是我你他它在有为用拍":
                 continue
-        out.append(t)
+        if re.fullmatch(r"[\u4e00-\u9fff]{3,}", t):
+            terms = split_cjk_terms(t)
+            out.extend(terms if terms else [t])
+        else:
+            out.append(t)
     # unique preserving order
     seen = set(); res = []
     for t in out:
@@ -131,7 +185,9 @@ def prepare(f):
         "brand": norm(f.get("brand")),
         "type": norm(f.get("type")),
         "process": norm(f.get("process") + " " + f.get("process_bucket", "")),
-        "tag": norm(" ".join(str(f.get(k) or "") for k in ("tagline", "best_for", "avoid", "tone", "skin_tone", "grain", "contrast", "latitude", "sharpness", "reciprocity"))),
+        "scene": norm(" ".join(str(f.get(k) or "") for k in ("tagline", "best_for"))),
+        "avoid": norm(f.get("avoid")),
+        "tag": norm(" ".join(str(f.get(k) or "") for k in ("tagline", "best_for", "tone", "skin_tone", "grain", "contrast", "latitude", "sharpness", "reciprocity"))),
         "summary": norm(" ".join(str(f.get(k) or "") for k in ("summary", "characteristics", "background", "exposure", "metering", "push_pull", "alternatives", "related", "faq"))),
         "all": film_blob(f, ("brand", "name_zh", "name_en", "aliases", "type", "process", "iso", "ei", "year", "launch", "status", "origin", "formats", "formats_original", "format_spec", "tagline", "summary", "best_for", "avoid", "tone", "skin_tone", "grain", "contrast", "latitude", "sharpness", "reciprocity", "push_pull", "alternatives", "related", "official_positioning", "format_notes")),
     }
@@ -216,15 +272,22 @@ def score_film(f, query):
             hit = max(hit, 14)
         if tn in s["type"] or tn in s["process"]:
             hit = max(hit, 10)
+        if tn in s["scene"]:
+            hit = max(hit, 14)
         if tn in s["tag"]:
             hit = max(hit, 8)
         if tn in s["summary"]:
             hit = max(hit, 4)
-        if tn in s["all"]:
-            hit = max(hit, 1)
         if hit:
             matched += 1
             score += hit
+        elif tn in s["avoid"]:
+            # A film that warns "avoid overcast days" must not rank higher for
+            # an overcast-scene query merely because the warning contains "阴天".
+            score -= 10
+        elif tn in s["all"]:
+            matched += 1
+            score += 1
     # Brand + ISO shorthand (e.g. “富士100”, “Fuji 100 彩色”) should surface the namesake color-negative stocks first.
     if imp_type is None and mentioned:
         nums = [t for t in toks if t.isdigit()]

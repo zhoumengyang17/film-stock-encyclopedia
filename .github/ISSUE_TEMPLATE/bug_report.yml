@@ -1,0 +1,58 @@
+name: Bug report
+description: Report a rendering, search, offline, language, or CLI bug
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for reporting a bug. Please do not include private personal data or copyrighted images you cannot share."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Portal index.html
+        - 135 volume
+        - 120 volume
+        - Large-format volume
+        - AI Skill / CLI
+        - README or repository files
+        - GitHub Pages
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Interface language
+      description: "For example: zh-CN, zh-HK, zh-TW, ja, en, fr, es, ru, ar"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you click or run? Include the exact CLI command if applicable.
+      placeholder: "1. Open ...
+2. Switch language to ...
+3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser / OS / version
+      placeholder: "Chrome 131 on Windows 11; or Python 3.13 on Windows"
+    validations:
+      required: false
