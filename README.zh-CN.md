@@ -7,7 +7,7 @@
 **简体中文** | [English](README.md)
 
 [![在线浏览](https://img.shields.io/badge/GitHub%20Pages-live-b23a1c?style=flat-square)](https://zhoumengyang17.github.io/film-stock-encyclopedia/)
-![版本](https://img.shields.io/badge/version-0.0.0.17-2f5d50?style=flat-square)
+![版本](https://img.shields.io/badge/version-0.0.0.18-2f5d50?style=flat-square)
 ![词条](https://img.shields.io/badge/entries-410-87621f?style=flat-square)
 ![离线](https://img.shields.io/badge/offline-single--file%20HTML-201c17?style=flat-square)
 
@@ -21,15 +21,15 @@
 
 ### 检索、筛选与对比
 
-[<img src="docs/assets/135-library.png" alt="135 胶卷库：搜索框、品牌筛选、工艺筛选与胶卷卡片" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html)
+[<img src="docs/assets/135-library.png" alt="135 胶卷库：搜索框、品牌筛选、工艺筛选与胶卷卡片" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
 
 ### 真实外包装，而不是占位渲染
 
-[<img src="docs/assets/135-detail-packaging.png" alt="柯达 Portra 400 详情页：真实外包装照片，以及带引用的 18 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html)
+[<img src="docs/assets/135-detail-packaging.png" alt="柯达 Portra 400 详情页：真实外包装照片，以及带引用的 18 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
 
 | 120 中画幅 | 大画幅页片 |
 | --- | --- |
-| [<img src="docs/assets/120-detail.png" alt="富士 Velvia 50 120 词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) | [<img src="docs/assets/large-format-detail.png" alt="柯达 Ektar 100 大画幅词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) |
+| [<img src="docs/assets/120-detail.png" alt="富士 Velvia 50 120 词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) | [<img src="docs/assets/large-format-detail.png" alt="柯达 Ektar 100 大画幅词条详情与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) |
 
 <details>
 <summary>深色模式预览</summary>
@@ -43,9 +43,9 @@
 
 | 分册 | 词条 | 品牌 | 参考文献 | 真实外包装 | 入口 |
 | --- | ---: | ---: | ---: | ---: | --- |
-| **135 全画幅** | 269 | 38 | 325 | 199 / 269 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) · [Markdown](135胶卷百科_0.0.0.17.md) · [TSV](135胶卷百科_0.0.0.17.tsv) |
-| **120 中画幅** | 105 | 30 | 341 | 91 / 105 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) · [Markdown](120胶卷百科_0.0.0.17.md) · [TSV](120胶卷百科_0.0.0.17.tsv) |
-| **大画幅页片** | 36 | 14 | 341 | 29 / 36 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) · [Markdown](大画幅胶卷百科_0.0.0.17.md) · [TSV](大画幅胶卷百科_0.0.0.17.tsv) |
+| **135 全画幅** | 269 | 38 | 325 | 199 / 269 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) · [Markdown](135胶卷百科_0.0.0.18.md) · [TSV](135胶卷百科_0.0.0.18.tsv) |
+| **120 中画幅** | 105 | 30 | 341 | 91 / 105 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) · [Markdown](120胶卷百科_0.0.0.18.md) · [TSV](120胶卷百科_0.0.0.18.tsv) |
+| **大画幅页片** | 36 | 14 | 341 | 29 / 36 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) · [Markdown](大画幅胶卷百科_0.0.0.18.md) · [TSV](大画幅胶卷百科_0.0.0.18.tsv) |
 | **合计** | **410** | — | — | **319 / 410** | [三册导航页](index.html) |
 
 ## 包含什么
@@ -79,27 +79,27 @@ python -m http.server 8000
 ```text
 film-stock-encyclopedia/
 ├── index.html                         # 三册导航页 / GitHub Pages 首页
-├── 135胶卷百科_0.0.0.17.html           # 135 册 — 离线 HTML
-├── 135胶卷百科_0.0.0.17.md             # 135 册 — Markdown
-├── 135胶卷百科_0.0.0.17.tsv            # 135 册 — TSV
-├── 120胶卷百科_0.0.0.17.html           # 120 册 — 离线 HTML
-├── 120胶卷百科_0.0.0.17.md             # 120 册 — Markdown
-├── 120胶卷百科_0.0.0.17.tsv            # 120 册 — TSV
-├── 大画幅胶卷百科_0.0.0.17.html         # 大画幅册 — 离线 HTML
-├── 大画幅胶卷百科_0.0.0.17.md           # 大画幅册 — Markdown
-├── 大画幅胶卷百科_0.0.0.17.tsv          # 大画幅册 — TSV
+├── 135胶卷百科_0.0.0.18.html           # 135 册 — 离线 HTML
+├── 135胶卷百科_0.0.0.18.md             # 135 册 — Markdown
+├── 135胶卷百科_0.0.0.18.tsv            # 135 册 — TSV
+├── 120胶卷百科_0.0.0.18.html           # 120 册 — 离线 HTML
+├── 120胶卷百科_0.0.0.18.md             # 120 册 — Markdown
+├── 120胶卷百科_0.0.0.18.tsv            # 120 册 — TSV
+├── 大画幅胶卷百科_0.0.0.18.html         # 大画幅册 — 离线 HTML
+├── 大画幅胶卷百科_0.0.0.18.md           # 大画幅册 — Markdown
+├── 大画幅胶卷百科_0.0.0.18.tsv          # 大画幅册 — TSV
 ├── docs/assets/                       # README 使用的真实界面截图
 ├── README.md                          # English README
 ├── README.zh-CN.md                    # 简体中文 README（本文件）
 └── .nojekyll                          # GitHub Pages 原样发布文件
 ```
 
-## 0.0.0.17 更新
+## 0.0.0.18 更新
 
-- **真实包装** — 135 册详情页改用真实外包装实拍，替换此前的 CSS 渲染盒；199 / 269 款已配实拍图。
-- **业务卷补录** — 135 册新增日本国内业务卷 Fujicolor Industrial 100 / 400，按品牌顺序归入 Fujifilm 的 No.091 与 No.093。
-- **一致重建** — 重排全部编号与 38 个品牌索引，修复 267 款底册遗留的统计概览、参考文献与导出顺序问题，HTML / Markdown / TSV 三端一致。
-- **全量审计** — 字段完整性、统计重算、引用完整性、品牌映射、HTML / Markdown / TSV 顺序、TSV 列数与内嵌图片解码全部通过；无头浏览器检查覆盖搜索、筛选、引用弹窗、计算器、主题切换、响应式布局与 reduced-motion。
+- **补齐 135 画幅徽章** — 135 册详情页顶部与列表卡片统一补上「135 卷片」徽章，与 120 册「120 卷片」、大画幅册「大画幅页片」保持一致。
+- **沿用 0.0.0.17 — 真实包装** — 135 册详情页使用真实外包装实拍，替换此前的 CSS 渲染盒；199 / 269 款已配实拍图。
+- **沿用 0.0.0.17 — 业务卷补录** — 135 册新增日本国内业务卷 Fujicolor Industrial 100 / 400，按品牌顺序归入 Fujifilm 的 No.091 与 No.093。
+- **沿用 0.0.0.17 — 一致重建** — 重排全部编号与 38 个品牌索引，修复 267 款底册遗留的统计概览、参考文献与导出顺序问题，HTML / Markdown / TSV 三端一致。
 
 ## 收录口径与数据说明
 

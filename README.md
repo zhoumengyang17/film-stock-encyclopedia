@@ -7,7 +7,7 @@
 **English** | [简体中文](README.zh-CN.md)
 
 [![Live site](https://img.shields.io/badge/GitHub%20Pages-live-b23a1c?style=flat-square)](https://zhoumengyang17.github.io/film-stock-encyclopedia/)
-[![Version](https://img.shields.io/badge/version-0.0.0.17-2f5d50?style=flat-square)](#whats-new-in-00017)
+[![Version](https://img.shields.io/badge/version-0.0.0.18-2f5d50?style=flat-square)](#whats-new-in-00018)
 [![Entries](https://img.shields.io/badge/entries-410-87621f?style=flat-square)](#the-three-volumes)
 [![Offline](https://img.shields.io/badge/offline-single--file%20HTML-201c17?style=flat-square)](#quick-start)
 
@@ -21,15 +21,15 @@ A curated, offline-first reference for **135, 120 and large-format photographic 
 
 ### Search, filter and compare
 
-[<img src="docs/assets/135-library.png" alt="135 film library with search bar, brand filter, process filters and film stock cards" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html)
+[<img src="docs/assets/135-library.png" alt="135 film library with search bar, brand filter, process filters and film stock cards" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
 
 ### Real packaging, not placeholder renders
 
-[<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 entry with a real box photograph and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html)
+[<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 entry with a real box photograph and a cited 18-field archive table" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html)
 
 | 120 medium format | Large-format sheet film |
 | --- | --- |
-| [<img src="docs/assets/120-detail.png" alt="Fujifilm Velvia 50 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) | [<img src="docs/assets/large-format-detail.png" alt="Kodak Ektar 100 large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) |
+| [<img src="docs/assets/120-detail.png" alt="Fujifilm Velvia 50 120 entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) | [<img src="docs/assets/large-format-detail.png" alt="Kodak Ektar 100 large-format entry with real packaging" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) |
 
 <details>
 <summary>Dark mode preview</summary>
@@ -43,9 +43,9 @@ Each volume is a self-contained encyclopedia with its own offline HTML file, Mar
 
 | Volume | Entries | Brands | References | Real packaging | Open |
 | --- | ---: | ---: | ---: | ---: | --- |
-| **135 / 35 mm** | 269 | 38 | 325 | 199 / 269 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) · [Markdown](135胶卷百科_0.0.0.17.md) · [TSV](135胶卷百科_0.0.0.17.tsv) |
-| **120 / medium format** | 105 | 30 | 341 | 91 / 105 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) · [Markdown](120胶卷百科_0.0.0.17.md) · [TSV](120胶卷百科_0.0.0.17.tsv) |
-| **Large format / sheet** | 36 | 14 | 341 | 29 / 36 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.17.html) · [Markdown](大画幅胶卷百科_0.0.0.17.md) · [TSV](大画幅胶卷百科_0.0.0.17.tsv) |
+| **135 / 35 mm** | 269 | 38 | 325 | 199 / 269 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) · [Markdown](135胶卷百科_0.0.0.18.md) · [TSV](135胶卷百科_0.0.0.18.tsv) |
+| **120 / medium format** | 105 | 30 | 341 | 91 / 105 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) · [Markdown](120胶卷百科_0.0.0.18.md) · [TSV](120胶卷百科_0.0.0.18.tsv) |
+| **Large format / sheet** | 36 | 14 | 341 | 29 / 36 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.0.18.html) · [Markdown](大画幅胶卷百科_0.0.0.18.md) · [TSV](大画幅胶卷百科_0.0.0.18.tsv) |
 | **Total** | **410** | — | — | **319 / 410** | [Volume portal](index.html) |
 
 ## What's inside
@@ -79,27 +79,27 @@ Start at [`index.html`](index.html) for the volume portal, or open a volume dire
 ```text
 film-stock-encyclopedia/
 ├── index.html                         # Volume portal / GitHub Pages landing page
-├── 135胶卷百科_0.0.0.17.html           # 135 volume — offline HTML
-├── 135胶卷百科_0.0.0.17.md             # 135 volume — Markdown
-├── 135胶卷百科_0.0.0.17.tsv            # 135 volume — TSV
-├── 120胶卷百科_0.0.0.17.html           # 120 volume — offline HTML
-├── 120胶卷百科_0.0.0.17.md             # 120 volume — Markdown
-├── 120胶卷百科_0.0.0.17.tsv            # 120 volume — TSV
-├── 大画幅胶卷百科_0.0.0.17.html         # Large-format volume — offline HTML
-├── 大画幅胶卷百科_0.0.0.17.md           # Large-format volume — Markdown
-├── 大画幅胶卷百科_0.0.0.17.tsv          # Large-format volume — TSV
+├── 135胶卷百科_0.0.0.18.html           # 135 volume — offline HTML
+├── 135胶卷百科_0.0.0.18.md             # 135 volume — Markdown
+├── 135胶卷百科_0.0.0.18.tsv            # 135 volume — TSV
+├── 120胶卷百科_0.0.0.18.html           # 120 volume — offline HTML
+├── 120胶卷百科_0.0.0.18.md             # 120 volume — Markdown
+├── 120胶卷百科_0.0.0.18.tsv            # 120 volume — TSV
+├── 大画幅胶卷百科_0.0.0.18.html         # Large-format volume — offline HTML
+├── 大画幅胶卷百科_0.0.0.18.md           # Large-format volume — Markdown
+├── 大画幅胶卷百科_0.0.0.18.tsv          # Large-format volume — TSV
 ├── docs/assets/                       # Real UI screenshots used in the READMEs
 ├── README.md                          # English README (this file)
 ├── README.zh-CN.md                    # 简体中文 README
 └── .nojekyll                          # Serve files on GitHub Pages without Jekyll
 ```
 
-## What's new in 0.0.0.17
+## What's new in 0.0.0.18
 
-- **Real packaging** — 135 detail pages now use real packaging photographs instead of CSS-rendered boxes; 199 of 269 entries have a real photo.
-- **Business films added** — 135 adds Fujicolor Industrial 100 and Fujicolor Industrial 400 (Japanese domestic business films) under Fujifilm at No.091 and No.093, in brand order.
-- **Consistent rebuild** — numbering and all 38 brand indexes were rebuilt; stale counts, references and export ordering from the 267-entry base were corrected across HTML, Markdown and TSV.
-- **Full audit** — field completeness, statistical recalculation, citation integrity, brand-index mapping, HTML/Markdown/TSV order, TSV column counts and embedded image decoding all passed. Headless-browser checks covered search, filters, citation popups, calculator, themes, responsive layouts and reduced-motion.
+- **135 format badge fixed** — every 135 detail header and library card now shows the `135 卷片` format badge, matching `120 卷片` and `大画幅页片` in the other two volumes.
+- **From 0.0.0.17 — real packaging** — 135 detail pages use real packaging photographs instead of CSS-rendered boxes; 199 of 269 entries have a real photo.
+- **From 0.0.0.17 — business films added** — 135 adds Fujicolor Industrial 100 and Fujicolor Industrial 400 (Japanese domestic business films) under Fujifilm at No.091 and No.093, in brand order.
+- **From 0.0.0.17 — consistent rebuild** — numbering and all 38 brand indexes were rebuilt; stale counts, references and export ordering from the 267-entry base were corrected across HTML, Markdown and TSV.
 
 ## Coverage and data notes
 
