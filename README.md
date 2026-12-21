@@ -114,6 +114,16 @@ Open <https://zhoumengyang17.github.io/film-stock-encyclopedia/> and choose a vo
 
 Download any volume's `.html` file and open it in a modern browser. No installation, local server or network connection is needed — including language switching.
 
+### Download from Releases
+
+The [Releases page](https://github.com/zhoumengyang17/film-stock-encyclopedia/releases/latest) provides packaged downloads matching this repository:
+
+- `film-stock-encyclopedia-all.zip` — complete set (three volumes in HTML / Markdown / TSV, portal page, three-language READMEs, licenses and the skill package)
+- `135-film-encyclopedia.html`, `120-film-encyclopedia.html`, `large-format-film-encyclopedia.html` — single-file offline editions of the three volumes
+- `film-stock-encyclopedia-skill.zip` — importable Agent Skill package (`SKILL.md`, `references/`, `data/`, `scripts/`, and more)
+- Documentation and licenses: `README.zh-CN.md`, `README.md`, `README.ja.md`, `LICENSE`, `THIRD-PARTY-NOTICES.md`
+- `SHA256SUMS.txt` — SHA-256 checksums for the downloads
+
 ### Run locally
 
 ```bash

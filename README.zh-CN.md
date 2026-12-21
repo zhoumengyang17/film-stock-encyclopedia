@@ -114,6 +114,16 @@
 
 下载任意一册的 `.html` 文件，用现代浏览器直接打开即可，无需安装、启动本地服务器或联网；语言切换同样离线可用。
 
+### 从 Releases 下载
+
+[Releases 页面](https://github.com/zhoumengyang17/film-stock-encyclopedia/releases/latest) 提供与本仓库对应的打包下载：
+
+- `film-stock-encyclopedia-all.zip` — 整套资料（三册 HTML / Markdown / TSV、导航页、三语 README、许可与技能包）
+- `135-film-encyclopedia.html`、`120-film-encyclopedia.html`、`large-format-film-encyclopedia.html` — 三册单文件离线版
+- `film-stock-encyclopedia-skill.zip` — 可直接导入的 Agent Skill 技能包（含 `SKILL.md`、`references/`、`data/`、`scripts/` 等）
+- 说明与许可：`README.zh-CN.md`、`README.md`、`README.ja.md`、`LICENSE`、`THIRD-PARTY-NOTICES.md`
+- `SHA256SUMS.txt` — 下载文件的 SHA-256 校验值
+
 ### 本地运行
 
 ```bash

@@ -122,6 +122,10 @@
 
 各分冊の `.html` ファイルをダウンロードし、モダンブラウザで開くだけです。インストール、ローカルサーバー、ネットワーク接続は不要で、言語切替もオフラインで動作します。
 
+### Releases からダウンロード
+
+[Releases ページ](https://github.com/zhoumengyang17/film-stock-encyclopedia/releases/latest) では、本リポジトリに対応するパッケージを入手できます：`film-stock-encyclopedia-all.zip`（全資料）、三冊の単体 HTML、`film-stock-encyclopedia-skill.zip`（Agent Skill パッケージ）、三言語の README、ライセンス、`SHA256SUMS.txt`。
+
 ### ローカルで実行
 
 ```bash
