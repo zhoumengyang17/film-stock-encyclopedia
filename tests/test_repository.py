@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skill" / "film-stock-encyclopedia"
 DATA = SKILL / "data"
 SCRIPTS = SKILL / "scripts"
-VERSION = "0.0.1.22"
+VERSION = "0.0.1.23"
 LANGS = ["zh-CN", "zh-HK", "zh-TW", "ja", "en", "fr", "es", "ru", "ar"]
 VOLUMES = {
     "135胶卷百科": ("135", 269, 66),
@@ -119,7 +119,7 @@ class RepositoryTests(unittest.TestCase):
             t = p.read_text(encoding="utf-8")
             self.assertIn(VERSION, t, p.name)
             self.assertNotIn("0.0.0.18", t, f"stale 0.0.0.18 label in {p.name}")
-            self.assertNotIn("0.0.1.21", t, f"stale 0.0.1.21 string in {p.name}")
+            self.assertNotIn("0.0.1.22", t, f"stale 0.0.1.22 string in {p.name}")
             self.assertIsNone(re.search(r"<script[^>]+\bsrc\s*=", t, re.I), p.name)
             self.assertIsNone(
                 re.search(r"<link[^>]+rel=[\"']stylesheet", t, re.I), p.name
@@ -135,7 +135,7 @@ class RepositoryTests(unittest.TestCase):
             p = ROOT / name
             t = p.read_text(encoding="utf-8")
             self.assertIn(VERSION, t, name)
-            self.assertIn(f"whats-new-in-00122", t, name)
+            self.assertIn(f"whats-new-in-00123", t, name)
             for m in re.finditer(r"!?\[[^\]]*\]\(([^)]+)\)", t):
                 target = m.group(1).strip().strip("<>")
                 if target.startswith(("http://", "https://", "//", "mailto:", "#")):
@@ -224,7 +224,7 @@ class RepositoryTests(unittest.TestCase):
             self.assertNotIn("0.0.0.18", t, rel)
             self.assertNotIn("2026-12-20", t, rel)
         for rel in ("adapters/chatgpt-instructions.md", "adapters/generic-knowledge-prompt.md"):
-            self.assertIn("v0.0.1.22", (SKILL / rel).read_text(encoding="utf-8"), rel)
+            self.assertIn("v0.0.1.23", (SKILL / rel).read_text(encoding="utf-8"), rel)
         self.assertIn("2026-12-21", (SKILL / "SKILL.md").read_text(encoding="utf-8"))
 
     def test_repository_governance_files(self):
@@ -238,8 +238,19 @@ class RepositoryTests(unittest.TestCase):
         ):
             self.assertTrue((ROOT / rel).is_file(), f"missing {rel}")
         lic = (ROOT / "LICENSE").read_text(encoding="utf-8")
-        self.assertIn("All rights reserved", lic)
-        self.assertIn("PERSONAL USE LICENSE", lic.upper())
+        self.assertIn("MIT + NO CLAUDE License (MITNC-1.0)", lic)
+        self.assertIn("SPDX-License-Identifier: LicenseRef-MITNC-1.0", lic)
+        self.assertIn("Copyright (c) 2026 zhoumengyang17", lic)
+        self.assertIn("NO CLAUDE EXCLUSION", lic)
+        skill_lic = SKILL / "LICENSE"
+        self.assertTrue(skill_lic.is_file(), "skill package must bundle LICENSE")
+        self.assertEqual(skill_lic.read_bytes(), (ROOT / "LICENSE").read_bytes())
+        robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
+        for crawler in ("ClaudeBot", "Claude-Web", "Claude-User", "Claude-SearchBot", "anthropic-ai"):
+            self.assertIn(f"User-agent: {crawler}", robots)
+        for name in ("README.md", "README.zh-CN.md", "README.ja.md"):
+            self.assertIn("MITNC-1.0", (ROOT / name).read_text(encoding="utf-8"), name)
+        self.assertEqual(self.meta.get("license"), "LicenseRef-MITNC-1.0")
 
 
 if __name__ == "__main__":

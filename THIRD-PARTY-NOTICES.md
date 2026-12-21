@@ -6,7 +6,7 @@ affiliated with, sponsored by, or endorsed by any film manufacturer.
 ## Excluded from the Project License
 
 The following materials belong to their respective rights holders and are
-**not** covered by the repository's personal-use `LICENSE`:
+**not** covered by the repository's `MITNC-1.0` `LICENSE`:
 
 - Manufacturer and brand names, logos, product names, and trademarks.
 - Quotations, summaries, and translated excerpts from manufacturer datasheets,
@@ -35,6 +35,6 @@ We will review and remove or replace the material where appropriate.
 
 Original editorial text, data compilation, scores marked `[编]`, interface
 code, and machine-assisted long-tail translations are provided under the
-repository's `LICENSE`. Scores are qualitative editorial summaries, not
+repository's `MITNC-1.0` `LICENSE`. Scores are qualitative editorial summaries, not
 laboratory measurements. Verify current availability, pricing, and packaging
 with the manufacturer or a dealer before purchase.

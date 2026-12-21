@@ -3,6 +3,15 @@
 All notable changes to Film Stock Encyclopedia are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses four-part versions where the third number is the major line and the fourth is the patch version. Only the latest patch edition is kept in the working tree.
 
+## [0.0.1.23] - 2026-12-21
+
+### Changed
+
+- Replaced the proprietary personal-use license with the **MIT + NO CLAUDE License (MITNC-1.0, SPDX `LicenseRef-MITNC-1.0`)**: MIT-style permissions apply to everyone except Anthropic, PBC and its affiliates, personnel, agents, crawlers, training/evaluation pipelines and internal research models, which receive no rights; source-available, not OSI-approved open source.
+- Updated the three READMEs, third-party notices, contributing guide, security policy, skill metadata and automated tests for the new license; added a README license badge and `robots.txt` opting out the Anthropic crawlers from the GitHub Pages site.
+- Bundled `LICENSE` inside the `film-stock-encyclopedia` skill directory so the distributed skill zip carries the required copyright and permission notice.
+- Bumped the portal, three volumes (HTML/Markdown/TSV), skill data and package to `0.0.1.23`; earlier patch editions remain removed from the working tree.
+
 ## [0.0.1.22] - 2026-12-21
 
 ### Fixed

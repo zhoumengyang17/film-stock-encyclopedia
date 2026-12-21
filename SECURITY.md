@@ -6,7 +6,7 @@ Only the latest patch edition is supported and present in the repository root.
 
 | Version | Supported |
 | --- | --- |
-| 0.0.1.22 | Yes |
+| 0.0.1.23 | Yes |
 | older patch editions | No (available only in Git history) |
 
 ## Reporting a vulnerability

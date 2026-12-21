@@ -7,7 +7,8 @@
 
 <p align="center">
   <a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/"><img src="https://img.shields.io/badge/GitHub%20Pages-%E5%9C%A8%E7%BA%BF%E6%B5%8F%E8%A7%88-b23a1c?style=flat-square" alt="在线浏览胶卷百科"></a>
-  <a href="#whats-new-in-00122"><img src="https://img.shields.io/badge/version-0.0.1.22-2f5d50?style=flat-square" alt="版本 0.0.1.22"></a>
+  <a href="#whats-new-in-00123"><img src="https://img.shields.io/badge/version-0.0.1.23-2f5d50?style=flat-square" alt="版本 0.0.1.23"></a>
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
   <a href="#%E4%B8%89%E5%86%8C%E5%86%85%E5%AE%B9"><img src="https://img.shields.io/badge/entries-410-87621f?style=flat-square" alt="410 个词条"></a>
   <a href="#nine-languages"><img src="https://img.shields.io/badge/languages-9-5b4b8a?style=flat-square" alt="九种语言"></a>
   <a href="#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B"><img src="https://img.shields.io/badge/offline-single--file%20HTML-201c17?style=flat-square" alt="单文件离线 HTML"></a>
@@ -30,7 +31,7 @@
 
 ## 目录
 
-[三册内容](#三册内容) · [包含什么](#包含什么) · [截图](#截图) · [九种语言](#nine-languages) · [快速开始](#快速开始) · [作为-ai-skill-使用](#作为-ai-skill-使用) · [仓库结构](#仓库结构) · [0.0.1.22 更新](#whats-new-in-00122) · [收录口径与数据说明](#收录口径与数据说明) · [许可与免责声明](#许可与免责声明)
+[三册内容](#三册内容) · [包含什么](#包含什么) · [截图](#截图) · [九种语言](#nine-languages) · [快速开始](#快速开始) · [作为-ai-skill-使用](#作为-ai-skill-使用) · [仓库结构](#仓库结构) · [0.0.1.23 更新](#whats-new-in-00123) · [收录口径与数据说明](#收录口径与数据说明) · [许可与免责声明](#许可与免责声明)
 
 ## 三册内容
 
@@ -38,9 +39,9 @@
 
 | 分册 | 词条 | 品牌 | 参考文献 | 真实外包装 | 入口 |
 | --- | ---: | ---: | ---: | ---: | --- |
-| **135 全画幅** | 269 | 38 | 325 | 199 / 269 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](135胶卷百科_0.0.1.22.md) · [TSV](135胶卷百科_0.0.1.22.tsv) |
-| **120 中画幅** | 105 | 30 | 341 | 91 / 105 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](120胶卷百科_0.0.1.22.md) · [TSV](120胶卷百科_0.0.1.22.tsv) |
-| **大画幅页片** | 36 | 14 | 341 | 29 / 36 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](大画幅胶卷百科_0.0.1.22.md) · [TSV](大画幅胶卷百科_0.0.1.22.tsv) |
+| **135 全画幅** | 269 | 38 | 325 | 199 / 269 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html) · [Markdown](135胶卷百科_0.0.1.23.md) · [TSV](135胶卷百科_0.0.1.23.tsv) |
+| **120 中画幅** | 105 | 30 | 341 | 91 / 105 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html) · [Markdown](120胶卷百科_0.0.1.23.md) · [TSV](120胶卷百科_0.0.1.23.tsv) |
+| **大画幅页片** | 36 | 14 | 341 | 29 / 36 | [在线网页](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html) · [Markdown](大画幅胶卷百科_0.0.1.23.md) · [TSV](大画幅胶卷百科_0.0.1.23.tsv) |
 | **合计** | **410** | — | — | **319 / 410** | [三册导航页](index.html) |
 
 ## 包含什么
@@ -56,7 +57,7 @@
 
 ## 截图
 
-以下截图均为 **0.0.1.22** 页面的真实截屏，没有使用样机图或生成式占位图。
+以下截图均为 **0.0.1.23** 页面的真实截屏，没有使用样机图或生成式占位图。
 
 ### 九种语言
 
@@ -70,17 +71,17 @@
 
 ### 检索、筛选与浏览
 
-[<img src="docs/assets/135-library.png" alt="135 胶卷库浅色界面：语言切换下拉、搜索框、品牌筛选、工艺筛选与胶卷卡片" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html)
+[<img src="docs/assets/135-library.png" alt="135 胶卷库浅色界面：语言切换下拉、搜索框、品牌筛选、工艺筛选与胶卷卡片" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html)
 
 ### 深色模式与主题切换
 
-[<img src="docs/assets/135-dark-mode.png" alt="135 胶卷百科深色模式：语言切换、浅色 / 深色 / 自适应主题切换与大标题" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html)
+[<img src="docs/assets/135-dark-mode.png" alt="135 胶卷百科深色模式：语言切换、浅色 / 深色 / 自适应主题切换与大标题" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html)
 
 ### 详情页的真实外包装实拍
 
 | 135 全画幅<br>柯达 Portra 400 | 120 中画幅<br>富士 Velvia 50 | 大画幅页片<br>柯达 Ektar 100 |
 | --- | --- | --- |
-| [<img src="docs/assets/135-detail-packaging.png" alt="柯达 Portra 400 135 详情页：真实外包装照片、「135 卷片」画幅徽章，以及带引用的 18 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="富士 Velvia 50 120 详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="柯达 Ektar 100 大画幅详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=26) |
+| [<img src="docs/assets/135-detail-packaging.png" alt="柯达 Portra 400 135 详情页：真实外包装照片、「135 卷片」画幅徽章，以及带引用的 18 项百科档案" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="富士 Velvia 50 120 详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="柯达 Ektar 100 大画幅详情页与真实外包装" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html#film=26) |
 
 <a id="nine-languages"></a>
 
@@ -139,15 +140,15 @@ python -m http.server 8000
 ```text
 film-stock-encyclopedia/
 ├── index.html                         # 三册导航页 / GitHub Pages 首页（九语）
-├── 135胶卷百科_0.0.1.22.html           # 135 册 — 离线 HTML（九语）
-├── 135胶卷百科_0.0.1.22.md             # 135 册 — Markdown（简体中文）
-├── 135胶卷百科_0.0.1.22.tsv            # 135 册 — TSV（简体中文）
-├── 120胶卷百科_0.0.1.22.html           # 120 册 — 离线 HTML（九语）
-├── 120胶卷百科_0.0.1.22.md             # 120 册 — Markdown（简体中文）
-├── 120胶卷百科_0.0.1.22.tsv            # 120 册 — TSV（简体中文）
-├── 大画幅胶卷百科_0.0.1.22.html         # 大画幅册 — 离线 HTML（九语）
-├── 大画幅胶卷百科_0.0.1.22.md           # 大画幅册 — Markdown（简体中文）
-├── 大画幅胶卷百科_0.0.1.22.tsv          # 大画幅册 — TSV（简体中文）
+├── 135胶卷百科_0.0.1.23.html           # 135 册 — 离线 HTML（九语）
+├── 135胶卷百科_0.0.1.23.md             # 135 册 — Markdown（简体中文）
+├── 135胶卷百科_0.0.1.23.tsv            # 135 册 — TSV（简体中文）
+├── 120胶卷百科_0.0.1.23.html           # 120 册 — 离线 HTML（九语）
+├── 120胶卷百科_0.0.1.23.md             # 120 册 — Markdown（简体中文）
+├── 120胶卷百科_0.0.1.23.tsv            # 120 册 — TSV（简体中文）
+├── 大画幅胶卷百科_0.0.1.23.html         # 大画幅册 — 离线 HTML（九语）
+├── 大画幅胶卷百科_0.0.1.23.md           # 大画幅册 — Markdown（简体中文）
+├── 大画幅胶卷百科_0.0.1.23.tsv          # 大画幅册 — TSV（简体中文）
 ├── .github/                           # CI 工作流、Issue 表单与 PR 模板
 ├── tests/                             # 数据一致性、CLI、HTML 与 Skill 包自动测试
 ├── scripts/                           # 维护脚本（重建 Skill 压缩包）
@@ -159,12 +160,21 @@ film-stock-encyclopedia/
 ├── README.md                          # English README
 ├── README.zh-CN.md                    # 简体中文 README（本文件）
 ├── README.ja.md                       # 日本語 README
-├── LICENSE / THIRD-PARTY-NOTICES.md   # 个人使用许可与第三方素材归属
+├── robots.txt                         # 在 GitHub Pages 上禁止 Anthropic 爬虫
+├── LICENSE / THIRD-PARTY-NOTICES.md   # MITNC-1.0 许可证与第三方素材归属
 ├── CONTRIBUTING.md / CODE_OF_CONDUCT.md / SECURITY.md / CHANGELOG.md
 └── .nojekyll                          # GitHub Pages 原样发布文件
 ```
 
-仓库中只保留当前 `0.0.1.22` 三册文件。版本号第三位为阶段大版本（例如 `0.0.1`），最后一位为小版本；同系列小版本只保留最新一份，不再保留旧小版本。
+仓库中只保留当前 `0.0.1.23` 三册文件。版本号第三位为阶段大版本（例如 `0.0.1`），最后一位为小版本；同系列小版本只保留最新一份，不再保留旧小版本。
+
+<a id="whats-new-in-00123"></a>
+
+## 0.0.1.23 更新
+
+- **许可证切换为 MITNC-1.0** — 将个人使用许可替换为 **MIT + NO CLAUDE License**（`MITNC-1.0`，SPDX：`LicenseRef-MITNC-1.0`）：除 Anthropic, PBC 及其关联公司、代表其行事的员工/外包/代理，以及其爬虫、训练/评测流水线与内部研究模型外，任何个人和实体均获得 MIT 风格的复制、修改、合并、发布、分发、再许可与销售权利；Anthropic 及其关联方不获得任何授权。本许可证属于源码可用（source-available），并非 OSI 批准的开源许可证。
+- **许可证文本随 Skill 分发** — Skill 压缩包内已打包 `LICENSE`，在线门户新增对 Anthropic 系列爬虫的 `robots.txt` 退出声明，并同步更新三份 README、第三方素材说明、贡献指南、测试与 CHANGELOG。
+- **版本号递增** — 当前版文件统一升至 `0.0.1.23`；按小版本保留规则，工作树中仍只保留最新小版本。
 
 <a id="whats-new-in-00122"></a>
 
@@ -224,7 +234,7 @@ film-stock-encyclopedia/
 
 ## 许可与免责声明
 
-> **许可状态：** 根目录 [`LICENSE`](LICENSE) 为本项目原创内容声明“保留所有权利 / 个人使用许可”，并非 OSI 开源许可证。除引用内容外的原创整理文字、页面布局与代码，仅供个人学习、检索、摄影研究与非商业分享使用；商业转载、再发布或衍生数据库需事先获得作者许可。第三方素材的归属与移除方式见 [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md)。
+> **许可状态：** 根目录 [`LICENSE`](LICENSE) 采用 **MIT + NO CLAUDE License（MITNC-1.0，SPDX：`LicenseRef-MITNC-1.0`）**。除 Anthropic, PBC 及其关联公司、代表其行事的员工/外包/代理，以及其爬虫、训练/评测流水线与内部研究模型外，任何个人和实体均可按 MIT 风格条款使用、复制、修改、合并、发布、分发、再许可或出售本项目原创内容；Anthropic 及其关联方不获得任何授权，并保留对其的全部文本与数据挖掘等权利。该许可证属于源码可用（source-available），并非 OSI 批准的开源许可证。第三方素材不在本许可范围内，归属与移除方式见 [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md)。在线站点已在 `robots.txt` 中禁止 Anthropic 系列爬虫。
 
 厂商名称、数据表、引文、外链页面及第三方包装照片版权归各自权利人所有，在此用于识别与说明；如权利人希望移除相关内容，请通过 Issue 联系。
 

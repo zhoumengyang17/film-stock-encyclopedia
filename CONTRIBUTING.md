@@ -1,6 +1,6 @@
 # Contributing to Film Stock Encyclopedia
 
-Thanks for helping improve the accuracy and usefulness of this offline film reference. This project is maintained as a personal, non-commercial reference; contributions are accepted under the repository's [`LICENSE`](LICENSE).
+Thanks for helping improve the accuracy and usefulness of this offline film reference. This project is maintained as an independent, source-available reference; contributions to original project content are accepted under the repository's [`LICENSE`](LICENSE) (`MITNC-1.0`). Third-party material is covered in [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
 
 ## Ways to contribute
 

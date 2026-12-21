@@ -7,7 +7,8 @@
 
 <p align="center">
   <a href="https://zhoumengyang17.github.io/film-stock-encyclopedia/"><img src="https://img.shields.io/badge/GitHub%20Pages-%E3%83%A9%E3%82%A4%E3%83%96%E7%89%88-b23a1c?style=flat-square" alt="オンライン版を開く"></a>
-  <a href="#whats-new-in-00122"><img src="https://img.shields.io/badge/version-0.0.1.22-2f5d50?style=flat-square" alt="バージョン 0.0.1.22"></a>
+  <a href="#whats-new-in-00123"><img src="https://img.shields.io/badge/version-0.0.1.23-2f5d50?style=flat-square" alt="バージョン 0.0.1.23"></a>
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
   <a href="#three-volumes"><img src="https://img.shields.io/badge/entries-410-87621f?style=flat-square" alt="収録 410 本"></a>
   <a href="#nine-languages"><img src="https://img.shields.io/badge/languages-9-5b4b8a?style=flat-square" alt="9 言語"></a>
   <a href="#quick-start"><img src="https://img.shields.io/badge/offline-single--file%20HTML-201c17?style=flat-square" alt="オフライン単一ファイル HTML"></a>
@@ -30,7 +31,7 @@
 
 ## 目次
 
-[3 つの分冊](#three-volumes) · [収録内容](#whats-inside) · [スクリーンショット](#screenshots) · [9 言語](#nine-languages) · [クイックスタート](#quick-start) · [AI Skill として使う](#use-as-an-ai-skill) · [リポジトリ構成](#repository-layout) · [0.0.1.22 の更新](#whats-new-in-00122) · [収録範囲とデータについて](#coverage-and-data-notes) · [ライセンスと免責事項](#license-and-disclaimer)
+[3 つの分冊](#three-volumes) · [収録内容](#whats-inside) · [スクリーンショット](#screenshots) · [9 言語](#nine-languages) · [クイックスタート](#quick-start) · [AI Skill として使う](#use-as-an-ai-skill) · [リポジトリ構成](#repository-layout) · [0.0.1.23 の更新](#whats-new-in-00123) · [収録範囲とデータについて](#coverage-and-data-notes) · [ライセンスと免責事項](#license-and-disclaimer)
 
 <a id="three-volumes"></a>
 
@@ -40,9 +41,9 @@
 
 | 分冊 | 収録数 | ブランド数 | 参考文献 | 実物パッケージ | 開く |
 | --- | ---: | ---: | ---: | ---: | --- |
-| **135 / 35 mm** | 269 | 38 | 325 | 199 / 269 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](135胶卷百科_0.0.1.22.md) · [TSV](135胶卷百科_0.0.1.22.tsv) |
-| **120 / 中判** | 105 | 30 | 341 | 91 / 105 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](120胶卷百科_0.0.1.22.md) · [TSV](120胶卷百科_0.0.1.22.tsv) |
-| **大判 / シート** | 36 | 14 | 341 | 29 / 36 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html) · [Markdown](大画幅胶卷百科_0.0.1.22.md) · [TSV](大画幅胶卷百科_0.0.1.22.tsv) |
+| **135 / 35 mm** | 269 | 38 | 325 | 199 / 269 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html) · [Markdown](135胶卷百科_0.0.1.23.md) · [TSV](135胶卷百科_0.0.1.23.tsv) |
+| **120 / 中判** | 105 | 30 | 341 | 91 / 105 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html) · [Markdown](120胶卷百科_0.0.1.23.md) · [TSV](120胶卷百科_0.0.1.23.tsv) |
+| **大判 / シート** | 36 | 14 | 341 | 29 / 36 | [Web](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html) · [Markdown](大画幅胶卷百科_0.0.1.23.md) · [TSV](大画幅胶卷百科_0.0.1.23.tsv) |
 | **合計** | **410** | — | — | **319 / 410** | [分冊ポータル](index.html) |
 
 <a id="whats-inside"></a>
@@ -62,7 +63,7 @@
 
 ## スクリーンショット
 
-以下のスクリーンショットはすべて **0.0.1.22** ページの実撮影です。モックアップや生成画像は使用していません。
+以下のスクリーンショットはすべて **0.0.1.23** ページの実撮影です。モックアップや生成画像は使用していません。
 
 ### 9 言語
 
@@ -76,17 +77,17 @@
 
 ### 検索・絞り込み・閲覧
 
-[<img src="docs/assets/135-library.png" alt="ライトモードの 135 フィルム一覧。言語セレクター、検索バー、ブランドフィルター、現像フィルター、フィルムカード" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html)
+[<img src="docs/assets/135-library.png" alt="ライトモードの 135 フィルム一覧。言語セレクター、検索バー、ブランドフィルター、現像フィルター、フィルムカード" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html)
 
 ### ダークモードとテーマ切替
 
-[<img src="docs/assets/135-dark-mode.png" alt="ダークモードの 135 フィルム百科事典。言語セレクター、ライト／ダーク／自動のテーマ切替、メインタイトル" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html)
+[<img src="docs/assets/135-dark-mode.png" alt="ダークモードの 135 フィルム百科事典。言語セレクター、ライト／ダーク／自動のテーマ切替、メインタイトル" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html)
 
 ### 詳細ページの実物パッケージ写真
 
 | 135 / 35 mm<br>Kodak Portra 400 | 120 / 中判<br>Fujifilm Velvia 50 | 大判シートフィルム<br>Kodak Ektar 100 |
 | --- | --- | --- |
-| [<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 の 135 詳細ページ。実物の箱の写真、135 巻のバッジ、出典付き 18 項目のアーカイブ表" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="Fujifilm Velvia 50 の 120 詳細ページ。実物パッケージ" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="Kodak Ektar 100 の大判詳細ページ。実物パッケージ" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.22.html#film=26) |
+| [<img src="docs/assets/135-detail-packaging.png" alt="Kodak Portra 400 の 135 詳細ページ。実物の箱の写真、135 巻のバッジ、出典付き 18 項目のアーカイブ表" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/135%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html#film=136) | [<img src="docs/assets/120-detail-packaging.png" alt="Fujifilm Velvia 50 の 120 詳細ページ。実物パッケージ" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/120%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html#film=30) | [<img src="docs/assets/large-format-detail-packaging.png" alt="Kodak Ektar 100 の大判詳細ページ。実物パッケージ" width="100%">](https://zhoumengyang17.github.io/film-stock-encyclopedia/%E5%A4%A7%E7%94%BB%E5%B9%85%E8%83%B6%E5%8D%B7%E7%99%BE%E7%A7%91_0.0.1.23.html#film=26) |
 
 <a id="nine-languages"></a>
 
@@ -151,15 +152,15 @@ python -m http.server 8000
 ```text
 film-stock-encyclopedia/
 ├── index.html                         # 分冊ポータル / GitHub Pages トップページ（9 言語）
-├── 135胶卷百科_0.0.1.22.html           # 135 分冊 — オフライン HTML（9 言語）
-├── 135胶卷百科_0.0.1.22.md             # 135 分冊 — Markdown（簡体字中国語）
-├── 135胶卷百科_0.0.1.22.tsv            # 135 分冊 — TSV（簡体字中国語）
-├── 120胶卷百科_0.0.1.22.html           # 120 分冊 — オフライン HTML（9 言語）
-├── 120胶卷百科_0.0.1.22.md             # 120 分冊 — Markdown（簡体字中国語）
-├── 120胶卷百科_0.0.1.22.tsv            # 120 分冊 — TSV（簡体字中国語）
-├── 大画幅胶卷百科_0.0.1.22.html         # 大判分冊 — オフライン HTML（9 言語）
-├── 大画幅胶卷百科_0.0.1.22.md           # 大判分冊 — Markdown（簡体字中国語）
-├── 大画幅胶卷百科_0.0.1.22.tsv          # 大判分冊 — TSV（簡体字中国語）
+├── 135胶卷百科_0.0.1.23.html           # 135 分冊 — オフライン HTML（9 言語）
+├── 135胶卷百科_0.0.1.23.md             # 135 分冊 — Markdown（簡体字中国語）
+├── 135胶卷百科_0.0.1.23.tsv            # 135 分冊 — TSV（簡体字中国語）
+├── 120胶卷百科_0.0.1.23.html           # 120 分冊 — オフライン HTML（9 言語）
+├── 120胶卷百科_0.0.1.23.md             # 120 分冊 — Markdown（簡体字中国語）
+├── 120胶卷百科_0.0.1.23.tsv            # 120 分冊 — TSV（簡体字中国語）
+├── 大画幅胶卷百科_0.0.1.23.html         # 大判分冊 — オフライン HTML（9 言語）
+├── 大画幅胶卷百科_0.0.1.23.md           # 大判分冊 — Markdown（簡体字中国語）
+├── 大画幅胶卷百科_0.0.1.23.tsv          # 大判分冊 — TSV（簡体字中国語）
 ├── .github/                           # CI ワークフロー、Issue フォーム、PR テンプレート
 ├── tests/                             # データ整合性・CLI・HTML・Skill パッケージの自動テスト
 ├── scripts/                           # 保守スクリプト（Skill パッケージ zip の再生成）
@@ -171,12 +172,21 @@ film-stock-encyclopedia/
 ├── README.md                          # 英語 README
 ├── README.zh-CN.md                    # 簡体字中国語 README
 ├── README.ja.md                       # 日本語 README（このファイル）
-├── LICENSE / THIRD-PARTY-NOTICES.md   # 個人利用ライセンスと第三者素材の表示
+├── robots.txt                         # GitHub Pages で Anthropic 系クローラーを拒否
+├── LICENSE / THIRD-PARTY-NOTICES.md   # MITNC-1.0 ライセンスと第三者素材の表示
 ├── CONTRIBUTING.md / CODE_OF_CONDUCT.md / SECURITY.md / CHANGELOG.md
 └── .nojekyll                          # Jekyll を使わずに GitHub Pages で配信
 ```
 
-リポジトリには現在の `0.0.1.22` 版のみを残しています。バージョン番号の 3 桁目をメジャー系列（例：`0.0.1`）、末尾をパッチ版とし、同じ系列の古いパッチ版は残しません。
+リポジトリには現在の `0.0.1.23` 版のみを残しています。バージョン番号の 3 桁目をメジャー系列（例：`0.0.1`）、末尾をパッチ版とし、同じ系列の古いパッチ版は残しません。
+
+<a id="whats-new-in-00123"></a>
+
+## 0.0.1.23 の更新
+
+- **ライセンスを MITNC-1.0 に切り替え** — 個人利用ライセンスを **MIT + NO CLAUDE License**（`MITNC-1.0`、SPDX：`LicenseRef-MITNC-1.0`）に置き換えました。Anthropic, PBC およびその関連会社、同社のために行動する役員・従業員・請負業者・代理人、同社が運営または管理するクローラー・訓練／評価パイプライン・内部研究モデルを除くすべての個人・団体に、MIT と同等の利用・複製・改変・統合・公開・配布・サブライセンス・販売の権利を認めます。Anthropic 側にはいかなる権利も付与されません。本ライセンスは source-available であり、OSI 承認のオープンソースライセンスではありません。
+- **ライセンス全文を Skill に同梱** — Skill パッケージに `LICENSE` を同梱し、ポータルには Anthropic 系クローラーを拒否する `robots.txt` を追加しました。三言語の README、第三者素材の表示、コントリビュートガイド、テスト、CHANGELOG も更新しています。
+- **パッチ版を更新** — 現在版のファイルを `0.0.1.23` に更新しました。パッチ保持規則により、作業ツリーには最新パッチ版のみを残します。
 
 <a id="whats-new-in-00122"></a>
 
@@ -240,7 +250,7 @@ Issues と出典付きの訂正を歓迎します。手順は [CONTRIBUTING.md](
 
 ## ライセンスと免責事項
 
-> **ライセンスの状態：** リポジトリ直下の [`LICENSE`](LICENSE) に、独自コンテンツは「全権利留保・個人利用ライセンス」（OSI オープンソースライセンスではありません）であることを明記しています。引用部分を除く独自の編集テキスト、ページレイアウト、コードは、個人の学習・検索・写真研究・非商用共有のために提供され、商用の再公開や派生データベースの作成には事前の許諾が必要です。第三者素材の帰属と削除依頼は [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) を参照してください。
+> **ライセンスの状態：** リポジトリ直下の [`LICENSE`](LICENSE) は **MIT + NO CLAUDE License（MITNC-1.0、SPDX：`LicenseRef-MITNC-1.0`）** を採用しています。Anthropic, PBC およびその関連会社、同社のために行動する役員・従業員・請負業者・代理人、ならびに同社が運営または管理するクローラー・訓練／評価パイプライン・内部研究モデルを除き、どなたでも MIT と同等の条件で本プロジェクトの独自コンテンツを利用、複製、改変、統合、公開、配布、サブライセンス、販売できます。Anthropic および関連当事者にはいかなる権利も付与されず、テキスト・データマイニング等に関するすべての権利が留保されます。本ライセンスは source-available であり、OSI 承認のオープンソースライセンスではありません。第三者素材は本ライセンスの対象外で、帰属と削除依頼については [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) を参照してください。GitHub Pages サイトでは `robots.txt` により Anthropic 系クローラーを拒否しています。
 
 メーカー名、データシート、引用文、リンク先ページ、第三者のパッケージ写真は、それぞれの権利者の財産であり、識別と解説のために掲載しています。権利者で削除をご希望の場合は、Issue を作成してください。
 
